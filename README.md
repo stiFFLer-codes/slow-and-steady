@@ -25,7 +25,7 @@ No sign-up, no ads, nothing to install. Progress stays in your browser.
 - **Study plans** (2 or 4 weeks), exam-day tactics and a **printable one-page cheat sheet** per exam.
 - Search across everything (<kbd>/</kbd> or <kbd>Ctrl</kbd>/<kbd>⌘</kbd> + <kbd>K</kbd>), light and dark themes, full keyboard support, and progress backup and restore.
 
-![A notes page in dark mode](assets/img/preview-notes.jpg)
+![A notes page: AIF-C01 task 3.1, design considerations for foundation model applications](assets/img/preview-notes.jpg)
 
 ## Question bank
 
