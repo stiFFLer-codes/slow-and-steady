@@ -1,6 +1,6 @@
 // Small shared helpers. No dependencies.
 
-export const REPO = 'https://github.com/stiffler-codes/aws-ai-practitioner-cheatsheet';
+export const REPO = 'https://github.com/stiFFLer-codes/slow-and-steady';
 
 export const $ = (sel, el = document) => el.querySelector(sel);
 export const $$ = (sel, el = document) => [...el.querySelectorAll(sel)];

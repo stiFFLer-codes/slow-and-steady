@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/stiffler-codes/aws-ai-practitioner-cheatsheet/schema/question.schema.json",
+  "$id": "https://github.com/stiFFLer-codes/slow-and-steady/schema/question.schema.json",
   "title": "Slow & Steady question bank",
   "description": "data/<exam>/questions.json — an array of practice questions. Run `node scripts/validate.mjs` for the full checks (task ids, clue substrings, banned text).",
   "type": "array",
