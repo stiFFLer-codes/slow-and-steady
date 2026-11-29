@@ -1,0 +1,48 @@
+name: Problem with a question
+description: A wrong answer, unclear wording, an outdated service or a typo in a practice question.
+title: "[question] "
+labels: ["question-fix"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping keep the questions accurate. The **Report a problem** link under each question fills in the id for you.
+  - type: input
+    id: question-id
+    attributes:
+      label: Question id
+      description: Shown in the link you clicked, for example clf-0042.
+      placeholder: clf-0042
+    validations:
+      required: true
+  - type: input
+    id: exam
+    attributes:
+      label: Exam
+      placeholder: CLF-C02, AIF-C01 or MLA-C02
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong?
+      options:
+        - The marked answer is wrong
+        - More than one answer could be right
+        - The wording is unclear
+        - It tests a retired or renamed service
+        - The explanation is wrong or unhelpful
+        - Typo or formatting
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What should it say instead, and why?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: AWS documentation link (optional)
+      placeholder: https://docs.aws.amazon.com/...

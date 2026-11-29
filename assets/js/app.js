@@ -124,7 +124,7 @@ async function route() {
 
   if (!match) {
     updateChrome(reg, null);
-    main.innerHTML = `<div class="empty reveal"><h3>That page is not in the notebook</h3><p>The link may be old. Head back home and pick an exam.</p><a class="btn" href="#/">Go home</a></div>`;
+    main.innerHTML = `<div class="empty reveal"><h1 style="font-size:var(--fs-xl);margin-bottom:var(--s-2)">That page is not in the notebook</h1><p>The link may be old. Head back home and pick an exam.</p><a class="btn" href="#/">Go home</a></div>`;
     return;
   }
   const [m, load] = match;

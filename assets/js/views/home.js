@@ -39,9 +39,9 @@ export default async function home({ reg, main, setTitle }) {
       </div>
     </div>
     <figure class="demo reveal" style="--i:3" aria-label="Example: how clue words point to the answer">
-      <div class="eyebrow"><span>Example question</span><span>CLF · 4.1</span></div>
+      <div class="eyebrow demo-head"><span>Example question</span><span>CLF · 4.1</span></div>
       <p class="demo-stem">A research lab runs simulations that <mark class="hl sweep" style="--i:2">can be stopped and restarted</mark> at any point. The team wants the <mark class="hl sweep" style="--i:3">lowest possible cost</mark> for this compute.</p>
-      <div class="demo-ans"><span class="arrow" aria-hidden="true">→</span><div><span class="eyebrow">Points to</span><br><strong>Amazon EC2 Spot Instances</strong></div></div>
+      <div class="demo-ans"><span class="arrow" aria-hidden="true">→</span><div class="demo-pt"><span class="eyebrow">Points to</span><strong>Amazon EC2 Spot Instances</strong></div></div>
       <figcaption class="demo-foot">After you answer, the clue words light up like this, so you learn the pattern, not just the fact.</figcaption>
     </figure>
   </section>

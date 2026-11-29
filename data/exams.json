@@ -1,7 +1,11 @@
 {
   "version": 1,
   "updated": "2026-11-28",
-  "order": ["clf", "aif", "mla"],
+  "order": [
+    "clf",
+    "aif",
+    "mla"
+  ],
   "exams": {
     "clf": {
       "code": "CLF-C02",
@@ -11,38 +15,124 @@
       "ink": "ochre",
       "tagline": "The map of AWS: what the cloud is, how it is secured, what the core services do and how billing works.",
       "audience": "Anyone new to AWS. No hands-on experience needed.",
-      "format": { "questions": 65, "scored": 50, "minutes": 90, "pass": 700, "scale": "100–1000", "fee": "USD 100", "types": "Multiple choice and multiple response" },
+      "format": {
+        "questions": 65,
+        "scored": 50,
+        "minutes": 90,
+        "pass": 700,
+        "scale": "100–1000",
+        "fee": "USD 100",
+        "types": "Multiple choice and multiple response"
+      },
       "prepWeeks": "2–3",
       "guide": "https://docs.aws.amazon.com/aws-certification/latest/examguides/cloud-practitioner-02.html",
       "domains": [
-        { "n": 1, "name": "Cloud Concepts", "weight": 24, "tasks": [
-          { "id": "1.1", "name": "Benefits of the AWS Cloud" },
-          { "id": "1.2", "name": "Design principles of the AWS Cloud" },
-          { "id": "1.3", "name": "Migration benefits and strategies" },
-          { "id": "1.4", "name": "Cloud economics" }
-        ]},
-        { "n": 2, "name": "Security and Compliance", "weight": 30, "tasks": [
-          { "id": "2.1", "name": "The shared responsibility model" },
-          { "id": "2.2", "name": "Security, governance and compliance concepts" },
-          { "id": "2.3", "name": "Access management capabilities" },
-          { "id": "2.4", "name": "Components and resources for security" }
-        ]},
-        { "n": 3, "name": "Cloud Technology and Services", "weight": 34, "tasks": [
-          { "id": "3.1", "name": "Deploying and operating in the AWS Cloud" },
-          { "id": "3.2", "name": "AWS global infrastructure" },
-          { "id": "3.3", "name": "Compute services" },
-          { "id": "3.4", "name": "Database services" },
-          { "id": "3.5", "name": "Network services" },
-          { "id": "3.6", "name": "Storage services" },
-          { "id": "3.7", "name": "AI/ML and analytics services" },
-          { "id": "3.8", "name": "Other in-scope service categories" }
-        ]},
-        { "n": 4, "name": "Billing, Pricing and Support", "weight": 12, "tasks": [
-          { "id": "4.1", "name": "Pricing models" },
-          { "id": "4.2", "name": "Billing, budget and cost management" },
-          { "id": "4.3", "name": "Technical resources and Support plans" }
-        ]}
-      ]
+        {
+          "n": 1,
+          "name": "Cloud Concepts",
+          "weight": 24,
+          "tasks": [
+            {
+              "id": "1.1",
+              "name": "Benefits of the AWS Cloud"
+            },
+            {
+              "id": "1.2",
+              "name": "Design principles of the AWS Cloud"
+            },
+            {
+              "id": "1.3",
+              "name": "Migration benefits and strategies"
+            },
+            {
+              "id": "1.4",
+              "name": "Cloud economics"
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "name": "Security and Compliance",
+          "weight": 30,
+          "tasks": [
+            {
+              "id": "2.1",
+              "name": "The shared responsibility model"
+            },
+            {
+              "id": "2.2",
+              "name": "Security, governance and compliance concepts"
+            },
+            {
+              "id": "2.3",
+              "name": "Access management capabilities"
+            },
+            {
+              "id": "2.4",
+              "name": "Components and resources for security"
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "name": "Cloud Technology and Services",
+          "weight": 34,
+          "tasks": [
+            {
+              "id": "3.1",
+              "name": "Deploying and operating in the AWS Cloud"
+            },
+            {
+              "id": "3.2",
+              "name": "AWS global infrastructure"
+            },
+            {
+              "id": "3.3",
+              "name": "Compute services"
+            },
+            {
+              "id": "3.4",
+              "name": "Database services"
+            },
+            {
+              "id": "3.5",
+              "name": "Network services"
+            },
+            {
+              "id": "3.6",
+              "name": "Storage services"
+            },
+            {
+              "id": "3.7",
+              "name": "AI/ML and analytics services"
+            },
+            {
+              "id": "3.8",
+              "name": "Other in-scope service categories"
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "name": "Billing, Pricing and Support",
+          "weight": 12,
+          "tasks": [
+            {
+              "id": "4.1",
+              "name": "Pricing models"
+            },
+            {
+              "id": "4.2",
+              "name": "Billing, budget and cost management"
+            },
+            {
+              "id": "4.3",
+              "name": "Technical resources and Support plans"
+            }
+          ]
+        }
+      ],
+      "count": 300
     },
     "aif": {
       "code": "AIF-C01",
@@ -52,35 +142,111 @@
       "ink": "teal",
       "tagline": "What AI, ML and generative AI are, when to use which AWS service, and how to use them responsibly and securely.",
       "audience": "Anyone who works with AI on AWS. No coding or model-building required.",
-      "format": { "questions": 65, "scored": 50, "minutes": 90, "pass": 700, "scale": "100–1000", "fee": "USD 100", "types": "Multiple choice, multiple response, ordering, matching and case study" },
+      "format": {
+        "questions": 65,
+        "scored": 50,
+        "minutes": 90,
+        "pass": 700,
+        "scale": "100–1000",
+        "fee": "USD 100",
+        "types": "Multiple choice, multiple response, ordering, matching and case study"
+      },
       "prepWeeks": "2–4",
       "guide": "https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.html",
       "domains": [
-        { "n": 1, "name": "Fundamentals of AI and ML", "weight": 20, "tasks": [
-          { "id": "1.1", "name": "Basic AI concepts and terminology" },
-          { "id": "1.2", "name": "Practical use cases for AI" },
-          { "id": "1.3", "name": "The ML development lifecycle" }
-        ]},
-        { "n": 2, "name": "Fundamentals of Generative AI", "weight": 24, "tasks": [
-          { "id": "2.1", "name": "Basic concepts of generative AI" },
-          { "id": "2.2", "name": "Capabilities and limitations of generative AI" },
-          { "id": "2.3", "name": "AWS infrastructure for generative AI" }
-        ]},
-        { "n": 3, "name": "Applications of Foundation Models", "weight": 28, "tasks": [
-          { "id": "3.1", "name": "Design considerations for FM applications" },
-          { "id": "3.2", "name": "Prompt engineering techniques" },
-          { "id": "3.3", "name": "Training and fine-tuning foundation models" },
-          { "id": "3.4", "name": "Evaluating foundation model performance" }
-        ]},
-        { "n": 4, "name": "Guidelines for Responsible AI", "weight": 14, "tasks": [
-          { "id": "4.1", "name": "Developing responsible AI systems" },
-          { "id": "4.2", "name": "Transparent and explainable models" }
-        ]},
-        { "n": 5, "name": "Security, Compliance and Governance for AI", "weight": 14, "tasks": [
-          { "id": "5.1", "name": "Securing AI systems" },
-          { "id": "5.2", "name": "Governance and compliance for AI" }
-        ]}
-      ]
+        {
+          "n": 1,
+          "name": "Fundamentals of AI and ML",
+          "weight": 20,
+          "tasks": [
+            {
+              "id": "1.1",
+              "name": "Basic AI concepts and terminology"
+            },
+            {
+              "id": "1.2",
+              "name": "Practical use cases for AI"
+            },
+            {
+              "id": "1.3",
+              "name": "The ML development lifecycle"
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "name": "Fundamentals of Generative AI",
+          "weight": 24,
+          "tasks": [
+            {
+              "id": "2.1",
+              "name": "Basic concepts of generative AI"
+            },
+            {
+              "id": "2.2",
+              "name": "Capabilities and limitations of generative AI"
+            },
+            {
+              "id": "2.3",
+              "name": "AWS infrastructure for generative AI"
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "name": "Applications of Foundation Models",
+          "weight": 28,
+          "tasks": [
+            {
+              "id": "3.1",
+              "name": "Design considerations for FM applications"
+            },
+            {
+              "id": "3.2",
+              "name": "Prompt engineering techniques"
+            },
+            {
+              "id": "3.3",
+              "name": "Training and fine-tuning foundation models"
+            },
+            {
+              "id": "3.4",
+              "name": "Evaluating foundation model performance"
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "name": "Guidelines for Responsible AI",
+          "weight": 14,
+          "tasks": [
+            {
+              "id": "4.1",
+              "name": "Developing responsible AI systems"
+            },
+            {
+              "id": "4.2",
+              "name": "Transparent and explainable models"
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "name": "Security, Compliance and Governance for AI",
+          "weight": 14,
+          "tasks": [
+            {
+              "id": "5.1",
+              "name": "Securing AI systems"
+            },
+            {
+              "id": "5.2",
+              "name": "Governance and compliance for AI"
+            }
+          ]
+        }
+      ],
+      "count": 300
     },
     "mla": {
       "code": "MLA-C02",
@@ -90,32 +256,97 @@
       "ink": "ultramarine",
       "tagline": "Build, ship and run ML and generative AI on AWS: data prep, training, deployment, MLOps, monitoring and security.",
       "audience": "People who build ML systems. About a year of hands-on SageMaker AI experience helps.",
-      "format": { "questions": 65, "scored": 50, "minutes": 130, "pass": 720, "scale": "100–1000", "fee": "USD 150", "types": "Multiple choice, multiple response, ordering, matching and case study" },
+      "format": {
+        "questions": 65,
+        "scored": 50,
+        "minutes": 130,
+        "pass": 720,
+        "scale": "100–1000",
+        "fee": "USD 150",
+        "types": "Multiple choice, multiple response, ordering, matching and case study"
+      },
       "prepWeeks": "4–6",
       "guide": "https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-02/mla-02-comparison.html",
       "versionNote": "MLA-C02 replaced MLA-C01 in English in late September 2026. It keeps the four domains, renames them for ML and AI, and adds generative AI: Amazon Bedrock, RAG, vector stores, agents, guardrails and foundation model evaluation. Task titles here are short summaries; check the official guide for exact wording.",
       "domains": [
-        { "n": 1, "name": "Data Preparation for ML and AI", "weight": 28, "tasks": [
-          { "id": "1.1", "name": "Collect, ingest and store data (incl. vector stores)" },
-          { "id": "1.2", "name": "Transform data and engineer features" },
-          { "id": "1.3", "name": "Ensure data integrity and prepare data for modelling" }
-        ]},
-        { "n": 2, "name": "ML Model and Foundation Model Development", "weight": 24, "tasks": [
-          { "id": "2.1", "name": "Choose a modelling approach (incl. foundation models)" },
-          { "id": "2.2", "name": "Train, tune and fine-tune models" },
-          { "id": "2.3", "name": "Analyse and evaluate model performance" }
-        ]},
-        { "n": 3, "name": "Deployment and Orchestration of ML and AI Workflows", "weight": 24, "tasks": [
-          { "id": "3.1", "name": "Select deployment infrastructure" },
-          { "id": "3.2", "name": "Create and script infrastructure" },
-          { "id": "3.3", "name": "Orchestrate workflows and CI/CD pipelines" }
-        ]},
-        { "n": 4, "name": "Operating, Monitoring and Securing ML and AI Solutions", "weight": 24, "tasks": [
-          { "id": "4.1", "name": "Monitor model inference and AI applications" },
-          { "id": "4.2", "name": "Optimize ML and AI infrastructure cost and performance" },
-          { "id": "4.3", "name": "Secure ML and AI resources" }
-        ]}
-      ]
+        {
+          "n": 1,
+          "name": "Data Preparation for ML and AI",
+          "weight": 28,
+          "tasks": [
+            {
+              "id": "1.1",
+              "name": "Collect, ingest and store data (incl. vector stores)"
+            },
+            {
+              "id": "1.2",
+              "name": "Transform data and engineer features"
+            },
+            {
+              "id": "1.3",
+              "name": "Ensure data integrity and prepare data for modelling"
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "name": "ML Model and Foundation Model Development",
+          "weight": 24,
+          "tasks": [
+            {
+              "id": "2.1",
+              "name": "Choose a modelling approach (incl. foundation models)"
+            },
+            {
+              "id": "2.2",
+              "name": "Train, tune and fine-tune models"
+            },
+            {
+              "id": "2.3",
+              "name": "Analyse and evaluate model performance"
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "name": "Deployment and Orchestration of ML and AI Workflows",
+          "weight": 24,
+          "tasks": [
+            {
+              "id": "3.1",
+              "name": "Select deployment infrastructure"
+            },
+            {
+              "id": "3.2",
+              "name": "Create and script infrastructure"
+            },
+            {
+              "id": "3.3",
+              "name": "Orchestrate workflows and CI/CD pipelines"
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "name": "Operating, Monitoring and Securing ML and AI Solutions",
+          "weight": 24,
+          "tasks": [
+            {
+              "id": "4.1",
+              "name": "Monitor model inference and AI applications"
+            },
+            {
+              "id": "4.2",
+              "name": "Optimize ML and AI infrastructure cost and performance"
+            },
+            {
+              "id": "4.3",
+              "name": "Secure ML and AI resources"
+            }
+          ]
+        }
+      ],
+      "count": 300
     }
   }
 }

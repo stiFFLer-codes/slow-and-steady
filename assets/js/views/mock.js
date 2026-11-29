@@ -92,6 +92,7 @@ function runView(ctx, ex) {
       <button class="btn small primary" id="finishBtn">Finish</button>
     </div></div>
     <div class="narrow">
+      <h1 class="sr-only">${esc(ex.meta.code)} mock exam in progress</h1>
       <div id="qslot"></div>
       <div class="q-actions">
         <button class="btn ghost" id="prevBtn">${icon('back')} Previous</button>

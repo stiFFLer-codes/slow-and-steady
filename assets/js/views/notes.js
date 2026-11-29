@@ -3,23 +3,23 @@ import { store } from '../store.js';
 import { loadExam, minutesFor } from '../data.js';
 
 export function renderBlock(b) {
-  const title = b.title ? `<h3 class="blk-title">${md(b.title)}</h3>` : '';
+  const title = b.title ? `<h2 class="blk-title">${md(b.title)}</h2>` : '';
   switch (b.type) {
     case 'clues':
-      return `<section class="blk">${title || '<h3 class="blk-title">Spot it in a question</h3>'}<ul class="clues">${(b.items || []).map(([c, a]) => `<li><span class="c"><mark class="hl">${md(c)}</mark></span><span class="arr" aria-hidden="true">→</span><span class="a">${md(a)}</span></li>`).join('')}</ul></section>`;
+      return `<section class="blk">${title || '<h2 class="blk-title">Spot it in a question</h2>'}<ul class="clues">${(b.items || []).map(([c, a]) => `<li><span class="c"><mark class="hl">${md(c)}</mark></span><span class="arr" aria-hidden="true">→</span><span class="a">${md(a)}</span></li>`).join('')}</ul></section>`;
     case 'table':
       return `<section class="blk">${title}<div class="tbl-wrap"><table class="tbl"><thead><tr>${(b.head || []).map((h) => `<th scope="col">${md(h)}</th>`).join('')}</tr></thead><tbody>${(b.rows || []).map((r) => `<tr>${r.map((c) => `<td>${md(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div></section>`;
     case 'pair':
-      return `<section class="blk"><h3 class="blk-title">Easy to mix up</h3><div class="pair">
-        <div class="pair-side"><h4>${md(b.a)}</h4>${b.ta ? `<p>${md(b.ta)}</p>` : ''}</div>
-        <div class="pair-side"><h4>${md(b.b)}</h4>${b.tb ? `<p>${md(b.tb)}</p>` : ''}</div>
+      return `<section class="blk"><h2 class="blk-title">Easy to mix up</h2><div class="pair">
+        <div class="pair-side"><h3>${md(b.a)}</h3>${b.ta ? `<p>${md(b.ta)}</p>` : ''}</div>
+        <div class="pair-side"><h3>${md(b.b)}</h3>${b.tb ? `<p>${md(b.tb)}</p>` : ''}</div>
         <p class="pair-rule"><b>Rule</b>${md(b.rule)}</p></div></section>`;
     case 'list':
       return `<section class="blk">${title}<ul class="listblk">${(b.items || []).map((i) => `<li>${md(i)}</li>`).join('')}</ul></section>`;
     case 'remember':
-      return `<aside class="blk margin-note remember"><span class="lbl">Remember</span>${md(b.text)}</aside>`;
+      return `<div class="blk margin-note remember" role="note"><span class="lbl">Remember</span>${md(b.text)}</div>`;
     case 'trap':
-      return `<aside class="blk margin-note trap"><span class="lbl">Trap</span>${md(b.text)}</aside>`;
+      return `<div class="blk margin-note trap" role="note"><span class="lbl">Trap</span>${md(b.text)}</div>`;
     default:
       return '';
   }

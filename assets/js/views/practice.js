@@ -140,7 +140,7 @@ export default async function practice({ examKey, query, main, setTitle, onLeave
   const session = buildSession(ex, query);
   if (!session) return setupView(ex, main);
   if (!session.list.length) {
-    main.innerHTML = `<div class="narrow"><div class="empty reveal"><h3>${esc(session.title)}</h3><p>${esc(session.empty || 'No questions match this filter yet.')}</p><a class="btn" href="#/${ex.key}/practice">Choose something else</a></div></div>`;
+    main.innerHTML = `<div class="narrow"><div class="empty reveal"><h1 style="font-size:var(--fs-xl);margin-bottom:var(--s-2)">${esc(session.title)}</h1><p>${esc(session.empty || 'No questions match this filter yet.')}</p><a class="btn" href="#/${ex.key}/practice">Choose something else</a></div></div>`;
     return;
   }
 
@@ -152,8 +152,9 @@ export default async function practice({ examKey, query, main, setTitle, onLeave
   let revealed = false;
 
   main.innerHTML = `<div class="narrow">
+    <h1 class="sr-only">Practice: ${esc(session.title)}</h1>
     <div class="session-top">
-      <div class="spread"><span class="title">${esc(session.title)}</span><span class="mono" id="counter"></span></div>
+      <div class="spread"><span class="title" aria-hidden="true">${esc(session.title)}</span><span class="mono" id="counter"></span></div>
       <div class="dots" aria-hidden="true">${list.map(() => '<i></i>').join('')}</div>
     </div>
     <div id="qslot"></div>

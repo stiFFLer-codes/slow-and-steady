@@ -110,13 +110,13 @@ mark { background: none; color: inherit; }
 /* ---------- segmented control / chips */
 .seg { display: inline-flex; padding: 4px; background: var(--paper-sunk); border-radius: 12px; gap: 2px; flex-wrap: wrap; }
 .seg button { min-height: 38px; padding: 0 14px; border-radius: 9px; font-weight: 650; font-size: var(--fs-sm); color: var(--ink-2); }
-.seg button[aria-pressed="true"] { background: var(--card); color: var(--ink); box-shadow: 0 1px 0 var(--rule-strong), 0 1px 3px rgba(0,0,0,.06); }
+.seg button[aria-pressed="true"], .seg button[aria-selected="true"] { background: var(--card); color: var(--ink); box-shadow: 0 1px 0 var(--rule-strong), 0 1px 3px rgba(0,0,0,.06); }
 .chips { display: flex; flex-wrap: wrap; gap: var(--s-2); }
 .chip { display: inline-flex; align-items: center; gap: 8px; min-height: 42px; padding: 0 14px; border-radius: 12px; border: 1.5px solid var(--rule-strong); background: var(--card); font-weight: 600; font-size: var(--fs-sm); text-align: left; transition: border-color var(--t-fast), background var(--t-fast); }
 .chip:hover { border-color: var(--ink-3); }
 .chip[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); color: var(--ink); }
 .chip .count { font-family: var(--font-mono); font-size: var(--fs-2xs); color: var(--ink-3); }
-select.select { appearance: none; min-height: 44px; padding: 0 40px 0 14px; border-radius: 12px; border: 1.5px solid var(--rule-strong); background: var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%23887f70' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m4 6 4 4 4-4'/%3E%3C/svg%3E") no-repeat right 14px center; max-width: 100%; font-weight: 600; font-size: var(--fs-sm); }
+select.select { flex: 1 1 240px; min-width: 0; width: 100%; appearance: none; min-height: 44px; padding: 0 40px 0 14px; border-radius: 12px; border: 1.5px solid var(--rule-strong); background: var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%23887f70' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m4 6 4 4 4-4'/%3E%3C/svg%3E") no-repeat right 14px center; max-width: 100%; font-weight: 600; font-size: var(--fs-sm); }
 
 /* ---------- question card */
 .qcard { background: var(--card); border: 1px solid var(--rule); border-radius: 18px; padding: var(--s-5); }
@@ -146,6 +146,11 @@ select.select { appearance: none; min-height: 44px; padding: 0 40px 0 14px; bord
 
 .q-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-3); margin-top: var(--s-5); }
 .q-actions .spacer { flex: 1; }
+@media (max-width: 560px) {
+  .q-actions .btn.primary { order: -1; flex: 1 1 100%; }
+  .q-actions .spacer { display: none; }
+  .q-actions #hint:empty { display: none; }
+}
 
 .feedback { margin-top: var(--s-5); padding-top: var(--s-5); border-top: 1px dashed var(--rule-strong); animation: rise 380ms var(--ease) both; }
 .verdict { display: flex; align-items: center; gap: 12px; font-family: var(--font-display); font-size: var(--fs-xl); font-weight: 560; }
@@ -174,6 +179,7 @@ select.select { appearance: none; min-height: 44px; padding: 0 40px 0 14px; bord
 .clues li { display: grid; grid-template-columns: 1fr; gap: 2px; padding: 12px 0; border-bottom: 1px solid var(--rule); }
 @media (min-width: 640px) { .clues li { grid-template-columns: minmax(0, 1.25fr) 24px minmax(0, 1fr); gap: 12px; align-items: baseline; } }
 .clues .c { color: var(--ink-2); }
+.clues .hl, .sheet-cols .hl { background-size: 100% 0.42em; background-position: 0 92%; }
 .clues .arr { color: var(--accent); font-family: var(--font-display); display: none; }
 @media (min-width: 640px) { .clues .arr { display: block; text-align: center; } }
 .clues .a { font-weight: 700; }
@@ -191,7 +197,7 @@ table.tbl { width: 100%; border-collapse: collapse; font-size: var(--fs-sm); }
 .pair-side { padding: var(--s-4); }
 .pair-side + .pair-side { border-top: 1px solid var(--rule); }
 @media (min-width: 640px) { .pair-side + .pair-side { border-top: 0; border-left: 1px solid var(--rule); } }
-.pair-side h4 { font-size: var(--fs-lg); margin-bottom: 4px; }
+.pair-side h2, .pair-side h3, .pair-side h4 { font-size: var(--fs-lg); margin-bottom: 4px; }
 .pair-side p { font-size: var(--fs-sm); color: var(--ink-2); }
 .pair-rule { grid-column: 1 / -1; padding: 12px var(--s-4); background: var(--accent-soft); border-top: 1px solid var(--rule); font-size: var(--fs-sm); }
 .pair-rule b { font-family: var(--font-mono); font-size: var(--fs-2xs); text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-right: 8px; }

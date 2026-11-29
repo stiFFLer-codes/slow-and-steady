@@ -1,2 +1,13 @@
-# Ignore question bank
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Never commit raw question sources or exports; only cleaned data in data/ belongs here
+raw/
+*.raw.json
 questions2.json
+field-notes-progress-*.json
+
+node_modules/

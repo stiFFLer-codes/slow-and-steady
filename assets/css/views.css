@@ -3,16 +3,17 @@
 /* ---------- home */
 .hero { display: grid; gap: var(--s-6); align-items: center; padding-top: var(--s-4); }
 @media (min-width: 960px) { .hero { grid-template-columns: 1.25fr 1fr; gap: var(--s-7); padding-top: var(--s-6); } }
-.hero .eyebrow { margin-bottom: var(--s-4); }
+.hero > div > .eyebrow { margin-bottom: var(--s-4); }
 .hero .lede { margin-top: var(--s-5); }
 .hero-cta { margin-top: var(--s-6); }
 .hero-note { margin-top: var(--s-3); font-size: var(--fs-sm); color: var(--ink-3); }
 
 .demo { position: relative; padding: var(--s-5); background: var(--card); border: 1px solid var(--rule-strong); border-radius: 18px; box-shadow: var(--shadow-lift); }
 .demo::before { content: ""; position: absolute; inset: 14px auto 14px -1px; width: 3px; background: var(--margin-line); border-radius: 3px; }
-.demo .eyebrow { display: flex; justify-content: space-between; gap: var(--s-3); }
+.demo-head { display: flex; justify-content: space-between; gap: var(--s-3); }
+.demo-pt { display: grid; gap: 2px; }
 .demo-stem { font-size: var(--fs-lg); line-height: 1.65; margin-top: var(--s-3); }
-.demo-ans { display: flex; align-items: center; gap: var(--s-3); margin-top: var(--s-5); padding-top: var(--s-4); border-top: 1px dashed var(--rule-strong); animation: rise 500ms var(--ease) 1200ms both; }
+.demo-ans { display: flex; align-items: flex-end; gap: var(--s-3); margin-top: var(--s-5); padding-top: var(--s-4); border-top: 1px dashed var(--rule-strong); animation: rise 500ms var(--ease) 1200ms both; }
 .demo-ans .arrow { font-family: var(--font-display); font-size: 1.6rem; color: var(--ink-3); line-height: 1; }
 .demo-ans strong { font-family: var(--font-display); font-size: var(--fs-xl); font-weight: 560; }
 .demo-foot { margin-top: var(--s-3); font-size: var(--fs-sm); color: var(--ink-3); }
