@@ -3,7 +3,7 @@
 **Free, open-source prep for three AWS certifications, with a patient tortoise sensei called Master Gui.**
 No sign-up, no ads, nothing to install. Your progress stays in your browser.
 
-**Live site:** _deploying to Vercel. The link goes here._
+**Live site: [slow-and-steady-ruddy.vercel.app](https://slow-and-steady-ruddy.vercel.app/)**
 
 ![Slow & Steady home page with Master Gui on a hill at dawn](assets/img/preview-home.jpg)
 
