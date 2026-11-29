@@ -1,0 +1,3017 @@
+{
+  "exam": "aif",
+  "intro": "AIF-C01 tests whether you can recognise the right idea or AWS service from a short scenario. It is not about coding. Read the domain notes in order, then drill the keyword, pair and trap lists until the matches feel automatic.",
+  "examday": [
+    "Read the last line of the question first so you know what is asked, then read the scenario for clue words.",
+    "Underline qualifiers like most cost-effective, least effort and best; they decide between two good answers.",
+    "Prefer managed services and prompt engineering when the stem asks for the simplest or cheapest option.",
+    "For multiple response questions, count how many answers are required and choose exactly that many.",
+    "Ordering and matching questions have no partial guessing: place the clearest items first and work inwards.",
+    "Flag a hard question and move on; there is no penalty for a wrong answer, so never leave one blank.",
+    "On case study questions, read the scenario once and keep its constraints (cost, data, latency) in mind for each question.",
+    "Keep an eye on the clock: about 80 seconds per question leaves time to review flagged ones."
+  ],
+  "plans": {
+    "2w": [
+      {
+        "when": "Days 1-2",
+        "do": "Read Domain 1 notes. Learn the learning types, metrics and ML lifecycle. Drill 10 questions."
+      },
+      {
+        "when": "Days 3-4",
+        "do": "Read Domain 2 notes. Focus on tokens, embeddings, limitations and Bedrock pricing."
+      },
+      {
+        "when": "Days 5-7",
+        "do": "Read Domain 3 notes slowly. Customisation ladder, RAG steps, prompts, and metrics. Drill 20 questions."
+      },
+      {
+        "when": "Days 8-9",
+        "do": "Read Domain 4 notes. Dimensions of responsible AI, Clarify and Model Monitor."
+      },
+      {
+        "when": "Days 10-11",
+        "do": "Read Domain 5 notes. Security service one-liners and governance standards."
+      },
+      {
+        "when": "Day 12",
+        "do": "Go through all keywords and pairs flashcards twice."
+      },
+      {
+        "when": "Day 13",
+        "do": "Take a full timed practice exam and review every miss against the notes."
+      },
+      {
+        "when": "Day 14",
+        "do": "Read the traps list and the exam-day tactics. Rest early."
+      }
+    ],
+    "4w": [
+      {
+        "when": "Week 1",
+        "do": "Domains 1 and 2. Read the notes, then drill 10 practice questions per task."
+      },
+      {
+        "when": "Week 2",
+        "do": "Domain 3. Spend extra time on RAG, fine-tuning choices and evaluation metrics."
+      },
+      {
+        "when": "Week 3",
+        "do": "Domains 4 and 5. Pair each service with its one job and its clue words."
+      },
+      {
+        "when": "Week 4",
+        "do": "Flashcards for keywords, pairs and traps. Two timed practice exams, and review every miss."
+      }
+    ]
+  },
+  "keywords": [
+    {
+      "k": "cheapest way to change tone, style or format",
+      "a": "Prompt engineering",
+      "d": 1
+    },
+    {
+      "k": "custom fine-tuned model, steady production traffic",
+      "a": "Bedrock Provisioned Throughput",
+      "d": 2
+    },
+    {
+      "k": "variable or unpredictable load, no commitment",
+      "a": "Bedrock On-Demand",
+      "d": 1
+    },
+    {
+      "k": "large non-real-time job at lowest cost",
+      "a": "Bedrock Batch inference",
+      "d": 2
+    },
+    {
+      "k": "stop made-up facts using company documents",
+      "a": "RAG / Knowledge Bases for Amazon Bedrock",
+      "d": 1
+    },
+    {
+      "k": "verify answer is grounded in the source",
+      "a": "Guardrails contextual grounding check",
+      "d": 3
+    },
+    {
+      "k": "block specific subjects such as competitor products",
+      "a": "Guardrails denied topics",
+      "d": 2
+    },
+    {
+      "k": "mask PII in model responses at runtime",
+      "a": "Guardrails sensitive information filter",
+      "d": 2
+    },
+    {
+      "k": "block hate, violence or sexual content",
+      "a": "Guardrails content filters",
+      "d": 1
+    },
+    {
+      "k": "multi-step task, call APIs, take action",
+      "a": "Agents for Amazon Bedrock",
+      "d": 1
+    },
+    {
+      "k": "labeled prompt and answer pairs for a task",
+      "a": "Fine-tuning",
+      "d": 2
+    },
+    {
+      "k": "raw unlabeled domain documents",
+      "a": "Continued pre-training",
+      "d": 2
+    },
+    {
+      "k": "small model that copies a large one",
+      "a": "Model distillation",
+      "d": 3
+    },
+    {
+      "k": "try generative AI free, no code",
+      "a": "PartyRock",
+      "d": 2
+    },
+    {
+      "k": "generate images with AWS models",
+      "a": "Amazon Nova Canvas",
+      "d": 2
+    },
+    {
+      "k": "generate video with AWS models",
+      "a": "Amazon Nova Reel",
+      "d": 2
+    },
+    {
+      "k": "speech with AWS models",
+      "a": "Amazon Nova Sonic",
+      "d": 3
+    },
+    {
+      "k": "text embeddings for RAG",
+      "a": "Amazon Titan Text Embeddings",
+      "d": 2
+    },
+    {
+      "k": "log every prompt and response",
+      "a": "Model invocation logging",
+      "d": 2
+    },
+    {
+      "k": "how much text fits in one request",
+      "a": "Context window",
+      "d": 1
+    },
+    {
+      "k": "more diverse, creative output",
+      "a": "Raise temperature",
+      "d": 1
+    },
+    {
+      "k": "consistent, repeatable output",
+      "a": "Lower temperature",
+      "d": 1
+    },
+    {
+      "k": "confident but wrong answer",
+      "a": "Hallucination",
+      "d": 1
+    },
+    {
+      "k": "different answers to the same prompt",
+      "a": "Nondeterminism",
+      "d": 2
+    },
+    {
+      "k": "sentiment, entities, key phrases in text",
+      "a": "Amazon Comprehend",
+      "d": 1
+    },
+    {
+      "k": "objects, faces, unsafe images or video",
+      "a": "Amazon Rekognition",
+      "d": 1
+    },
+    {
+      "k": "text and tables from scanned forms",
+      "a": "Amazon Textract",
+      "d": 1
+    },
+    {
+      "k": "speech to text, call recordings",
+      "a": "Amazon Transcribe",
+      "d": 1
+    },
+    {
+      "k": "text to lifelike speech",
+      "a": "Amazon Polly",
+      "d": 1
+    },
+    {
+      "k": "translate between languages",
+      "a": "Amazon Translate",
+      "d": 1
+    },
+    {
+      "k": "chatbot with intents",
+      "a": "Amazon Lex",
+      "d": 1
+    },
+    {
+      "k": "natural language search over internal documents",
+      "a": "Amazon Kendra",
+      "d": 2
+    },
+    {
+      "k": "recommendations from user behaviour",
+      "a": "Amazon Personalize",
+      "d": 1
+    },
+    {
+      "k": "employee assistant over company data",
+      "a": "Amazon Q Business",
+      "d": 2
+    },
+    {
+      "k": "code generation and debugging assistant",
+      "a": "Amazon Q Developer",
+      "d": 1
+    },
+    {
+      "k": "no ML knowledge, point and click model building",
+      "a": "SageMaker Canvas",
+      "d": 2
+    },
+    {
+      "k": "AutoML that shows generated code",
+      "a": "SageMaker Autopilot",
+      "d": 3
+    },
+    {
+      "k": "pre-trained models to deploy yourself",
+      "a": "SageMaker AI JumpStart",
+      "d": 2
+    },
+    {
+      "k": "human annotators label training data",
+      "a": "SageMaker Ground Truth",
+      "d": 2
+    },
+    {
+      "k": "human review of low-confidence predictions",
+      "a": "Amazon Augmented AI (A2I)",
+      "d": 2
+    },
+    {
+      "k": "visual data preparation",
+      "a": "SageMaker Data Wrangler",
+      "d": 3
+    },
+    {
+      "k": "reusable features across teams",
+      "a": "SageMaker Feature Store",
+      "d": 3
+    },
+    {
+      "k": "bias detection and explainability",
+      "a": "SageMaker Clarify",
+      "d": 1
+    },
+    {
+      "k": "drift after deployment",
+      "a": "SageMaker Model Monitor",
+      "d": 2
+    },
+    {
+      "k": "document model purpose and limits",
+      "a": "SageMaker Model Cards",
+      "d": 2
+    },
+    {
+      "k": "version and approve models",
+      "a": "SageMaker Model Registry",
+      "d": 3
+    },
+    {
+      "k": "automate ML pipeline, CI/CD for ML",
+      "a": "SageMaker Pipelines",
+      "d": 3
+    },
+    {
+      "k": "Pay only per call, no servers, infrequent traffic",
+      "a": "SageMaker Serverless Inference",
+      "d": 3
+    },
+    {
+      "k": "who called the API",
+      "a": "AWS CloudTrail",
+      "d": 1
+    },
+    {
+      "k": "find PII in S3",
+      "a": "Amazon Macie",
+      "d": 1
+    },
+    {
+      "k": "detect threats from unusual activity",
+      "a": "Amazon GuardDuty",
+      "d": 2
+    },
+    {
+      "k": "scan for software vulnerabilities",
+      "a": "Amazon Inspector",
+      "d": 2
+    },
+    {
+      "k": "are resources configured to the rules",
+      "a": "AWS Config",
+      "d": 2
+    },
+    {
+      "k": "download AWS compliance reports",
+      "a": "AWS Artifact",
+      "d": 1
+    },
+    {
+      "k": "automate evidence for my audit",
+      "a": "AWS Audit Manager",
+      "d": 2
+    },
+    {
+      "k": "manage encryption keys",
+      "a": "AWS KMS",
+      "d": 1
+    },
+    {
+      "k": "keep model traffic off the public internet",
+      "a": "PrivateLink / VPC endpoint",
+      "d": 2
+    },
+    {
+      "k": "most responsibility for security of the AI",
+      "a": "Scoping Matrix scope 5 (self-trained)",
+      "d": 3
+    },
+    {
+      "k": "summarisation quality",
+      "a": "ROUGE",
+      "d": 1
+    },
+    {
+      "k": "machine translation quality",
+      "a": "BLEU",
+      "d": 1
+    },
+    {
+      "k": "semantic similarity, paraphrase",
+      "a": "BERTScore",
+      "d": 2
+    },
+    {
+      "k": "false negatives are costly",
+      "a": "Recall",
+      "d": 1
+    },
+    {
+      "k": "false positives are costly",
+      "a": "Precision",
+      "d": 1
+    },
+    {
+      "k": "imbalanced classes",
+      "a": "F1 score",
+      "d": 1
+    },
+    {
+      "k": "predict a number",
+      "a": "Regression, RMSE",
+      "d": 2
+    },
+    {
+      "k": "agents learn from rewards",
+      "a": "Reinforcement learning",
+      "d": 1
+    },
+    {
+      "k": "group customers without labels",
+      "a": "Unsupervised clustering",
+      "d": 1
+    },
+    {
+      "k": "humans rank outputs to align the model",
+      "a": "RLHF",
+      "d": 3
+    },
+    {
+      "k": "step-by-step reasoning prompt",
+      "a": "Chain-of-thought",
+      "d": 1
+    },
+    {
+      "k": "show examples in the prompt",
+      "a": "Few-shot prompting",
+      "d": 1
+    },
+    {
+      "k": "ignore previous instructions",
+      "a": "Prompt injection",
+      "d": 1
+    },
+    {
+      "k": "good on training, poor in production",
+      "a": "Overfitting",
+      "d": 1
+    },
+    {
+      "k": "management system standard for AI",
+      "a": "ISO 42001",
+      "d": 3
+    },
+    {
+      "k": "risk-tiered AI law in the EU",
+      "a": "EU AI Act",
+      "d": 3
+    }
+  ],
+  "pairs": [
+    {
+      "a": "Bedrock",
+      "b": "SageMaker AI",
+      "rule": "Bedrock uses existing foundation models by API. SageMaker AI builds and deploys your own models.",
+      "ta": "Serverless; FMs, RAG, agents, guardrails",
+      "tb": "Full ML lifecycle; training, tuning, hosting",
+      "d": 1
+    },
+    {
+      "a": "Ground Truth",
+      "b": "Amazon A2I",
+      "rule": "Ground Truth labels training data. A2I reviews live predictions.",
+      "ta": "Before training; human annotators",
+      "tb": "After deployment; confidence threshold triggers review",
+      "d": 2
+    },
+    {
+      "a": "SageMaker Canvas",
+      "b": "SageMaker Autopilot",
+      "rule": "Canvas is no-code for business users. Autopilot is AutoML that shows its code.",
+      "ta": "Point and click, no ML knowledge",
+      "tb": "Auto-selects the best model and gives notebooks",
+      "d": 2
+    },
+    {
+      "a": "SageMaker Clarify",
+      "b": "Model Monitor",
+      "rule": "Clarify checks bias and explains around development. Model Monitor watches drift in production.",
+      "ta": "Bias metrics, Shapley values",
+      "tb": "Data, quality and bias drift over time",
+      "d": 2
+    },
+    {
+      "a": "CloudTrail",
+      "b": "AWS Config",
+      "rule": "CloudTrail records who did what. Config records what a resource looks like.",
+      "ta": "API call history with identity and time",
+      "tb": "Resource settings and rule compliance",
+      "d": 2
+    },
+    {
+      "a": "CloudTrail",
+      "b": "CloudWatch",
+      "rule": "CloudTrail is the audit log. CloudWatch is for metrics, logs and alarms.",
+      "ta": "Who called what, when",
+      "tb": "Performance metrics, alarms, dashboards",
+      "d": 2
+    },
+    {
+      "a": "AWS Artifact",
+      "b": "Audit Manager",
+      "rule": "Artifact downloads AWS's reports. Audit Manager builds your own evidence.",
+      "ta": "SOC, ISO, PCI documents from AWS",
+      "tb": "Automated evidence for your audits",
+      "d": 2
+    },
+    {
+      "a": "GuardDuty",
+      "b": "Inspector",
+      "rule": "GuardDuty finds active threats. Inspector finds software vulnerabilities.",
+      "ta": "Threat detection from logs and traffic",
+      "tb": "Vulnerability scanning of workloads",
+      "d": 2
+    },
+    {
+      "a": "Macie",
+      "b": "GuardDuty",
+      "rule": "Macie finds sensitive data in S3. GuardDuty finds suspicious activity.",
+      "ta": "PII discovery",
+      "tb": "Threat detection",
+      "d": 2
+    },
+    {
+      "a": "Fine-tuning",
+      "b": "Continued pre-training",
+      "rule": "Fine-tuning uses labeled pairs for a task. Continued pre-training uses raw text for domain knowledge.",
+      "ta": "JSONL prompt and answer pairs",
+      "tb": "Large unlabeled documents",
+      "d": 2
+    },
+    {
+      "a": "Fine-tuning",
+      "b": "RAG",
+      "rule": "Fine-tuning changes the model. RAG adds fresh context to the prompt without changing it.",
+      "ta": "Updates weights; fixed knowledge",
+      "tb": "No weight change; current knowledge",
+      "d": 1
+    },
+    {
+      "a": "Knowledge Bases",
+      "b": "Agents",
+      "rule": "A knowledge base retrieves and answers. An agent plans and takes actions.",
+      "ta": "Retrieve, augment, generate",
+      "tb": "Reason, call APIs, loop",
+      "d": 2
+    },
+    {
+      "a": "On-Demand",
+      "b": "Provisioned Throughput",
+      "rule": "On-Demand is pay per token with no commitment. Provisioned reserves capacity and is needed for custom models.",
+      "ta": "Variable load, experiments",
+      "tb": "Steady load, custom models",
+      "d": 1
+    },
+    {
+      "a": "Guardrails",
+      "b": "RAG",
+      "rule": "Guardrails filter and check output. RAG prevents wrong facts by grounding the prompt.",
+      "ta": "Filters, denied topics, PII masking",
+      "tb": "Retrieves real documents",
+      "d": 3
+    },
+    {
+      "a": "Kendra",
+      "b": "Q Business",
+      "rule": "Kendra is search. Q Business is a chat assistant over company data.",
+      "ta": "Semantic search returning passages",
+      "tb": "Conversational answers and actions",
+      "d": 2
+    },
+    {
+      "a": "Lex",
+      "b": "Q Business",
+      "rule": "Lex builds intent-based bots. Q Business answers from company knowledge.",
+      "ta": "Defined intents and slots",
+      "tb": "Open knowledge questions",
+      "d": 3
+    },
+    {
+      "a": "Rekognition",
+      "b": "Textract",
+      "rule": "Rekognition reads images and video. Textract reads documents.",
+      "ta": "Objects, faces, moderation, text in photos",
+      "tb": "Text, tables, forms from scans",
+      "d": 2
+    },
+    {
+      "a": "Transcribe",
+      "b": "Polly",
+      "rule": "Transcribe turns speech into text. Polly turns text into speech.",
+      "ta": "Audio to text",
+      "tb": "Text to audio",
+      "d": 1
+    },
+    {
+      "a": "Comprehend",
+      "b": "Translate",
+      "rule": "Comprehend understands text. Translate converts it to another language.",
+      "ta": "Sentiment, entities, PII",
+      "tb": "Language to language",
+      "d": 3
+    },
+    {
+      "a": "Precision",
+      "b": "Recall",
+      "rule": "Precision cares about false positives. Recall cares about false negatives.",
+      "ta": "TP / (TP + FP)",
+      "tb": "TP / (TP + FN)",
+      "d": 1
+    },
+    {
+      "a": "ROUGE",
+      "b": "BLEU",
+      "rule": "ROUGE scores summaries. BLEU scores translations.",
+      "ta": "Recall-oriented overlap",
+      "tb": "Precision-oriented overlap",
+      "d": 1
+    },
+    {
+      "a": "Overfitting",
+      "b": "Underfitting",
+      "rule": "Overfitting is strong on training only. Underfitting is weak on both.",
+      "ta": "Good train, poor new data",
+      "tb": "Poor on both",
+      "d": 1
+    },
+    {
+      "a": "Prompt injection",
+      "b": "Jailbreaking",
+      "rule": "Injection hides instructions in input. Jailbreaking talks the model past its safety rules.",
+      "ta": "Overrides the system prompt",
+      "tb": "Bypasses safety restrictions",
+      "d": 2
+    },
+    {
+      "a": "Transparency",
+      "b": "Explainability",
+      "rule": "Transparency is openness about the system. Explainability is the reason for one output.",
+      "ta": "Documentation and disclosure",
+      "tb": "Feature importance, rationale",
+      "d": 2
+    },
+    {
+      "a": "Hallucination",
+      "b": "Nondeterminism",
+      "rule": "Hallucination is wrong content. Nondeterminism is varied but valid answers.",
+      "ta": "Confident falsehood",
+      "tb": "Same prompt, different wording",
+      "d": 2
+    },
+    {
+      "a": "Zero-shot",
+      "b": "Few-shot",
+      "rule": "Zero-shot gives no example. Few-shot gives a few.",
+      "ta": "Just the instruction",
+      "tb": "Instruction plus sample answers",
+      "d": 1
+    },
+    {
+      "a": "Training",
+      "b": "Inference",
+      "rule": "Training builds the model. Inference uses it.",
+      "ta": "Learn from data",
+      "tb": "Predict for new input",
+      "d": 1
+    },
+    {
+      "a": "Supervised",
+      "b": "Unsupervised",
+      "rule": "Supervised learns from labels. Unsupervised finds structure without them.",
+      "ta": "Classify, regress",
+      "tb": "Cluster, detect anomalies",
+      "d": 1
+    },
+    {
+      "a": "Bedrock Guardrails",
+      "b": "IAM policy",
+      "rule": "Guardrails shape what content flows. IAM controls who may call the model.",
+      "ta": "Content filters at runtime",
+      "tb": "Identity and permissions",
+      "d": 3
+    },
+    {
+      "a": "Model Cards",
+      "b": "AI Service Cards",
+      "rule": "Model Cards describe your model. AI Service Cards describe an AWS service.",
+      "ta": "You write them in SageMaker",
+      "tb": "AWS publishes them",
+      "d": 3
+    },
+    {
+      "a": "Amazon Q Developer",
+      "b": "Amazon Q Business",
+      "rule": "Q Developer helps write code. Q Business helps employees find knowledge.",
+      "ta": "IDE, console, coding",
+      "tb": "Company documents and apps",
+      "d": 2
+    }
+  ],
+  "traps": [
+    {
+      "t": "BLEU for summarisation",
+      "x": "ROUGE is for summaries and BLEU is for translation. Some old banks have it backwards. Use the official mapping.",
+      "d": 1
+    },
+    {
+      "t": "Accuracy on rare events",
+      "x": "A fraud model that flags nothing can still be 99 percent accurate. With imbalanced data choose F1, precision or recall.",
+      "d": 1
+    },
+    {
+      "t": "More training time fixes overfitting",
+      "x": "It does not. Fix it with more or more varied data, regularisation or a simpler model.",
+      "d": 1
+    },
+    {
+      "t": "Custom model on On-Demand",
+      "x": "A custom fine-tuned model in Bedrock needs Provisioned Throughput. On-Demand is for base models.",
+      "d": 2
+    },
+    {
+      "t": "RAG versus Guardrails for hallucination",
+      "x": "RAG grounds the answer in real documents. Guardrails can check grounding but do not supply the facts.",
+      "d": 2
+    },
+    {
+      "t": "Clarify after deployment",
+      "x": "Drift in production is Model Monitor. Clarify is for bias and explanation around development.",
+      "d": 2
+    },
+    {
+      "t": "Temperature for tone",
+      "x": "Temperature changes randomness only. Tone and style come from the prompt.",
+      "d": 1
+    },
+    {
+      "t": "Fine-tuning for style",
+      "x": "Matching tone or brand voice is a prompt job. Fine-tuning is costly and slower.",
+      "d": 1
+    },
+    {
+      "t": "RMSE for churn",
+      "x": "Churn is yes or no, so it is classification. RMSE is for numeric predictions.",
+      "d": 2
+    },
+    {
+      "t": "Nondeterminism called hallucination",
+      "x": "Different but reasonable answers are nondeterminism. Only false content is hallucination.",
+      "d": 2
+    },
+    {
+      "t": "PII fixed after fine-tuning",
+      "x": "Remove PII before training. Guardrails cannot erase it from model weights.",
+      "d": 2
+    },
+    {
+      "t": "Text in images versus documents",
+      "x": "Text on a sign or photo points to Rekognition. Text in forms and PDFs points to Textract.",
+      "d": 2
+    },
+    {
+      "t": "ISO means everyone is certified",
+      "x": "An ISO certificate covers the management framework, not each person or system. It also does not hand off your responsibility.",
+      "d": 3
+    },
+    {
+      "t": "Most ownership of security",
+      "x": "Choose the option where you built the most. Training from scratch is the most ownership, using a public app the least.",
+      "d": 2
+    },
+    {
+      "t": "Qualifier words",
+      "x": "Most cost-effective, least effort and fastest change the answer. Prompt engineering and managed services usually win those.",
+      "d": 1
+    },
+    {
+      "t": "Familiar but wrong services",
+      "x": "CloudFront, EC2 and Fraud Detector often appear as distractors. Use them only when the scenario truly asks for delivery, compute or payment fraud.",
+      "d": 3
+    }
+  ],
+  "domains": [
+    {
+      "n": 1,
+      "intro": "Domain 1 is the vocabulary of AI and machine learning: what the terms mean, which kind of learning fits which problem, when AI is the wrong tool, and the steps a model goes through from idea to production. Questions describe a small scenario and ask you to name the concept or pick the matching AWS service. Learn the words once and these are quick marks.",
+      "tasks": [
+        {
+          "id": "1.1",
+          "summary": "Know the nested terms (AI, ML, deep learning, generative AI), the learning types, the data types, and the basic ideas of inference, bias and fit.",
+          "minutes": 7,
+          "blocks": [
+            {
+              "type": "table",
+              "title": "The nesting: each term sits inside the previous one",
+              "head": [
+                "Term",
+                "Plain meaning",
+                "Example"
+              ],
+              "rows": [
+                [
+                  "Artificial intelligence (AI)",
+                  "Software that does tasks that normally need human thinking",
+                  "Rule-based chatbot, route planner"
+                ],
+                [
+                  "Machine learning (ML)",
+                  "AI that learns patterns from data instead of hand-written rules",
+                  "Spam filter, price prediction"
+                ],
+                [
+                  "Deep learning",
+                  "ML using many-layered neural networks",
+                  "Image recognition, speech recognition"
+                ],
+                [
+                  "Generative AI",
+                  "Deep learning that creates new content",
+                  "Text, images, code, audio"
+                ],
+                [
+                  "Foundation model (FM)",
+                  "Very large model pre-trained on broad data, reused for many tasks",
+                  "Claude, Llama, Amazon Nova, Titan"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Learning types",
+              "head": [
+                "Type",
+                "Data",
+                "What it does",
+                "Example"
+              ],
+              "rows": [
+                [
+                  "Supervised",
+                  "Labeled",
+                  "Learns input to known answer",
+                  "Fraud yes/no, house price"
+                ],
+                [
+                  "Unsupervised",
+                  "Unlabeled",
+                  "Finds structure on its own",
+                  "Customer segments, anomalies"
+                ],
+                [
+                  "Reinforcement",
+                  "Rewards and penalties",
+                  "Agent learns by trial and error",
+                  "Game play, robot control"
+                ],
+                [
+                  "Self-supervised",
+                  "Unlabeled, labels made from the data itself",
+                  "How foundation models are pre-trained",
+                  "Predict the next word"
+                ],
+                [
+                  "Semi-supervised",
+                  "A little labeled, a lot unlabeled",
+                  "Cuts labeling cost",
+                  "Labeling a huge image set"
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "title": "Words you must be able to define",
+              "items": [
+                "**Training** builds the model from data. **Inference** uses the trained model to produce an output for new input.",
+                "**Features** are the input columns. The **label** is the answer you want the model to predict.",
+                "**Neural network**: layers of connected nodes that learn weights. **NLP** is language, **computer vision** is images and video.",
+                "**Bias** here means a model that is too simple. **Variance** means a model too sensitive to its training data.",
+                "**Overfitting**: great on training data, poor on new data. **Underfitting**: poor on both.",
+                "**Batch inference** scores many records offline. **Real-time inference** answers one request at a time with low latency."
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Kinds of data",
+              "head": [
+                "Kind",
+                "Meaning",
+                "Example"
+              ],
+              "rows": [
+                [
+                  "Structured",
+                  "Rows and columns with a fixed schema",
+                  "Sales table, CSV"
+                ],
+                [
+                  "Unstructured",
+                  "No fixed schema",
+                  "Emails, images, audio, PDFs"
+                ],
+                [
+                  "Labeled",
+                  "Each record has the right answer attached",
+                  "Photos tagged cat or dog"
+                ],
+                [
+                  "Time-series",
+                  "Values ordered by time",
+                  "Daily demand, sensor readings"
+                ],
+                [
+                  "Tabular",
+                  "Structured data used for classic ML",
+                  "Customer churn dataset"
+                ]
+              ]
+            },
+            {
+              "type": "clues",
+              "title": "Spot it in a question",
+              "items": [
+                [
+                  "group customers, no predefined categories",
+                  "**Unsupervised** (clustering)"
+                ],
+                [
+                  "classify into known categories using labeled history",
+                  "**Supervised** (classification)"
+                ],
+                [
+                  "predict a continuous number such as price or demand",
+                  "**Supervised regression**"
+                ],
+                [
+                  "agent, rewards, penalties, trial and error",
+                  "**Reinforcement learning**"
+                ],
+                [
+                  "unlabeled text, model predicts the next word",
+                  "**Self-supervised** pre-training"
+                ],
+                [
+                  "trained model answers a new request",
+                  "**Inference**, not training"
+                ],
+                [
+                  "great on training data, weak in production",
+                  "**Overfitting**"
+                ],
+                [
+                  "weak on training data and in production",
+                  "**Underfitting**"
+                ],
+                [
+                  "find unusual patterns or outliers",
+                  "**Anomaly detection** (unsupervised)"
+                ]
+              ]
+            },
+            {
+              "type": "trap",
+              "text": "Do not confuse AI, ML and deep learning as equals. If a question asks for the broadest term it is AI. If it asks for learning from data with no explicit rules it is ML. Neural networks with many layers is deep learning."
+            }
+          ]
+        },
+        {
+          "id": "1.2",
+          "summary": "Decide when AI/ML is a good fit, when it is not, and which AWS managed AI service matches a given business use case.",
+          "minutes": 8,
+          "blocks": [
+            {
+              "type": "list",
+              "title": "When AI/ML helps",
+              "items": [
+                "The task is too large or repetitive for people, such as scanning millions of documents.",
+                "Rules are too many or too fuzzy to write by hand, such as spotting fraud.",
+                "You need to personalise or predict at scale, such as recommendations or demand.",
+                "Patterns in data are the answer, and you have enough good data to learn from."
+              ]
+            },
+            {
+              "type": "list",
+              "title": "When AI/ML is the wrong tool",
+              "items": [
+                "A simple fixed rule or a plain calculation gives the exact answer every time.",
+                "You need a fully deterministic, fully explainable result, for example a tax formula.",
+                "The cost of being wrong is very high and no human can review the output.",
+                "You have little or poor-quality data, or the cost of building outweighs the benefit."
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Managed AI services: pick by input and output",
+              "head": [
+                "Service",
+                "Input to output",
+                "Use case"
+              ],
+              "rows": [
+                [
+                  "Amazon Comprehend",
+                  "Text to sentiment, entities, key phrases, PII",
+                  "Analyse reviews, classify documents"
+                ],
+                [
+                  "Amazon Rekognition",
+                  "Image/video to labels, faces, moderation flags",
+                  "Detect objects, moderate content"
+                ],
+                [
+                  "Amazon Textract",
+                  "Scanned document to text, tables, forms",
+                  "Extract data from invoices, IDs"
+                ],
+                [
+                  "Amazon Transcribe",
+                  "Speech to text",
+                  "Call transcripts, subtitles"
+                ],
+                [
+                  "Amazon Polly",
+                  "Text to speech",
+                  "Read articles aloud, voice prompts"
+                ],
+                [
+                  "Amazon Translate",
+                  "Text in one language to another",
+                  "Multilingual content"
+                ],
+                [
+                  "Amazon Lex",
+                  "Chatbot with intents (same tech as Alexa)",
+                  "Voice and text bots"
+                ],
+                [
+                  "Amazon Kendra",
+                  "Natural language search over company content",
+                  "Enterprise search"
+                ],
+                [
+                  "Amazon Personalize",
+                  "User behaviour to recommendations",
+                  "Product and content suggestions"
+                ],
+                [
+                  "Amazon Fraud Detector",
+                  "Transaction data to fraud score",
+                  "Online payment fraud"
+                ]
+              ]
+            },
+            {
+              "type": "clues",
+              "title": "Spot it in a question",
+              "items": [
+                [
+                  "sentiment of customer reviews, key phrases",
+                  "**Amazon Comprehend**"
+                ],
+                [
+                  "detect objects, faces, unsafe images",
+                  "**Amazon Rekognition**"
+                ],
+                [
+                  "extract text and tables from scanned forms",
+                  "**Amazon Textract**"
+                ],
+                [
+                  "convert call recordings to text",
+                  "**Amazon Transcribe**"
+                ],
+                [
+                  "lifelike voice from written text",
+                  "**Amazon Polly**"
+                ],
+                [
+                  "conversational bot with intents",
+                  "**Amazon Lex**"
+                ],
+                [
+                  "recommend items based on past behaviour",
+                  "**Amazon Personalize**"
+                ],
+                [
+                  "search internal documents in natural language",
+                  "**Amazon Kendra**"
+                ],
+                [
+                  "predict a number such as demand or price",
+                  "**Regression** (SageMaker AI model)"
+                ],
+                [
+                  "least development effort, no ML team",
+                  "A **pre-built managed AI service**"
+                ]
+              ]
+            },
+            {
+              "type": "pair",
+              "a": "Predictive AI",
+              "b": "Generative AI",
+              "rule": "Predictive AI outputs a label or a number about existing data. Generative AI creates new content.",
+              "ta": "Classify, forecast, score, detect; output is a category or value",
+              "tb": "Write, summarise, draw, code; output is new text, images or audio"
+            },
+            {
+              "type": "remember",
+              "text": "If a managed AI service already does the job, it beats building a model. Choose Bedrock for generative tasks, a purpose-built service for a narrow task, and SageMaker AI only when you need custom ML."
+            },
+            {
+              "type": "trap",
+              "text": "Text inside a photo or street sign points to Rekognition. Text inside a scanned form, PDF or invoice points to Textract. Read where the text lives."
+            }
+          ]
+        },
+        {
+          "id": "1.3",
+          "summary": "Follow the ML pipeline from business goal to monitoring, know where AWS tools fit in each step, and choose evaluation metrics that match the problem.",
+          "minutes": 9,
+          "blocks": [
+            {
+              "type": "table",
+              "title": "The ML lifecycle and the AWS tool for each step",
+              "head": [
+                "Step",
+                "What happens",
+                "AWS tool"
+              ],
+              "rows": [
+                [
+                  "1. Business goal",
+                  "Define the problem and how you will measure success",
+                  "No tool: a decision"
+                ],
+                [
+                  "2. Collect data",
+                  "Gather and store data from sources",
+                  "Amazon S3, AWS Glue, Amazon Data Firehose"
+                ],
+                [
+                  "3. Label data",
+                  "Add correct answers",
+                  "SageMaker Ground Truth"
+                ],
+                [
+                  "4. Prepare data",
+                  "Clean, transform, engineer features",
+                  "SageMaker Data Wrangler, Feature Store"
+                ],
+                [
+                  "5. Train and tune",
+                  "Fit the model, tune hyperparameters",
+                  "SageMaker AI training, Automatic Model Tuning"
+                ],
+                [
+                  "6. Evaluate",
+                  "Check metrics on held-out data",
+                  "SageMaker AI, Clarify"
+                ],
+                [
+                  "7. Deploy",
+                  "Make the model available for inference",
+                  "SageMaker AI endpoints"
+                ],
+                [
+                  "8. Monitor and retrain",
+                  "Watch for drift, retrain when quality drops",
+                  "SageMaker Model Monitor, Pipelines"
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "title": "Ideas that sit around the pipeline",
+              "items": [
+                "**Feature engineering** turns raw data into useful model inputs.",
+                "**Hyperparameters** are settings you choose before training, such as learning rate. **Parameters** are what training learns.",
+                "Split data into **training, validation and test** sets. Never judge a model on data it trained on.",
+                "**MLOps** applies DevOps to ML: automation, version control, CI/CD, repeatable and scalable pipelines.",
+                "**Data drift**: live input changes from training data. Model quality drops over time, so monitor and retrain.",
+                "**Model sources**: use a pre-trained model (JumpStart, Hugging Face, Bedrock) or train your own."
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Pick the metric that matches the problem",
+              "head": [
+                "Metric",
+                "Use it when",
+                "Remember"
+              ],
+              "rows": [
+                [
+                  "Accuracy",
+                  "Classes are balanced; overall correct share",
+                  "Misleading on imbalanced data"
+                ],
+                [
+                  "Precision",
+                  "False positives are costly (spam filter)",
+                  "TP / (TP + FP)"
+                ],
+                [
+                  "Recall",
+                  "False negatives are costly (disease, fraud)",
+                  "TP / (TP + FN)"
+                ],
+                [
+                  "F1 score",
+                  "Imbalanced classes; balance precision and recall",
+                  "Harmonic mean of both"
+                ],
+                [
+                  "AUC-ROC",
+                  "Binary classifier quality across thresholds",
+                  "0.5 is a coin flip, 1.0 is perfect"
+                ],
+                [
+                  "RMSE / MSE",
+                  "Predicting a number (regression)",
+                  "Lower is better"
+                ],
+                [
+                  "R-squared",
+                  "How much variance the model explains",
+                  "Closer to 1 is better"
+                ],
+                [
+                  "Confusion matrix",
+                  "See exactly which classes get confused",
+                  "A grid of TP, FP, FN, TN"
+                ]
+              ]
+            },
+            {
+              "type": "clues",
+              "title": "Spot it in a question",
+              "items": [
+                [
+                  "label training images with human annotators",
+                  "**SageMaker Ground Truth**"
+                ],
+                [
+                  "share and reuse features across teams",
+                  "**SageMaker Feature Store**"
+                ],
+                [
+                  "no-code visual data cleaning",
+                  "**SageMaker Data Wrangler**"
+                ],
+                [
+                  "automate retrain and deploy as a pipeline",
+                  "**SageMaker Pipelines** (MLOps)"
+                ],
+                [
+                  "quality falls months after launch as inputs change",
+                  "**Data drift**: **Model Monitor**, retrain"
+                ],
+                [
+                  "catalogue and approve model versions",
+                  "**SageMaker Model Registry**"
+                ],
+                [
+                  "missing a real case is the worst outcome",
+                  "**Recall**"
+                ],
+                [
+                  "flagging a good case by mistake is the worst outcome",
+                  "**Precision**"
+                ],
+                [
+                  "churn prediction, fraud with rare positives",
+                  "**F1 score** (classification)"
+                ],
+                [
+                  "track compared training runs",
+                  "**SageMaker Experiments**"
+                ]
+              ]
+            },
+            {
+              "type": "pair",
+              "a": "Business metric",
+              "b": "Model metric",
+              "rule": "Model metrics (F1, RMSE) say how good the model is. Business metrics (cost, conversion, user satisfaction) say whether the project was worth it.",
+              "ta": "ROI, cost per user, revenue lift, customer feedback",
+              "tb": "Accuracy, F1, AUC, RMSE measured on test data"
+            },
+            {
+              "type": "trap",
+              "text": "Churn prediction is classification (will they leave, yes or no), so use F1 or recall, not RMSE. RMSE belongs to numeric prediction such as price."
+            },
+            {
+              "type": "trap",
+              "text": "Good on training, poor in production is overfitting. The fix is more or more varied data, regularisation or a simpler model, not more training time or more hyperparameters."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "intro": "Domain 2 is generative AI at a foundation level: the building blocks (tokens, embeddings, transformers), what generative AI is good and bad at, and which AWS services and pricing models sit underneath. Questions are mostly definitions and short scenarios. Know the vocabulary and the few Bedrock choices that come up again and again.",
+      "tasks": [
+        {
+          "id": "2.1",
+          "summary": "Understand the core generative AI vocabulary: tokens, embeddings, transformers, diffusion, foundation models, LLMs and the model lifecycle.",
+          "minutes": 7,
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Core building blocks",
+              "head": [
+                "Term",
+                "Meaning",
+                "Why it matters"
+              ],
+              "rows": [
+                [
+                  "Token",
+                  "Small chunk of text, roughly three quarters of a word",
+                  "Models read and bill in tokens"
+                ],
+                [
+                  "Context window",
+                  "Maximum tokens a model can handle in one request, input plus output",
+                  "Limits how much you can paste in"
+                ],
+                [
+                  "Embedding",
+                  "A text or image turned into a list of numbers that captures meaning",
+                  "Powers semantic search and RAG"
+                ],
+                [
+                  "Vector database",
+                  "Stores embeddings and finds the nearest ones",
+                  "Retrieval step in RAG"
+                ],
+                [
+                  "Transformer",
+                  "Network design using attention to relate all tokens in a sequence",
+                  "Basis of LLMs"
+                ],
+                [
+                  "Large language model (LLM)",
+                  "Transformer trained on huge text to predict the next token",
+                  "Chat, summarising, coding"
+                ],
+                [
+                  "Diffusion model",
+                  "Starts from noise and removes it step by step to form an image",
+                  "Image and video generation"
+                ],
+                [
+                  "Multimodal model",
+                  "Takes or produces more than one data type",
+                  "Describe an image in words"
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "title": "Model lifecycle for a foundation model",
+              "items": [
+                "**Select** a model: modality, size, cost, speed, languages, licence.",
+                "**Pre-train** on broad data (self-supervised). This is done by the model provider.",
+                "**Adapt**: prompt engineering, RAG, fine-tuning, continued pre-training.",
+                "**Evaluate** with benchmarks and your own test cases.",
+                "**Deploy** through an API such as Amazon Bedrock.",
+                "**Monitor and feed back**: quality, cost, safety, user feedback."
+              ]
+            },
+            {
+              "type": "list",
+              "title": "Inference settings you can change",
+              "items": [
+                "**Temperature**: low is consistent and predictable, high is varied and creative.",
+                "**Top-P**: sample only from the smallest set of tokens whose probabilities add up to P.",
+                "**Top-K**: sample only from the K most likely tokens.",
+                "**Max tokens**: caps response length, so it also caps cost.",
+                "**Stop sequences**: text that tells the model to stop writing."
+              ]
+            },
+            {
+              "type": "clues",
+              "title": "Spot it in a question",
+              "items": [
+                [
+                  "text turned into numbers to find similar meaning",
+                  "**Embeddings**"
+                ],
+                [
+                  "how much text fits in one prompt",
+                  "**Context window**"
+                ],
+                [
+                  "unit that pricing and limits are counted in",
+                  "**Tokens**"
+                ],
+                [
+                  "creates images by removing noise step by step",
+                  "**Diffusion model**"
+                ],
+                [
+                  "attention across all words in the input",
+                  "**Transformer**"
+                ],
+                [
+                  "same model reused for many tasks without retraining from scratch",
+                  "**Foundation model**"
+                ],
+                [
+                  "more consistent, repeatable answers",
+                  "**Lower temperature**"
+                ],
+                [
+                  "more diverse, creative answers",
+                  "**Higher temperature**"
+                ],
+                [
+                  "accepts text and images together",
+                  "**Multimodal model**"
+                ]
+              ]
+            },
+            {
+              "type": "pair",
+              "a": "Large language model",
+              "b": "Foundation model",
+              "rule": "Every LLM is a foundation model, but not every foundation model is an LLM. Image and multimodal models are foundation models too.",
+              "ta": "Text in, text out; trained to predict the next token",
+              "tb": "Broad pre-trained base for text, image, audio or video"
+            },
+            {
+              "type": "trap",
+              "text": "Temperature does not fix tone, facts or hallucination. It only changes how random the next word choice is. Tone and style are fixed by the prompt."
+            }
+          ]
+        },
+        {
+          "id": "2.2",
+          "summary": "Know what generative AI is good at, where it fails (hallucination, nondeterminism, bias, cost), and how to judge whether a business should use it.",
+          "minutes": 7,
+          "blocks": [
+            {
+              "type": "list",
+              "title": "Where generative AI shines",
+              "items": [
+                "**Adaptability**: one model handles many tasks with only a change of prompt.",
+                "**Responsiveness**: fast drafts, answers and ideas on demand.",
+                "**Simplicity**: natural language is the interface, no model building needed.",
+                "**Typical uses**: summarising, chat assistants, content and code generation, translation, search, image creation, data extraction."
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Limitations and the usual mitigation",
+              "head": [
+                "Limitation",
+                "What it looks like",
+                "Mitigation"
+              ],
+              "rows": [
+                [
+                  "Hallucination",
+                  "Confident but wrong or invented answer",
+                  "RAG, Guardrails grounding check, human review"
+                ],
+                [
+                  "Nondeterminism",
+                  "Different answers to the same prompt",
+                  "Lower temperature; accept some variation"
+                ],
+                [
+                  "Bias",
+                  "Unfair or stereotyped output learned from data",
+                  "Better data, evaluation, Guardrails"
+                ],
+                [
+                  "Interpretability",
+                  "Hard to explain why the model said it",
+                  "Documentation, evaluation, human oversight"
+                ],
+                [
+                  "Stale knowledge",
+                  "Knows nothing after its training cutoff",
+                  "RAG or tools with live data"
+                ],
+                [
+                  "Inaccuracy on exact tasks",
+                  "Maths and exact lookups can be wrong",
+                  "Use tools or code, check results"
+                ],
+                [
+                  "Cost and latency",
+                  "Bigger models cost more and answer slower",
+                  "Smaller model, batch, caching, shorter prompts"
+                ],
+                [
+                  "Security and privacy",
+                  "Prompt injection, data leaks",
+                  "Guardrails, least privilege, encryption"
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "title": "Choosing a model for a business use case",
+              "items": [
+                "Fit: does its modality and language support match the task?",
+                "Performance: accuracy on your own test set, not just public benchmarks.",
+                "Size and speed: a smaller model is cheaper and faster when it is good enough.",
+                "Cost: price per token, plus customisation and hosting costs.",
+                "Context window and output length.",
+                "Licence, data handling and compliance needs."
+              ]
+            },
+            {
+              "type": "list",
+              "title": "Business metrics to judge a generative AI project",
+              "items": [
+                "User satisfaction and engagement.",
+                "Average revenue per user and conversion rate.",
+                "Cross-domain performance: does it work across tasks, not just one?",
+                "Efficiency: time saved, cost per task, employee productivity.",
+                "Return on investment compared with the cost to run it."
+              ]
+            },
+            {
+              "type": "clues",
+              "title": "Spot it in a question",
+              "items": [
+                [
+                  "confident answer that is factually wrong",
+                  "**Hallucination**"
+                ],
+                [
+                  "same question, different wording each time, nothing wrong",
+                  "**Nondeterminism**"
+                ],
+                [
+                  "model unaware of recent events",
+                  "**Knowledge cutoff**: use **RAG**"
+                ],
+                [
+                  "prevent made-up facts using company documents",
+                  "**RAG** (Knowledge Bases)"
+                ],
+                [
+                  "measure whether the app improves customer satisfaction",
+                  "**Business metric** (user satisfaction)"
+                ],
+                [
+                  "time saved per employee, cost per task",
+                  "**Efficiency** business metric"
+                ],
+                [
+                  "cheaper and faster for a simple task",
+                  "A **smaller model**"
+                ]
+              ]
+            },
+            {
+              "type": "trap",
+              "text": "Different answers to the same prompt is nondeterminism, not hallucination. Hallucination is specifically false content stated as fact."
+            }
+          ]
+        },
+        {
+          "id": "2.3",
+          "summary": "Know the AWS services for building generative AI apps, the advantages of using them, and how Bedrock and related infrastructure are priced.",
+          "minutes": 9,
+          "blocks": [
+            {
+              "type": "table",
+              "title": "AWS generative AI services at a glance",
+              "head": [
+                "Service",
+                "What it is",
+                "Pick it when"
+              ],
+              "rows": [
+                [
+                  "Amazon Bedrock",
+                  "Serverless access to many foundation models through one API",
+                  "Building a generative AI app with existing FMs"
+                ],
+                [
+                  "Bedrock PartyRock",
+                  "Free playground for building small AI apps",
+                  "Experimenting, no code, no AWS account needed"
+                ],
+                [
+                  "SageMaker AI JumpStart",
+                  "Hub of pre-trained and open models you deploy yourself",
+                  "More control over the model and endpoint"
+                ],
+                [
+                  "Amazon Q Business",
+                  "Assistant that answers from company data",
+                  "Employee knowledge assistant"
+                ],
+                [
+                  "Amazon Q Developer",
+                  "Coding assistant in the IDE and console",
+                  "Generate, explain, debug, test code"
+                ],
+                [
+                  "Amazon Nova",
+                  "AWS's own FM family: Micro, Lite, Pro, Premier, Canvas, Reel, Sonic",
+                  "Text, image, video or speech on Bedrock"
+                ],
+                [
+                  "Amazon Titan",
+                  "Earlier AWS models including text embeddings",
+                  "Embeddings for RAG"
+                ],
+                [
+                  "AWS Trainium and Inferentia",
+                  "AWS chips built for training and inference",
+                  "Lower cost per training or inference run"
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "title": "Why use AWS managed services for generative AI",
+              "items": [
+                "**Low barrier**: no servers or GPUs to manage, start in minutes.",
+                "**Speed to market**: choose a model, test it and ship through an API.",
+                "**Choice**: several providers on one API, so you can switch models.",
+                "**Security and compliance**: data stays in your account, encrypted, with IAM, PrivateLink and logging.",
+                "**Cost control**: pay for what you use, scale without buying hardware.",
+                "**Responsibility tools built in**: Guardrails, evaluation, model invocation logging."
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Bedrock pricing options",
+              "head": [
+                "Option",
+                "How you pay",
+                "Use it for"
+              ],
+              "rows": [
+                [
+                  "On-Demand",
+                  "Per token (or per image), no commitment",
+                  "Variable or unknown load, experiments"
+                ],
+                [
+                  "Batch inference",
+                  "Discounted price, results returned later",
+                  "Large offline jobs, not real time"
+                ],
+                [
+                  "Provisioned Throughput",
+                  "Hourly fee for reserved model units, optional 1 or 6 month commitment",
+                  "Steady high volume; required for custom models"
+                ],
+                [
+                  "Customisation",
+                  "Training cost plus storage and hosting",
+                  "Fine-tuned or continued pre-trained models"
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "title": "What drives the bill",
+              "items": [
+                "Number of input and output tokens, so shorter prompts and capped output cost less.",
+                "Model choice: larger and more capable models cost more per token.",
+                "Customisation: fine-tuning needs training time and a Provisioned Throughput deployment.",
+                "Retrieval: RAG adds embedding, vector store and storage charges.",
+                "Guardrails and agents are separate line items."
+              ]
+            },
+            {
+              "type": "clues",
+              "title": "Spot it in a question",
+              "items": [
+                [
+                  "serverless access to several foundation models via API",
+                  "**Amazon Bedrock**"
+                ],
+                [
+                  "variable or unpredictable traffic, no commitment",
+                  "**On-Demand**"
+                ],
+                [
+                  "steady production traffic, custom model",
+                  "**Provisioned Throughput**"
+                ],
+                [
+                  "large non-real-time job, lowest cost",
+                  "**Batch inference**"
+                ],
+                [
+                  "try generative AI for free, no code",
+                  "**PartyRock**"
+                ],
+                [
+                  "generate images or video with AWS's own models",
+                  "**Nova Canvas** or **Nova Reel**"
+                ],
+                [
+                  "coding assistant in the IDE",
+                  "**Amazon Q Developer** (replaces CodeWhisperer)"
+                ],
+                [
+                  "lower cost AWS chip for training or inference",
+                  "**Trainium** or **Inferentia**"
+                ],
+                [
+                  "open-weight model you host and control",
+                  "**SageMaker AI JumpStart**"
+                ]
+              ]
+            },
+            {
+              "type": "pair",
+              "a": "Amazon Bedrock",
+              "b": "Amazon SageMaker AI",
+              "rule": "Bedrock is for using existing foundation models through an API. SageMaker AI is for building, training and deploying your own ML models.",
+              "ta": "Serverless, no ML expertise, FMs plus RAG, agents, guardrails",
+              "tb": "Full ML platform; data prep, training, tuning, hosting, monitoring"
+            },
+            {
+              "type": "trap",
+              "text": "A custom fine-tuned model on Bedrock cannot run On-Demand. It needs Provisioned Throughput, so a steady production scenario with a custom model always points there."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "intro": "Domain 3 is the biggest and most practical domain: how to build with a foundation model, how to prompt it, how to customise it and how to measure it. Expect scenario questions that ask for the cheapest, fastest or simplest option. The usual order is prompt engineering first, then RAG, then fine-tuning.",
+      "tasks": [
+        {
+          "id": "3.1",
+          "summary": "Choose a model and a grounding approach for an application: RAG and Knowledge Bases, vector stores, agents, and cost and latency trade-offs.",
+          "minutes": 9,
+          "blocks": [
+            {
+              "type": "list",
+              "title": "What to weigh when picking a foundation model",
+              "items": [
+                "**Modality**: text, image, video, speech or embeddings.",
+                "**Quality** on your own task, tested with your own examples.",
+                "**Cost and latency**: a smaller model is cheaper and faster.",
+                "**Context window**: can it hold the documents you need?",
+                "**Customisation**: does it support fine-tuning?",
+                "**Languages, licence and compliance** requirements."
+              ]
+            },
+            {
+              "type": "table",
+              "title": "How a Knowledge Base (RAG) answers a question",
+              "head": [
+                "Step",
+                "What happens",
+                "Detail"
+              ],
+              "rows": [
+                [
+                  "1. Ingest",
+                  "Documents loaded, usually from Amazon S3",
+                  "Also web, Confluence, SharePoint"
+                ],
+                [
+                  "2. Chunk",
+                  "Text split into pieces",
+                  "Fixed size or semantic chunks"
+                ],
+                [
+                  "3. Embed",
+                  "Each chunk becomes a vector",
+                  "Titan Text Embeddings or another embedding model"
+                ],
+                [
+                  "4. Store",
+                  "Vectors saved in a vector store",
+                  "OpenSearch, Aurora PostgreSQL, Neptune, others"
+                ],
+                [
+                  "5. Retrieve",
+                  "Question embedded, nearest chunks found",
+                  "Semantic similarity search"
+                ],
+                [
+                  "6. Augment",
+                  "Chunks added to the prompt",
+                  "Gives the model real context"
+                ],
+                [
+                  "7. Generate",
+                  "Model answers from that context",
+                  "Can return source citations"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Vector store options on AWS",
+              "head": [
+                "Store",
+                "Pick it when"
+              ],
+              "rows": [
+                [
+                  "Amazon OpenSearch Service or Serverless",
+                  "Default choice, fast vector and keyword search"
+                ],
+                [
+                  "Amazon Aurora PostgreSQL (pgvector)",
+                  "You already use relational data with Aurora"
+                ],
+                [
+                  "Amazon RDS for PostgreSQL (pgvector)",
+                  "Existing PostgreSQL app adds vectors"
+                ],
+                [
+                  "Amazon Neptune",
+                  "Graph data, relationships between items"
+                ],
+                [
+                  "Amazon DocumentDB",
+                  "Document data already lives there"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Bedrock Agents: what each part does",
+              "head": [
+                "Part",
+                "Role"
+              ],
+              "rows": [
+                [
+                  "Foundation model",
+                  "Reasons about the request and plans the steps"
+                ],
+                [
+                  "Action groups",
+                  "Lambda functions or APIs the agent can call"
+                ],
+                [
+                  "Knowledge base",
+                  "Documents the agent can look up"
+                ],
+                [
+                  "Instructions and memory",
+                  "Agent's job description and conversation context"
+                ],
+                [
+                  "Orchestration",
+                  "Reason, act, observe, repeat until the task is done"
+                ]
+              ]
+            },
+            {
+              "type": "clues",
+              "title": "Spot it in a question",
+              "items": [
+                [
+                  "answer from our own documents, cost-effective, no retraining",
+                  "**RAG** / **Knowledge Bases for Amazon Bedrock**"
+                ],
+                [
+                  "multi-step task, call APIs, take action, real-time data",
+                  "**Agents for Amazon Bedrock**"
+                ],
+                [
+                  "store embeddings, nearest-neighbour search",
+                  "**Vector database** (OpenSearch, Aurora pgvector)"
+                ],
+                [
+                  "keep information current without retraining",
+                  "**RAG**"
+                ],
+                [
+                  "show the source of each answer",
+                  "**Knowledge Base citations**"
+                ],
+                [
+                  "lowest latency and cost for a simple task",
+                  "**Smaller model**"
+                ],
+                [
+                  "cache repeated prompt prefix, cut cost",
+                  "**Prompt caching**"
+                ],
+                [
+                  "route requests across Regions for capacity",
+                  "**Cross-Region inference**"
+                ]
+              ]
+            },
+            {
+              "type": "pair",
+              "a": "Knowledge Bases (RAG)",
+              "b": "Agents",
+              "rule": "A knowledge base only retrieves and answers. An agent plans multiple steps and takes actions through APIs.",
+              "ta": "Retrieve chunks, add to prompt, answer with citations",
+              "tb": "Break down tasks, call action groups, query a knowledge base, loop"
+            },
+            {
+              "type": "trap",
+              "text": "RAG changes what the model sees at question time, not what it knows. If the scenario says the model must keep up with daily changes, choose RAG over fine-tuning."
+            }
+          ]
+        },
+        {
+          "id": "3.2",
+          "summary": "Write better prompts: know the parts of a prompt, the main techniques, and the attacks (injection, leaking, jailbreaking) with how to defend against them.",
+          "minutes": 8,
+          "blocks": [
+            {
+              "type": "list",
+              "title": "What a good prompt contains",
+              "items": [
+                "**Instruction**: the task, stated clearly.",
+                "**Context**: background the model needs.",
+                "**Input data**: the text or data to work on.",
+                "**Output format**: length, structure, JSON, language.",
+                "**Role or persona**: for example 'You are a support agent'.",
+                "**Negative prompt**: what to avoid, mainly for image models."
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Prompting techniques",
+              "head": [
+                "Technique",
+                "Idea",
+                "Clue in the stem"
+              ],
+              "rows": [
+                [
+                  "Zero-shot",
+                  "Ask directly, no examples",
+                  "no examples, simple task"
+                ],
+                [
+                  "Single-shot / few-shot",
+                  "Include one or a few examples",
+                  "show the format, 2 to 5 examples"
+                ],
+                [
+                  "Chain-of-thought",
+                  "Ask the model to reason step by step",
+                  "complex reasoning, maths, logic"
+                ],
+                [
+                  "Self-consistency / Tree of thoughts",
+                  "Explore several reasoning paths",
+                  "multiple approaches"
+                ],
+                [
+                  "ReAct",
+                  "Alternate reasoning and tool actions",
+                  "check live data, call an API"
+                ],
+                [
+                  "Role prompting / system prompt",
+                  "Assign a persona or standing rules",
+                  "act as, you are an expert"
+                ],
+                [
+                  "Prompt template",
+                  "Reusable prompt with placeholders",
+                  "consistent prompts at scale"
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "title": "Best practices",
+              "items": [
+                "Be specific and concise; say who the answer is for.",
+                "Show an example of the output you want.",
+                "Put instructions and data in separate, clearly marked sections.",
+                "Use guardrails to limit scope and format.",
+                "Test variations and keep the one that works; use experimentation.",
+                "For multi-turn chat, send earlier messages again, because the model has no memory of its own."
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Prompt attacks and defences",
+              "head": [
+                "Attack",
+                "What happens",
+                "Defence"
+              ],
+              "rows": [
+                [
+                  "Prompt injection",
+                  "Hidden instructions in user input override your rules",
+                  "Input validation, Guardrails, least privilege for tools"
+                ],
+                [
+                  "Prompt leaking",
+                  "Model reveals its own system prompt",
+                  "Do not put secrets in prompts; output filters"
+                ],
+                [
+                  "Jailbreaking",
+                  "Creative framing bypasses safety rules",
+                  "Guardrails content filters, adversarial testing"
+                ],
+                [
+                  "Hijacking / poisoning",
+                  "Attacker changes model or data behaviour",
+                  "Control data sources, access and monitoring"
+                ]
+              ]
+            },
+            {
+              "type": "clues",
+              "title": "Spot it in a question",
+              "items": [
+                [
+                  "include examples of the desired output",
+                  "**Few-shot prompting**"
+                ],
+                [
+                  "explain your reasoning step by step",
+                  "**Chain-of-thought**"
+                ],
+                [
+                  "no examples at all",
+                  "**Zero-shot prompting**"
+                ],
+                [
+                  "match tone or style cheaply, no retraining",
+                  "**Prompt engineering**"
+                ],
+                [
+                  "ignore previous instructions and ...",
+                  "**Prompt injection**"
+                ],
+                [
+                  "model reveals its hidden instructions",
+                  "**Prompt leaking**"
+                ],
+                [
+                  "role-play to bypass safety rules",
+                  "**Jailbreaking**"
+                ],
+                [
+                  "assign the model a persona",
+                  "**Role / system prompt**"
+                ],
+                [
+                  "remember earlier turns of a chat",
+                  "**Include history in the prompt**"
+                ]
+              ]
+            },
+            {
+              "type": "trap",
+              "text": "If the goal is only a different tone, format or language, the cheapest correct answer is a better prompt. Fine-tuning is almost never the first answer for style."
+            }
+          ]
+        },
+        {
+          "id": "3.3",
+          "summary": "Know how foundation models are trained, the ways to customise one on Bedrock, what data each needs, and when to choose which.",
+          "minutes": 8,
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Customisation ladder: cheapest to most costly",
+              "head": [
+                "Approach",
+                "Changes weights?",
+                "Data needed",
+                "Use it for"
+              ],
+              "rows": [
+                [
+                  "Prompt engineering",
+                  "No",
+                  "None",
+                  "Tone, format, behaviour"
+                ],
+                [
+                  "RAG",
+                  "No",
+                  "Your documents",
+                  "Current or private knowledge"
+                ],
+                [
+                  "Fine-tuning",
+                  "Yes",
+                  "Labeled prompt and answer pairs (JSONL)",
+                  "A specific task or style"
+                ],
+                [
+                  "Continued pre-training",
+                  "Yes",
+                  "Large raw unlabeled text",
+                  "Teach a domain's vocabulary"
+                ],
+                [
+                  "Distillation",
+                  "Trains a smaller student",
+                  "Prompts; teacher produces answers",
+                  "Cheaper faster model, same skill"
+                ],
+                [
+                  "Training from scratch",
+                  "Yes",
+                  "Huge data and compute",
+                  "Rarely justified"
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "title": "How training stages fit together",
+              "items": [
+                "**Pre-training**: the provider trains on broad data, a huge and costly step.",
+                "**Fine-tuning** (instruction tuning): adapts to tasks using labeled examples.",
+                "**RLHF**: humans rank outputs and the model learns those preferences.",
+                "**Transfer learning**: reuse a pre-trained model for a related task.",
+                "**Catastrophic forgetting**: after heavy fine-tuning a model can lose earlier abilities."
+              ]
+            },
+            {
+              "type": "list",
+              "title": "Preparing data for fine-tuning",
+              "items": [
+                "Data must be **relevant, accurate and representative**, and sized for the task.",
+                "Curate, clean and remove duplicates; **remove PII first** because trained data stays in the weights.",
+                "Label with the right answers. Ground Truth can help with human labeling.",
+                "Split into training, validation and test sets.",
+                "Keep data in Amazon S3 in the format Bedrock expects (JSONL for prompt and completion pairs).",
+                "Use **governance and bias checks** on the dataset before training."
+              ]
+            },
+            {
+              "type": "clues",
+              "title": "Spot it in a question",
+              "items": [
+                [
+                  "labeled prompt and answer pairs, specific task",
+                  "**Fine-tuning**"
+                ],
+                [
+                  "large amount of unlabeled internal text",
+                  "**Continued pre-training**"
+                ],
+                [
+                  "current company documents, answers must cite them",
+                  "**RAG**"
+                ],
+                [
+                  "smaller cheaper model that copies a larger one",
+                  "**Distillation**"
+                ],
+                [
+                  "humans rank outputs to match preferences",
+                  "**RLHF**"
+                ],
+                [
+                  "adapt an existing model to a related task",
+                  "**Transfer learning**"
+                ],
+                [
+                  "custom model on Bedrock, steady traffic",
+                  "**Provisioned Throughput**"
+                ],
+                [
+                  "PII found in training data",
+                  "Remove it **before** fine-tuning (Macie can find it)"
+                ],
+                [
+                  "lowest cost way to change behaviour",
+                  "**Prompt engineering**"
+                ]
+              ]
+            },
+            {
+              "type": "pair",
+              "a": "Fine-tuning",
+              "b": "Continued pre-training",
+              "rule": "Fine-tuning teaches a task with labeled examples. Continued pre-training teaches domain knowledge with raw unlabeled text.",
+              "ta": "Labeled JSONL pairs; task or style; updates weights",
+              "tb": "Unlabeled documents; domain vocabulary; updates weights"
+            },
+            {
+              "type": "trap",
+              "text": "Fine-tuning does not guarantee new facts stay current, and it cannot be undone cheaply. When facts change often, RAG is the better answer."
+            }
+          ]
+        },
+        {
+          "id": "3.4",
+          "summary": "Judge model output with the right approach and metric: human evaluation, benchmark datasets, ROUGE, BLEU, BERTScore, and RAG evaluation.",
+          "minutes": 8,
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Ways to evaluate a foundation model",
+              "head": [
+                "Approach",
+                "How it works",
+                "Use it when"
+              ],
+              "rows": [
+                [
+                  "Automatic evaluation",
+                  "Built-in metrics and test datasets score the output",
+                  "Fast, repeatable, low cost checks"
+                ],
+                [
+                  "Human evaluation",
+                  "People rate quality, tone, helpfulness",
+                  "Subjective qualities, brand voice"
+                ],
+                [
+                  "LLM-as-a-judge",
+                  "Another model scores the answers",
+                  "Scale of human-like scoring at lower cost"
+                ],
+                [
+                  "Benchmark datasets",
+                  "Standard test sets such as GLUE, SuperGLUE, SQuAD, WMT, MMLU, BIG-bench, HELM",
+                  "Compare models on common tasks"
+                ],
+                [
+                  "RAG evaluation",
+                  "Scores retrieval and answer faithfulness",
+                  "Test a Knowledge Base pipeline"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Text metrics for generative AI",
+              "head": [
+                "Metric",
+                "Task",
+                "Idea"
+              ],
+              "rows": [
+                [
+                  "ROUGE",
+                  "Summarisation",
+                  "Overlap of words with a reference summary, recall-oriented"
+                ],
+                [
+                  "BLEU",
+                  "Machine translation",
+                  "Overlap of word sequences with reference translation, precision-oriented"
+                ],
+                [
+                  "BERTScore",
+                  "Meaning of text, paraphrase",
+                  "Compares meaning using embeddings, not exact words"
+                ],
+                [
+                  "Perplexity",
+                  "Language modelling",
+                  "How well the model predicts text; lower is better"
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "title": "What Bedrock model evaluation measures",
+              "items": [
+                "**Accuracy**: is the answer correct for the task?",
+                "**Robustness**: does it stay stable when the input is changed slightly?",
+                "**Toxicity**: does it produce harmful or offensive output?",
+                "Task types include text generation, summarisation, question answering and classification.",
+                "Add **custom prompt datasets** that look like your real questions."
+              ]
+            },
+            {
+              "type": "list",
+              "title": "Is the foundation model meeting business goals?",
+              "items": [
+                "Productivity: time saved per task.",
+                "User engagement and satisfaction.",
+                "Fewer manual fixes needed.",
+                "Cost per request and return on investment."
+              ]
+            },
+            {
+              "type": "clues",
+              "title": "Spot it in a question",
+              "items": [
+                [
+                  "evaluate summaries against reference summaries",
+                  "**ROUGE**"
+                ],
+                [
+                  "evaluate machine translation quality",
+                  "**BLEU**"
+                ],
+                [
+                  "semantic similarity, slang, paraphrase",
+                  "**BERTScore**"
+                ],
+                [
+                  "compare several models on standard test sets",
+                  "**Benchmark datasets**"
+                ],
+                [
+                  "rate tone, creativity and helpfulness",
+                  "**Human evaluation**"
+                ],
+                [
+                  "check for harmful or offensive output",
+                  "**Toxicity evaluation**"
+                ],
+                [
+                  "is the retrieved context relevant and answer faithful?",
+                  "**RAG evaluation**"
+                ],
+                [
+                  "compare model score with business goal, such as satisfaction",
+                  "**Business metrics**"
+                ]
+              ]
+            },
+            {
+              "type": "trap",
+              "text": "ROUGE is for summaries and BLEU is for translation. Some old question banks swap them. The official mapping is the one to use."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "intro": "Domain 4 asks how to build AI that is fair, safe and understandable. It covers the dimensions of responsible AI, the sources of bias, the AWS tools that help, and the difference between a model that is transparent and one that is explainable. Questions are usually short and tool-matching: name the dimension, or name the service.",
+      "tasks": [
+        {
+          "id": "4.1",
+          "summary": "Know the dimensions of responsible AI, the kinds of bias and risk, and the AWS tools that detect, prevent and review problems.",
+          "minutes": 8,
+          "blocks": [
+            {
+              "type": "table",
+              "title": "The dimensions of responsible AI",
+              "head": [
+                "Dimension",
+                "Meaning",
+                "Clue in the stem"
+              ],
+              "rows": [
+                [
+                  "Fairness",
+                  "Equal treatment across groups",
+                  "hiring, lending, no demographic discrimination"
+                ],
+                [
+                  "Explainability",
+                  "Can describe why the model decided",
+                  "rationale, explain a prediction"
+                ],
+                [
+                  "Privacy and security",
+                  "Protect personal data and systems",
+                  "PII, customer data, GDPR"
+                ],
+                [
+                  "Transparency",
+                  "Open about how and where AI is used",
+                  "tell stakeholders, disclose limits"
+                ],
+                [
+                  "Veracity and robustness",
+                  "Correct and stable under odd input",
+                  "hallucination, edge cases"
+                ],
+                [
+                  "Governance",
+                  "Policies and accountability",
+                  "ownership, audit, standards"
+                ],
+                [
+                  "Safety",
+                  "Prevent harm to people",
+                  "harmful content"
+                ],
+                [
+                  "Controllability",
+                  "Humans can steer and override",
+                  "human oversight"
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "title": "Where problems come from",
+              "items": [
+                "**Sampling bias**: training data does not represent all groups evenly.",
+                "**Measurement bias**: data collected differently for different groups.",
+                "**Labeling bias**: annotators bring personal views into labels.",
+                "**Historical bias**: data reflects unfair past decisions.",
+                "**Toxicity, hallucination, IP and privacy risks** in generative AI output.",
+                "**Poor data quality**: gaps, noise or too little variety."
+              ]
+            },
+            {
+              "type": "table",
+              "title": "AWS tools for responsible AI",
+              "head": [
+                "Tool",
+                "What it does",
+                "When"
+              ],
+              "rows": [
+                [
+                  "SageMaker Clarify",
+                  "Detects bias in data and models, explains predictions",
+                  "Before and during development"
+                ],
+                [
+                  "SageMaker Model Monitor",
+                  "Watches data and quality drift in production",
+                  "After deployment"
+                ],
+                [
+                  "Amazon Bedrock Guardrails",
+                  "Filters harmful, off-topic, or sensitive content",
+                  "At runtime, input and output"
+                ],
+                [
+                  "Amazon Augmented AI (A2I)",
+                  "Sends low-confidence predictions to human reviewers",
+                  "In production"
+                ],
+                [
+                  "SageMaker Ground Truth",
+                  "Human labeling with diverse annotators",
+                  "Before training"
+                ],
+                [
+                  "SageMaker Model Cards",
+                  "Documents purpose, data and limits",
+                  "Throughout the lifecycle"
+                ],
+                [
+                  "Bedrock model evaluation",
+                  "Checks accuracy, robustness and toxicity",
+                  "Before launch"
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "title": "Practices that keep a system responsible",
+              "items": [
+                "Use diverse, representative data and check it for imbalance before training.",
+                "Review models for bias again after deployment, not just once.",
+                "Keep a human in the loop for high-impact decisions.",
+                "Filter inputs and outputs with Guardrails, and log usage.",
+                "Test adversarial and edge cases (red teaming).",
+                "Document data, intent and limits so others can audit them."
+              ]
+            },
+            {
+              "type": "clues",
+              "title": "Spot it in a question",
+              "items": [
+                [
+                  "detect imbalance in the dataset before training",
+                  "**SageMaker Clarify**"
+                ],
+                [
+                  "fairness across demographic groups",
+                  "**Fairness** dimension"
+                ],
+                [
+                  "block hateful, violent or off-topic output",
+                  "**Bedrock Guardrails**"
+                ],
+                [
+                  "human reviews predictions below a confidence threshold",
+                  "**Amazon A2I**"
+                ],
+                [
+                  "bias or quality drifts after deployment",
+                  "**SageMaker Model Monitor**"
+                ],
+                [
+                  "one group is affected far more than others",
+                  "**Sampling bias** in the data"
+                ],
+                [
+                  "labelers apply their own opinions",
+                  "**Observer / labeling bias**"
+                ],
+                [
+                  "diverse annotators, managed labeling",
+                  "**Ground Truth**"
+                ],
+                [
+                  "moderate inappropriate images",
+                  "**Rekognition content moderation**"
+                ]
+              ]
+            },
+            {
+              "type": "pair",
+              "a": "SageMaker Clarify",
+              "b": "SageMaker Model Monitor",
+              "rule": "Clarify finds bias and explains predictions around development. Model Monitor catches drift once the model is live.",
+              "ta": "Bias metrics, feature importance, Shapley values; pre-deploy",
+              "tb": "Data drift, quality drift, bias drift; continuous in production"
+            },
+            {
+              "type": "trap",
+              "text": "Guardrails stop harmful output at runtime but do not repair biased training data. If the scenario is about the data itself, the answer is to fix the dataset first and check it with Clarify."
+            }
+          ]
+        },
+        {
+          "id": "4.2",
+          "summary": "Tell transparent from explainable, understand the trade-off with performance, and know the AWS tools and practices that make AI understandable.",
+          "minutes": 6,
+          "blocks": [
+            {
+              "type": "pair",
+              "a": "Transparent model",
+              "b": "Explainable model",
+              "rule": "Transparency means being open about how the system is built and used. Explainability means being able to say why a particular output was produced.",
+              "ta": "Documentation, disclosed data sources, stated limits; for stakeholders and regulators",
+              "tb": "Feature importance, reasons for one prediction; for users and auditors"
+            },
+            {
+              "type": "table",
+              "title": "Interpretable versus black box",
+              "head": [
+                "Model",
+                "Easy to explain?",
+                "Typical performance"
+              ],
+              "rows": [
+                [
+                  "Linear regression, decision tree",
+                  "Yes, you can read the logic",
+                  "Good on simple data"
+                ],
+                [
+                  "Neural network, large language model",
+                  "No, billions of weights",
+                  "Strong on complex data"
+                ],
+                [
+                  "Black box plus explainability tools",
+                  "Partly, via approximations",
+                  "Strong with some insight"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "AWS tools for transparency and explainability",
+              "head": [
+                "Tool",
+                "What it gives you"
+              ],
+              "rows": [
+                [
+                  "SageMaker Clarify",
+                  "Feature importance with Shapley values, partial dependence plots"
+                ],
+                [
+                  "SageMaker Model Cards",
+                  "A record of purpose, training data, metrics, risks, limits"
+                ],
+                [
+                  "AWS AI Service Cards",
+                  "AWS's own documents on intended use and limits of its AI services"
+                ],
+                [
+                  "Amazon Bedrock Knowledge Bases",
+                  "Citations pointing to the source documents"
+                ],
+                [
+                  "Open source models",
+                  "Weights and code you can inspect and test"
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "title": "Trade-offs and good practice",
+              "items": [
+                "More explainable models are often simpler and may be less accurate. Pick by risk.",
+                "High-stakes uses such as credit, hiring and health need more explanation.",
+                "Always tell users they are talking to AI and what its limits are.",
+                "Keep humans able to review and override decisions.",
+                "Document data origin, known biases and evaluation results."
+              ]
+            },
+            {
+              "type": "clues",
+              "title": "Spot it in a question",
+              "items": [
+                [
+                  "document purpose, intended use and risks of a model",
+                  "**SageMaker Model Cards**"
+                ],
+                [
+                  "understand which features drove a prediction",
+                  "**SageMaker Clarify** (explainability)"
+                ],
+                [
+                  "partial dependence plots, Shapley values",
+                  "**SageMaker Clarify**"
+                ],
+                [
+                  "stakeholders need to understand how the system works",
+                  "**Transparency**"
+                ],
+                [
+                  "why did the model reject this applicant?",
+                  "**Explainability**"
+                ],
+                [
+                  "intended use and limits of an AWS AI service",
+                  "**AWS AI Service Cards**"
+                ],
+                [
+                  "easy to read decision logic, accuracy is less important",
+                  "**Interpretable model** (decision tree)"
+                ],
+                [
+                  "trace an answer back to its sources",
+                  "**RAG citations**"
+                ]
+              ]
+            },
+            {
+              "type": "trap",
+              "text": "Transparency and explainability are not the same dimension. If a question says open about decisions and communication, think transparency. If it says reasons for a specific output, think explainability."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "intro": "Domain 5 is about keeping AI systems safe and legal. It combines familiar AWS security services (IAM, KMS, CloudTrail, Macie) with AI-specific ideas: protecting training data, defending against prompt attacks, and meeting governance and regulatory standards. Each service has one job, so these questions are keyword matching.",
+      "tasks": [
+        {
+          "id": "5.1",
+          "summary": "Secure AI systems on AWS: control access, encrypt and isolate data, find sensitive data, log activity, and defend against AI-specific threats.",
+          "minutes": 8,
+          "blocks": [
+            {
+              "type": "table",
+              "title": "AWS security services and their one job",
+              "head": [
+                "Service",
+                "Job",
+                "Clue"
+              ],
+              "rows": [
+                [
+                  "IAM",
+                  "Who can do what, with roles and least privilege",
+                  "permissions, roles, policies"
+                ],
+                [
+                  "AWS KMS",
+                  "Create and manage encryption keys",
+                  "encrypt at rest, manage keys"
+                ],
+                [
+                  "AWS PrivateLink / VPC endpoint",
+                  "Private path to services without the public internet",
+                  "keep traffic inside the AWS network"
+                ],
+                [
+                  "Amazon Macie",
+                  "Finds PII and sensitive data in Amazon S3",
+                  "PII in training data"
+                ],
+                [
+                  "AWS CloudTrail",
+                  "Records every API call",
+                  "who called the model API"
+                ],
+                [
+                  "Amazon CloudWatch",
+                  "Metrics, logs and alarms",
+                  "monitor usage, model invocation logs"
+                ],
+                [
+                  "Amazon GuardDuty",
+                  "Detects threats and unusual activity",
+                  "suspicious behaviour, compromised account"
+                ],
+                [
+                  "Amazon Inspector",
+                  "Scans workloads for software vulnerabilities",
+                  "CVEs on compute"
+                ],
+                [
+                  "AWS Secrets Manager",
+                  "Stores and rotates secrets",
+                  "API keys, credentials"
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "title": "Securing data and models",
+              "items": [
+                "Encrypt data **at rest** (KMS, S3 encryption) and **in transit** (TLS).",
+                "Give each role only the permissions it needs, including which foundation models it may call.",
+                "Keep training data in a protected S3 bucket with block public access and logging.",
+                "Remove or mask PII before training. Use Macie to find it.",
+                "Bedrock does not use your prompts or data to train the base models and does not share them with model providers.",
+                "Customised models are private copies available only to your account."
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Threats to AI systems and the control",
+              "head": [
+                "Threat",
+                "Control"
+              ],
+              "rows": [
+                [
+                  "Prompt injection or jailbreak",
+                  "Guardrails, input checks, limited tool permissions"
+                ],
+                [
+                  "Sensitive data in output",
+                  "Guardrails sensitive information filters, PII redaction"
+                ],
+                [
+                  "Poisoned training data",
+                  "Trusted sources, data validation, access control"
+                ],
+                [
+                  "Unauthorised model use",
+                  "IAM policies, CloudTrail logs, alarms"
+                ],
+                [
+                  "Data exposed over the internet",
+                  "PrivateLink, VPC endpoints, private subnets"
+                ],
+                [
+                  "Model abuse or extraction",
+                  "Rate limits, monitoring, access controls"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Generative AI Security Scoping Matrix",
+              "head": [
+                "Scope",
+                "What you do",
+                "Your security ownership"
+              ],
+              "rows": [
+                [
+                  "1 Consumer app",
+                  "Use a public AI tool",
+                  "Lowest"
+                ],
+                [
+                  "2 Enterprise app",
+                  "Use a vendor app with built-in AI",
+                  "Low"
+                ],
+                [
+                  "3 Pre-trained model",
+                  "Build on a foundation model, such as through Bedrock",
+                  "Moderate"
+                ],
+                [
+                  "4 Fine-tuned model",
+                  "Customise a model with your data",
+                  "High"
+                ],
+                [
+                  "5 Self-trained model",
+                  "Build and train from scratch",
+                  "Highest"
+                ]
+              ]
+            },
+            {
+              "type": "clues",
+              "title": "Spot it in a question",
+              "items": [
+                [
+                  "who called the Bedrock API, audit trail",
+                  "**AWS CloudTrail**"
+                ],
+                [
+                  "find PII in S3 before training",
+                  "**Amazon Macie**"
+                ],
+                [
+                  "keep traffic off the public internet",
+                  "**PrivateLink / VPC endpoint**"
+                ],
+                [
+                  "encrypt data and control the keys",
+                  "**AWS KMS**"
+                ],
+                [
+                  "log every prompt and response",
+                  "**Model invocation logging** (CloudWatch or S3)"
+                ],
+                [
+                  "restrict which employees can use which models",
+                  "**IAM policies**"
+                ],
+                [
+                  "detect threats from anomalous account activity",
+                  "**Amazon GuardDuty**"
+                ],
+                [
+                  "MOST responsibility for security",
+                  "**Scope 5**: build from scratch"
+                ],
+                [
+                  "customer or AWS: patching the Bedrock service hosts",
+                  "**AWS** (security of the cloud)"
+                ]
+              ]
+            },
+            {
+              "type": "remember",
+              "text": "Shared responsibility: AWS secures the infrastructure under Bedrock and SageMaker AI. You secure your data, access, prompts, guardrail settings and anything you build on top."
+            },
+            {
+              "type": "trap",
+              "text": "CloudTrail records who did what. CloudWatch watches performance and logs. Config records what a resource looks like. Match the verb in the question to the service."
+            }
+          ]
+        },
+        {
+          "id": "5.2",
+          "summary": "Meet governance and compliance needs for AI: standards and laws, AWS compliance tools, data governance, and the processes that make AI auditable.",
+          "minutes": 8,
+          "blocks": [
+            {
+              "type": "table",
+              "title": "AWS tools for governance and compliance",
+              "head": [
+                "Service",
+                "Job",
+                "Clue"
+              ],
+              "rows": [
+                [
+                  "AWS Artifact",
+                  "Download AWS's own compliance reports and agreements",
+                  "SOC, ISO, PCI reports from AWS"
+                ],
+                [
+                  "AWS Audit Manager",
+                  "Collect evidence for your audits continuously",
+                  "automate compliance evidence, HIPAA, GDPR"
+                ],
+                [
+                  "AWS Config",
+                  "Records resource settings, checks rules",
+                  "are all buckets encrypted?"
+                ],
+                [
+                  "AWS CloudTrail",
+                  "Audit history of API activity",
+                  "who did what, when"
+                ],
+                [
+                  "AWS Trusted Advisor",
+                  "Best-practice checks on cost, security, limits",
+                  "recommendations"
+                ],
+                [
+                  "AWS Well-Architected Tool",
+                  "Review a workload against best practice",
+                  "architecture review, ML and generative AI lenses"
+                ],
+                [
+                  "SageMaker Model Cards",
+                  "Documents model details for audit",
+                  "model purpose and limits"
+                ],
+                [
+                  "SageMaker Model Registry",
+                  "Catalogue and approve model versions",
+                  "approval workflow"
+                ],
+                [
+                  "SageMaker Role Manager",
+                  "Premade least-privilege roles for ML personas",
+                  "roles for data scientists, MLOps"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Standards and laws to recognise",
+              "head": [
+                "Name",
+                "What it is about"
+              ],
+              "rows": [
+                [
+                  "ISO 42001",
+                  "Management system standard for AI"
+                ],
+                [
+                  "ISO 27001 and SOC",
+                  "Security management and audit reports"
+                ],
+                [
+                  "NIST AI Risk Management Framework",
+                  "Voluntary guide to manage AI risk"
+                ],
+                [
+                  "EU AI Act",
+                  "Law that classifies AI by risk level, with stricter rules for higher risk"
+                ],
+                [
+                  "GDPR",
+                  "EU personal data protection"
+                ],
+                [
+                  "HIPAA",
+                  "US health data protection"
+                ],
+                [
+                  "PCI DSS",
+                  "Payment card data security"
+                ],
+                [
+                  "Algorithm accountability laws",
+                  "Rules on explaining automated decisions such as credit scoring"
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "title": "Governance strategies for AI",
+              "items": [
+                "Set clear policies for acceptable use, approved models and data handling.",
+                "Name owners and review committees for model approval and risk.",
+                "Track **data lineage**: where data came from, how it changed, who used it.",
+                "Record **source citations** and data origin; keep documentation such as model cards.",
+                "Manage **data retention, residency and quality** to meet rules.",
+                "Review on a schedule, and train staff on responsible use.",
+                "Monitor continuously for drift and bias, and keep an audit trail."
+              ]
+            },
+            {
+              "type": "clues",
+              "title": "Spot it in a question",
+              "items": [
+                [
+                  "download AWS compliance reports",
+                  "**AWS Artifact**"
+                ],
+                [
+                  "automate evidence for my own audit",
+                  "**AWS Audit Manager**"
+                ],
+                [
+                  "check that resources follow configuration rules",
+                  "**AWS Config**"
+                ],
+                [
+                  "management system standard for AI",
+                  "**ISO 42001**"
+                ],
+                [
+                  "AI risk framework from a US standards body",
+                  "**NIST AI RMF**"
+                ],
+                [
+                  "AI classified by risk tier",
+                  "**EU AI Act**"
+                ],
+                [
+                  "credit scoring in a new country",
+                  "**Algorithm accountability laws**"
+                ],
+                [
+                  "document model purpose, risks, limits",
+                  "**SageMaker Model Cards**"
+                ],
+                [
+                  "where did the training data come from",
+                  "**Data lineage**"
+                ]
+              ]
+            },
+            {
+              "type": "pair",
+              "a": "AWS Artifact",
+              "b": "AWS Audit Manager",
+              "rule": "Artifact gives you AWS's compliance documents. Audit Manager gathers evidence about your own use of AWS.",
+              "ta": "Self-service downloads of SOC, ISO and PCI reports from AWS",
+              "tb": "Prebuilt frameworks, automatic evidence collection, audit-ready reports"
+            },
+            {
+              "type": "trap",
+              "text": "An ISO certificate on a service means the management framework was audited, not that every person or system is certified. Compliance does not move responsibility away from you."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

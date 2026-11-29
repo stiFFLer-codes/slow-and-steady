@@ -1,0 +1,22 @@
+/* Field Notes — print (cheat sheets and notes print cleanly in ink on white) */
+@media print {
+  :root, :root[data-theme="dark"] {
+    --paper: #fff; --paper-sunk: #f4f4f4; --card: #fff; --card-2: #fafafa;
+    --ink: #000; --ink-2: #222; --ink-3: #555; --rule: #ccc; --rule-strong: #999;
+    --hl: rgba(255, 215, 0, 0.55); --grain-opacity: 0;
+    color-scheme: light;
+  }
+  @page { size: A4; margin: 12mm 12mm 14mm; }
+  html { font-size: 10.5px; }
+  body { background: #fff; }
+  body::before, .topbar, .examnav, .footer, .no-print, .toc, .toc-mobile, .page-end, .pager, .skip, .toast { display: none !important; }
+  main { padding: 0 !important; max-width: none; }
+  a { text-decoration: none; }
+  .reveal, .hl.sweep { animation: none !important; }
+  .sheet-cols { columns: 3; column-gap: 6mm; }
+  .sheet-cols section { break-inside: avoid; }
+  .page.margined { padding-left: 0; }
+  .page.margined::before { display: none; }
+  .in-margin { position: static; display: inline-block; text-align: left; margin-right: 8px; }
+  .blk, .pair, .tbl-wrap, .margin-note { break-inside: avoid; }
+}

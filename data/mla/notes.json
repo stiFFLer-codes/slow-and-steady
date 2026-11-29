@@ -1,0 +1,3228 @@
+{
+  "exam": "mla",
+  "intro": "MLA-C02 tests whether you can build, deploy and run ML and generative AI on AWS, mostly with SageMaker AI and Amazon Bedrock. Questions give a scenario with a few clue words, then ask for the best service, algorithm or setting. Read each domain once, then drill the clues, pairs and traps until the answers feel automatic.",
+  "examday": [
+    "You get 65 questions in 130 minutes, so aim for about two minutes each and flag long ones for later.",
+    "Read the last sentence first to see what is being asked, then read the scenario for clue words.",
+    "Underline requirements such as lowest cost, least effort, lowest latency or most secure; they decide between two valid answers.",
+    "Cross out answers that use a service for the wrong job before comparing the rest.",
+    "When two answers work, the more managed option usually wins unless the stem asks for control.",
+    "Multiple-response, ordering and matching questions have no partial credit guesses, so check every option against the stem.",
+    "Unanswered questions score zero, so always pick something, then return to flagged questions with spare time.",
+    "Sleep well the night before; 15 of the 65 questions are unscored, so one odd question is not a sign you are failing."
+  ],
+  "plans": {
+    "2w": [
+      {
+        "when": "Days 1-2",
+        "do": "Read Domain 1 notes (about 30 minutes a day). Practise 10 questions per task."
+      },
+      {
+        "when": "Days 3-4",
+        "do": "Read Domain 2. Memorise the algorithm table, the metrics and the AMT strategies."
+      },
+      {
+        "when": "Days 5-6",
+        "do": "Read Domain 3. Learn the endpoint types and the deployment strategies by heart."
+      },
+      {
+        "when": "Days 7-8",
+        "do": "Read Domain 4. Draw the Model Monitor setup order and list the security controls."
+      },
+      {
+        "when": "Days 9-10",
+        "do": "Work through the keyword flashcards and the this-or-that drill every day."
+      },
+      {
+        "when": "Days 11-12",
+        "do": "Read the traps list, then take a full timed practice test and review each wrong answer."
+      },
+      {
+        "when": "Day 13",
+        "do": "Re-read the notes for your weakest domain and the Bedrock rows in every domain."
+      },
+      {
+        "when": "Day 14",
+        "do": "Light review of the exam-day tactics only. Rest."
+      }
+    ],
+    "4w": [
+      {
+        "when": "Week 1",
+        "do": "Read Domain 1 across the week. Practise ingestion, feature engineering and data quality questions."
+      },
+      {
+        "when": "Week 2",
+        "do": "Read Domain 2. Do hands-on tuning and a fine-tuning or evaluation job if you can."
+      },
+      {
+        "when": "Week 3",
+        "do": "Read Domain 3, then build a small pipeline and an endpoint with autoscaling."
+      },
+      {
+        "when": "Week 3",
+        "do": "Read Domain 4. Set up data capture and a Model Monitor schedule in a sandbox."
+      },
+      {
+        "when": "Week 4",
+        "do": "Drill keywords and pairs daily; take two timed practice tests."
+      },
+      {
+        "when": "Week 4",
+        "do": "Review the traps, fix weak areas and rest the day before."
+      }
+    ]
+  },
+  "keywords": [
+    {
+      "k": "columnar format, cut Athena scan cost",
+      "a": "Parquet or ORC, partitioned",
+      "d": 1
+    },
+    {
+      "k": "real-time stream, several consumers, replay",
+      "a": "Kinesis Data Streams",
+      "d": 2
+    },
+    {
+      "k": "near real-time load to S3, no code, convert to Parquet",
+      "a": "Amazon Data Firehose",
+      "d": 2
+    },
+    {
+      "k": "existing Kafka applications",
+      "a": "Amazon MSK",
+      "d": 2
+    },
+    {
+      "k": "windowed aggregation on a live stream",
+      "a": "Managed Service for Apache Flink",
+      "d": 3
+    },
+    {
+      "k": "fastest file system for distributed training, linked to S3",
+      "a": "FSx for Lustre",
+      "d": 2
+    },
+    {
+      "k": "start training fast without copying all data",
+      "a": "Fast File mode",
+      "d": 3
+    },
+    {
+      "k": "vector search plus keyword search, low latency",
+      "a": "OpenSearch Service vector engine",
+      "d": 2
+    },
+    {
+      "k": "billions of vectors at lowest cost",
+      "a": "Amazon S3 Vectors",
+      "d": 3
+    },
+    {
+      "k": "vectors beside relational data in PostgreSQL",
+      "a": "Aurora or RDS with pgvector",
+      "d": 2
+    },
+    {
+      "k": "visual no-code data cleaning for analysts",
+      "a": "Glue DataBrew",
+      "d": 2
+    },
+    {
+      "k": "visual ML data prep inside SageMaker AI",
+      "a": "SageMaker Data Wrangler",
+      "d": 1
+    },
+    {
+      "k": "serverless Spark ETL with Data Catalog",
+      "a": "AWS Glue",
+      "d": 1
+    },
+    {
+      "k": "find duplicates with no shared key",
+      "a": "Glue FindMatches",
+      "d": 3
+    },
+    {
+      "k": "reuse features, low-latency lookup at inference",
+      "a": "SageMaker Feature Store (online store)",
+      "d": 2
+    },
+    {
+      "k": "training set with point-in-time correctness",
+      "a": "Feature Store offline store",
+      "d": 3
+    },
+    {
+      "k": "search small chunks, return larger context",
+      "a": "Hierarchical chunking",
+      "d": 3
+    },
+    {
+      "k": "passage retrieved but ranked low",
+      "a": "Add a reranker",
+      "d": 3
+    },
+    {
+      "k": "detect bias in training data before training",
+      "a": "Clarify pre-training bias metrics",
+      "d": 2
+    },
+    {
+      "k": "fraud is 1% of rows",
+      "a": "Resample, class weights, judge with F1 or PR AUC",
+      "d": 2
+    },
+    {
+      "k": "completeness and range rules in ETL",
+      "a": "Glue Data Quality",
+      "d": 2
+    },
+    {
+      "k": "find PII in S3 buckets",
+      "a": "Amazon Macie",
+      "d": 1
+    },
+    {
+      "k": "label data with our own employees",
+      "a": "Ground Truth private workforce",
+      "d": 2
+    },
+    {
+      "k": "humans review low-confidence predictions",
+      "a": "Amazon A2I",
+      "d": 2
+    },
+    {
+      "k": "tabular data, best accuracy",
+      "a": "XGBoost",
+      "d": 1
+    },
+    {
+      "k": "simple interpretable baseline",
+      "a": "Linear Learner",
+      "d": 2
+    },
+    {
+      "k": "forecast many related time series",
+      "a": "DeepAR",
+      "d": 2
+    },
+    {
+      "k": "word embeddings or fast text classification",
+      "a": "BlazingText",
+      "d": 2
+    },
+    {
+      "k": "cluster unlabelled customers",
+      "a": "K-means",
+      "d": 1
+    },
+    {
+      "k": "anomaly score per record",
+      "a": "Random Cut Forest",
+      "d": 2
+    },
+    {
+      "k": "no ML team, common task such as OCR",
+      "a": "AWS AI service (Textract, Comprehend and so on)",
+      "d": 1
+    },
+    {
+      "k": "analysts build a model, no code",
+      "a": "SageMaker Canvas",
+      "d": 1
+    },
+    {
+      "k": "pretrained or open-weight model hosted on your endpoint",
+      "a": "SageMaker JumpStart",
+      "d": 2
+    },
+    {
+      "k": "generative AI by API, no servers",
+      "a": "Amazon Bedrock",
+      "d": 1
+    },
+    {
+      "k": "small labelled image set",
+      "a": "Transfer learning",
+      "d": 2
+    },
+    {
+      "k": "cut training cost up to 90%",
+      "a": "Managed Spot Training with checkpoints",
+      "d": 2
+    },
+    {
+      "k": "model too large for one GPU",
+      "a": "Model parallelism",
+      "d": 3
+    },
+    {
+      "k": "dataset too large, model fits one GPU",
+      "a": "Data parallelism",
+      "d": 3
+    },
+    {
+      "k": "fewest tuning jobs, learn from earlier trials",
+      "a": "Bayesian search in AMT",
+      "d": 2
+    },
+    {
+      "k": "stop weak trials early",
+      "a": "Hyperband or early stopping",
+      "d": 3
+    },
+    {
+      "k": "train loss down, validation loss up",
+      "a": "Overfitting: regularise, more data, early stopping",
+      "d": 1
+    },
+    {
+      "k": "both train and validation poor",
+      "a": "Underfitting: more capacity or features",
+      "d": 2
+    },
+    {
+      "k": "missed fraud costs a lot",
+      "a": "Recall",
+      "d": 1
+    },
+    {
+      "k": "false alarms cost a lot",
+      "a": "Precision",
+      "d": 1
+    },
+    {
+      "k": "rare positives, ranking quality",
+      "a": "PR AUC or F1",
+      "d": 3
+    },
+    {
+      "k": "find vanishing gradients and idle GPUs",
+      "a": "SageMaker Debugger",
+      "d": 2
+    },
+    {
+      "k": "which features drove this prediction",
+      "a": "Clarify SHAP values",
+      "d": 2
+    },
+    {
+      "k": "live traffic copy, users never see the answer",
+      "a": "Shadow testing",
+      "d": 2
+    },
+    {
+      "k": "labelled prompt and answer pairs to adapt a model",
+      "a": "Fine-tuning",
+      "d": 2
+    },
+    {
+      "k": "unlabelled domain text to adapt a model",
+      "a": "Continued pre-training",
+      "d": 3
+    },
+    {
+      "k": "facts change daily, private documents",
+      "a": "RAG with a knowledge base",
+      "d": 1
+    },
+    {
+      "k": "compare FMs on our own prompts",
+      "a": "Bedrock model evaluation",
+      "d": 2
+    },
+    {
+      "k": "version and approve models",
+      "a": "SageMaker Model Registry",
+      "d": 1
+    },
+    {
+      "k": "steady traffic, low latency",
+      "a": "Real-time endpoint",
+      "d": 1
+    },
+    {
+      "k": "spiky traffic, can tolerate cold start",
+      "a": "Serverless inference",
+      "d": 1
+    },
+    {
+      "k": "large payload, long processing, scale to zero",
+      "a": "Asynchronous inference",
+      "d": 2
+    },
+    {
+      "k": "score a whole dataset, no endpoint",
+      "a": "Batch transform",
+      "d": 1
+    },
+    {
+      "k": "hundreds of rarely used models",
+      "a": "Multi-model endpoint",
+      "d": 2
+    },
+    {
+      "k": "lowest cost deep learning inference",
+      "a": "AWS Inferentia (Inf2)",
+      "d": 3
+    },
+    {
+      "k": "generative text, pay per token",
+      "a": "Bedrock on-demand",
+      "d": 1
+    },
+    {
+      "k": "steady Bedrock load or a fine-tuned model",
+      "a": "Provisioned Throughput",
+      "d": 2
+    },
+    {
+      "k": "template-defined repeatable stack",
+      "a": "CloudFormation",
+      "d": 1
+    },
+    {
+      "k": "infrastructure in Python or TypeScript",
+      "a": "AWS CDK",
+      "d": 2
+    },
+    {
+      "k": "scale on requests per instance",
+      "a": "Target tracking on InvocationsPerInstance",
+      "d": 2
+    },
+    {
+      "k": "custom container image storage",
+      "a": "Amazon ECR",
+      "d": 1
+    },
+    {
+      "k": "ML-only workflow with train, evaluate, register",
+      "a": "SageMaker Pipelines",
+      "d": 1
+    },
+    {
+      "k": "many services, branching, retries",
+      "a": "Step Functions",
+      "d": 2
+    },
+    {
+      "k": "existing Airflow DAGs",
+      "a": "Amazon MWAA",
+      "d": 2
+    },
+    {
+      "k": "start a pipeline on S3 upload or schedule",
+      "a": "EventBridge",
+      "d": 1
+    },
+    {
+      "k": "code commit triggers build and release",
+      "a": "CodePipeline and CodeBuild",
+      "d": 1
+    },
+    {
+      "k": "small traffic slice first, auto rollback on alarm",
+      "a": "Canary deployment",
+      "d": 2
+    },
+    {
+      "k": "two full fleets, instant switch back",
+      "a": "Blue/green deployment",
+      "d": 1
+    },
+    {
+      "k": "input data differs from training data",
+      "a": "Model Monitor data quality",
+      "d": 1
+    },
+    {
+      "k": "accuracy drop once labels arrive",
+      "a": "Model Monitor model quality",
+      "d": 2
+    },
+    {
+      "k": "feature importance ranking shifts",
+      "a": "Feature attribution drift",
+      "d": 3
+    },
+    {
+      "k": "block harmful prompts and answers",
+      "a": "Guardrails for Amazon Bedrock",
+      "d": 1
+    },
+    {
+      "k": "record every prompt and response",
+      "a": "Bedrock invocation logging",
+      "d": 2
+    },
+    {
+      "k": "best instance type by load test",
+      "a": "Inference Recommender",
+      "d": 2
+    },
+    {
+      "k": "alert at a spending threshold",
+      "a": "AWS Budgets",
+      "d": 1
+    },
+    {
+      "k": "steady SageMaker AI spend, 1 or 3 year commitment",
+      "a": "SageMaker AI Savings Plans",
+      "d": 2
+    },
+    {
+      "k": "traffic must not cross the internet",
+      "a": "VPC interface endpoint (PrivateLink)",
+      "d": 2
+    },
+    {
+      "k": "container may make no outbound calls",
+      "a": "Network isolation",
+      "d": 2
+    },
+    {
+      "k": "encrypt with our own key",
+      "a": "KMS customer managed key",
+      "d": 1
+    },
+    {
+      "k": "who called which API",
+      "a": "CloudTrail",
+      "d": 1
+    },
+    {
+      "k": "least-privilege roles for ML personas",
+      "a": "SageMaker Role Manager",
+      "d": 3
+    }
+  ],
+  "pairs": [
+    {
+      "a": "Kinesis Data Streams",
+      "b": "Amazon Data Firehose",
+      "rule": "Replay and custom consumers: Streams. Managed delivery to a store: Firehose.",
+      "ta": "Shards, retention up to 365 days, many readers.",
+      "tb": "Buffers and delivers to S3, Redshift, OpenSearch; Parquet conversion.",
+      "d": 1
+    },
+    {
+      "a": "Kinesis Data Streams",
+      "b": "Amazon MSK",
+      "rule": "Existing Kafka code: MSK. AWS-native streaming: Streams.",
+      "ta": "Serverless-style API, simple scaling with shards.",
+      "tb": "Open-source Kafka compatibility.",
+      "d": 2
+    },
+    {
+      "a": "FSx for Lustre",
+      "b": "Amazon EFS",
+      "rule": "Fastest training throughput: Lustre. Shared general file system: EFS.",
+      "ta": "Linked to S3, lazy loads, for distributed training.",
+      "tb": "POSIX shared storage for notebooks and jobs.",
+      "d": 2
+    },
+    {
+      "a": "File mode",
+      "b": "Fast File mode",
+      "rule": "Copy first: File. Stream on demand with local-file feel: Fast File.",
+      "ta": "Full copy before training starts.",
+      "tb": "Starts at once, reads S3 as needed.",
+      "d": 3
+    },
+    {
+      "a": "OpenSearch Service",
+      "b": "S3 Vectors",
+      "rule": "Low latency and hybrid search: OpenSearch. Huge, cheap, moderate rate: S3 Vectors.",
+      "ta": "k-NN and keyword search; managed or Serverless.",
+      "tb": "Vector buckets in S3; pay for storage and queries.",
+      "d": 3
+    },
+    {
+      "a": "Data Wrangler",
+      "b": "Glue DataBrew",
+      "rule": "ML prep in SageMaker AI: Data Wrangler. No-code cleaning for analysts: DataBrew.",
+      "ta": "Insights report, export to Pipelines.",
+      "tb": "Recipes and profile jobs.",
+      "d": 2
+    },
+    {
+      "a": "AWS Glue",
+      "b": "Amazon EMR",
+      "rule": "Serverless ETL: Glue. Cluster control or big existing Spark code: EMR.",
+      "ta": "Job bookmarks, Data Catalog.",
+      "tb": "Spark, Hive, Presto; Spot nodes.",
+      "d": 2
+    },
+    {
+      "a": "Feature Store online store",
+      "b": "Feature Store offline store",
+      "rule": "Inference lookup: online. Training history: offline.",
+      "ta": "Latest value, millisecond reads.",
+      "tb": "Full history in S3, Athena queries.",
+      "d": 2
+    },
+    {
+      "a": "Ground Truth",
+      "b": "Amazon A2I",
+      "rule": "Labelling training data: Ground Truth. Reviewing live predictions: A2I.",
+      "ta": "Labelling jobs, public, private or vendor workforce.",
+      "tb": "Human review loops with rules.",
+      "d": 2
+    },
+    {
+      "a": "Clarify pre-training bias",
+      "b": "Model Monitor bias drift",
+      "rule": "Before a model exists: Clarify pre-training. After deployment: Model Monitor.",
+      "ta": "CI, DPL on the dataset.",
+      "tb": "Scheduled checks on live data.",
+      "d": 2
+    },
+    {
+      "a": "Amazon Bedrock",
+      "b": "SageMaker JumpStart",
+      "rule": "Serverless API and tokens: Bedrock. Weights on your own endpoint: JumpStart.",
+      "ta": "Models behind one API, Guardrails, agents.",
+      "tb": "Hub of pretrained models; you choose instances.",
+      "d": 2
+    },
+    {
+      "a": "AI service",
+      "b": "Custom SageMaker model",
+      "rule": "Common task already solved: AI service. Special data or goal: custom model.",
+      "ta": "Minimal effort, pay per call.",
+      "tb": "More control, more work.",
+      "d": 1
+    },
+    {
+      "a": "L1 regularisation",
+      "b": "L2 regularisation",
+      "rule": "Drop features: L1. Shrink all weights: L2.",
+      "ta": "Sparse weights; feature selection.",
+      "tb": "Smooth shrinkage; general use.",
+      "d": 3
+    },
+    {
+      "a": "Bayesian tuning",
+      "b": "Random search",
+      "rule": "Few expensive trials: Bayesian. Many parallel cheap trials: Random.",
+      "ta": "Learns from earlier trials.",
+      "tb": "Independent samples.",
+      "d": 2
+    },
+    {
+      "a": "Precision",
+      "b": "Recall",
+      "rule": "Costly false alarms: precision. Costly misses: recall.",
+      "ta": "TP / (TP + FP).",
+      "tb": "TP / (TP + FN).",
+      "d": 1
+    },
+    {
+      "a": "RMSE",
+      "b": "MAE",
+      "rule": "Punish big errors: RMSE. Robust and readable: MAE.",
+      "ta": "Squared errors, sensitive to outliers.",
+      "tb": "Absolute errors in original units.",
+      "d": 3
+    },
+    {
+      "a": "Fine-tuning",
+      "b": "Continued pre-training",
+      "rule": "Labelled pairs: fine-tuning. Raw domain text: continued pre-training.",
+      "ta": "Teaches task and style.",
+      "tb": "Teaches vocabulary and knowledge.",
+      "d": 2
+    },
+    {
+      "a": "RAG",
+      "b": "Fine-tuning",
+      "rule": "Fresh or private facts: RAG. New behaviour or format: fine-tuning.",
+      "ta": "Retrieval at query time; no retraining.",
+      "tb": "Changes model weights.",
+      "d": 1
+    },
+    {
+      "a": "Shadow testing",
+      "b": "A/B testing",
+      "rule": "Risk-free test: shadow. Real users get new answers: A/B.",
+      "ta": "Responses logged, not returned.",
+      "tb": "Traffic split by weight.",
+      "d": 2
+    },
+    {
+      "a": "Real-time endpoint",
+      "b": "Serverless inference",
+      "rule": "Steady, low latency, GPU: real-time. Spiky and tolerant: serverless.",
+      "ta": "Always on, autoscaling.",
+      "tb": "Scales to zero; cold starts.",
+      "d": 1
+    },
+    {
+      "a": "Asynchronous inference",
+      "b": "Batch transform",
+      "rule": "Long single requests: async. Whole dataset job: batch.",
+      "ta": "Queue, S3 in and out, scale to zero.",
+      "tb": "Job with no persistent endpoint.",
+      "d": 2
+    },
+    {
+      "a": "Multi-model endpoint",
+      "b": "Multi-container endpoint",
+      "rule": "Many models, one framework, rare use: MME. Different frameworks or a chain: multi-container.",
+      "ta": "Models loaded from S3 on demand.",
+      "tb": "Containers in series or called directly.",
+      "d": 3
+    },
+    {
+      "a": "Bedrock on-demand",
+      "b": "Provisioned Throughput",
+      "rule": "Variable load: on-demand. Steady load or custom model: provisioned.",
+      "ta": "Pay per token.",
+      "tb": "Pay per model unit hour.",
+      "d": 2
+    },
+    {
+      "a": "AWS Inferentia",
+      "b": "AWS Trainium",
+      "rule": "Inference: Inferentia. Training: Trainium.",
+      "ta": "Inf2; Neuron SDK.",
+      "tb": "Trn1; Neuron SDK.",
+      "d": 3
+    },
+    {
+      "a": "CloudFormation",
+      "b": "AWS CDK",
+      "rule": "Template text: CloudFormation. Code that generates it: CDK.",
+      "ta": "YAML or JSON, drift detection.",
+      "tb": "Python or TypeScript constructs.",
+      "d": 2
+    },
+    {
+      "a": "SageMaker Pipelines",
+      "b": "Step Functions",
+      "rule": "ML steps in SageMaker AI: Pipelines. Many services and branching: Step Functions.",
+      "ta": "ML lineage, native steps.",
+      "tb": "Visual state machine, broad integrations.",
+      "d": 2
+    },
+    {
+      "a": "Step Functions",
+      "b": "Amazon MWAA",
+      "rule": "AWS-native state machines: Step Functions. Airflow DAG skills: MWAA.",
+      "ta": "JSON state language.",
+      "tb": "Python DAGs.",
+      "d": 3
+    },
+    {
+      "a": "Blue/green",
+      "b": "Canary",
+      "rule": "Switch whole fleets: blue/green. Small slice first: canary.",
+      "ta": "Old fleet kept for rollback.",
+      "tb": "Alarm-based rollback after a bake time.",
+      "d": 2
+    },
+    {
+      "a": "Canary",
+      "b": "Linear",
+      "rule": "One small slice then the rest: canary. Equal steps over time: linear.",
+      "ta": "Two stages of traffic.",
+      "tb": "Many equal stages.",
+      "d": 3
+    },
+    {
+      "a": "Data quality monitor",
+      "b": "Model quality monitor",
+      "rule": "No labels: data quality. Ground truth known: model quality.",
+      "ta": "Checks input drift.",
+      "tb": "Checks accuracy and similar metrics.",
+      "d": 2
+    },
+    {
+      "a": "Data drift",
+      "b": "Feature attribution drift",
+      "rule": "Input values shift: data drift. Feature importance shifts: attribution drift.",
+      "ta": "Distribution change.",
+      "tb": "SHAP ranking change.",
+      "d": 3
+    },
+    {
+      "a": "Inference Recommender",
+      "b": "Compute Optimizer",
+      "rule": "Load-test a model for an instance: Recommender. Right-size running resources: Optimizer.",
+      "ta": "Cost per inference and latency.",
+      "tb": "Usage history analysis.",
+      "d": 2
+    },
+    {
+      "a": "Cost Explorer",
+      "b": "AWS Budgets",
+      "rule": "See and analyse spend: Explorer. Alert or act at a limit: Budgets.",
+      "ta": "Reports and forecasts.",
+      "tb": "Thresholds and alerts.",
+      "d": 1
+    },
+    {
+      "a": "Interface endpoint",
+      "b": "Gateway endpoint",
+      "rule": "S3 or DynamoDB via route table: gateway. Other services via private IP: interface.",
+      "ta": "PrivateLink; security groups.",
+      "tb": "Route table target; no charge.",
+      "d": 2
+    },
+    {
+      "a": "CloudTrail",
+      "b": "CloudWatch",
+      "rule": "Who did what: CloudTrail. Metrics, logs, alarms: CloudWatch.",
+      "ta": "API call history.",
+      "tb": "Operational telemetry.",
+      "d": 1
+    },
+    {
+      "a": "Macie",
+      "b": "Guardrails PII filter",
+      "rule": "PII in S3 data at rest: Macie. PII in prompts and answers: Guardrails.",
+      "ta": "Scans buckets.",
+      "tb": "Filters model input and output.",
+      "d": 3
+    },
+    {
+      "a": "Network isolation",
+      "b": "VPC mode",
+      "rule": "No outbound network at all: isolation. Private networking with controlled access: VPC.",
+      "ta": "Blocks all outbound calls from the container.",
+      "tb": "Subnets, security groups, endpoints.",
+      "d": 3
+    }
+  ],
+  "traps": [
+    {
+      "t": "Firehose is not Streams",
+      "x": "Firehose delivers near real-time and cannot replay or feed custom consumers. Replay or several readers means Kinesis Data Streams.",
+      "d": 2
+    },
+    {
+      "t": "Scaler fitted on all data",
+      "x": "Fit scalers and imputers on the training split only. Fitting on everything leaks test information.",
+      "d": 2
+    },
+    {
+      "t": "Accuracy on imbalanced data",
+      "x": "With rare positives such as fraud, accuracy hides failure. Use recall, F1 or PR AUC.",
+      "d": 1
+    },
+    {
+      "t": "Clarify before, Monitor after",
+      "x": "Bias in raw data is a Clarify pre-training job. Model Monitor needs a deployed endpoint.",
+      "d": 2
+    },
+    {
+      "t": "Build when a service exists",
+      "x": "If an AI service or Bedrock model meets the need, a custom model is the wrong, costlier answer.",
+      "d": 1
+    },
+    {
+      "t": "RAG versus fine-tuning",
+      "x": "Changing facts need RAG. Fine-tuning changes behaviour and goes stale. Fine-tuned Bedrock models also need Provisioned Throughput to run.",
+      "d": 2
+    },
+    {
+      "t": "Overfitting versus underfitting",
+      "x": "High train score with low validation score is overfitting. Both low is underfitting. The fixes point in opposite directions.",
+      "d": 1
+    },
+    {
+      "t": "Serverless is not for every load",
+      "x": "Serverless inference has cold starts, a small payload limit and no GPU. Steady low latency or GPU means a real-time endpoint.",
+      "d": 2
+    },
+    {
+      "t": "Async versus batch",
+      "x": "A queue of long requests is asynchronous inference. A whole dataset processed once is batch transform.",
+      "d": 2
+    },
+    {
+      "t": "EventBridge does not orchestrate",
+      "x": "EventBridge starts workflows on events or schedules. Pipelines, Step Functions or MWAA run the steps.",
+      "d": 2
+    },
+    {
+      "t": "Monitor needs baseline and capture",
+      "x": "Model Monitor finds nothing without data capture on the endpoint and a baseline from training data. Model quality also needs ground-truth labels.",
+      "d": 2
+    },
+    {
+      "t": "Shadow is not A/B",
+      "x": "Shadow responses are never returned to users. A/B sends real answers from both variants.",
+      "d": 2
+    },
+    {
+      "t": "Cost Explorer does not enforce",
+      "x": "Cost Explorer reports spend. Budgets alert or act. Tags must be activated as cost allocation tags before they appear.",
+      "d": 2
+    },
+    {
+      "t": "Private subnet is not S3 access",
+      "x": "A private subnet needs an S3 gateway endpoint or NAT to reach S3. Network isolation blocks even that for the container.",
+      "d": 3
+    },
+    {
+      "t": "Removed topics",
+      "x": "SageMaker Neo edge compilation and bring-your-own-container details are out of MLA-C02 scope. Do not choose them as the best answer.",
+      "d": 3
+    },
+    {
+      "t": "Wrong embedding model on query",
+      "x": "Queries and documents must use the same embedding model. A model change means re-embedding the corpus.",
+      "d": 3
+    },
+    {
+      "t": "Spot without checkpoints",
+      "x": "Spot training can be interrupted. Without checkpoints to S3 the job restarts from zero.",
+      "d": 2
+    },
+    {
+      "t": "Logging is off by default",
+      "x": "Bedrock invocation logging must be turned on and pointed at S3 or CloudWatch Logs. Do not assume prompts are already recorded.",
+      "d": 2
+    }
+  ],
+  "domains": [
+    {
+      "n": 1,
+      "intro": "Data preparation is the biggest domain (28%). Questions tell you where the data comes from, how fast it arrives and what shape it is in, then ask for the right store, stream, transform or check. Generative AI adds vector stores, chunking, embeddings and multimodal data.",
+      "tasks": [
+        {
+          "id": "1.1",
+          "summary": "Move data from where it lives into the right AWS store and format, in batch or streaming, including vector stores and multimodal data for AI apps.",
+          "minutes": 8,
+          "blocks": [
+            {
+              "type": "clues",
+              "title": "Spot it in a question",
+              "items": [
+                [
+                  "columnar, read only a few columns, cut Athena cost",
+                  "**Apache Parquet** (or ORC), partitioned in S3 (for example by date)"
+                ],
+                [
+                  "real-time, several consumers, replay old records",
+                  "**Kinesis Data Streams**"
+                ],
+                [
+                  "near real-time delivery to S3 or Redshift, no code, convert to Parquet",
+                  "**Amazon Data Firehose**"
+                ],
+                [
+                  "existing Apache Kafka producers or consumers",
+                  "**Amazon MSK** (MSK Serverless for least effort)"
+                ],
+                [
+                  "windowed aggregations or anomaly scores on a live stream",
+                  "**Managed Service for Apache Flink**"
+                ],
+                [
+                  "fastest file system for distributed GPU training, linked to S3",
+                  "**FSx for Lustre**"
+                ],
+                [
+                  "data already on NetApp, NFS and SMB together",
+                  "**FSx for NetApp ONTAP**, mounted in SageMaker AI"
+                ],
+                [
+                  "start training fast without copying the whole dataset",
+                  "**Fast File mode** (input mode on the training job)"
+                ],
+                [
+                  "copy on-premises file shares to S3 on a schedule",
+                  "**AWS DataSync**"
+                ],
+                [
+                  "save a SQL query result as a new Parquet table",
+                  "**Athena CTAS** (`CREATE TABLE AS SELECT`)"
+                ],
+                [
+                  "vector search with keyword (hybrid) search, low latency",
+                  "**OpenSearch Service** vector engine"
+                ],
+                [
+                  "billions of vectors, lowest cost, moderate query rate",
+                  "**Amazon S3 Vectors**"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Where to keep training data",
+              "head": [
+                "Store",
+                "Pick it when",
+                "Watch for"
+              ],
+              "rows": [
+                [
+                  "**Amazon S3**",
+                  "Default data lake for datasets, models and artefacts; any size, cheap, durable",
+                  "Partition by prefix (date, region); Lifecycle rules for old data"
+                ],
+                [
+                  "**S3 Express One Zone**",
+                  "Very hot data that needs single-digit millisecond reads",
+                  "One AZ only; uses directory buckets"
+                ],
+                [
+                  "**Amazon EFS**",
+                  "Shared POSIX file system that many notebooks or instances mount at once",
+                  "Not the fastest choice for big GPU clusters"
+                ],
+                [
+                  "**FSx for Lustre**",
+                  "Highest throughput for large distributed training; lazy-loads from a linked S3 bucket",
+                  "Built for speed, not as the long-term copy"
+                ],
+                [
+                  "**FSx for NetApp ONTAP**",
+                  "Existing NetApp or multi-protocol (NFS and SMB) data, no copy needed",
+                  "Pick only when the stem mentions NetApp or ONTAP"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "File formats and training input modes",
+              "head": [
+                "Format or mode",
+                "What it is",
+                "Pick it when"
+              ],
+              "rows": [
+                [
+                  "**Parquet / ORC**",
+                  "Columnar, compressed, splittable",
+                  "Analytics with Athena, Spark or Redshift; wide tables"
+                ],
+                [
+                  "**CSV**",
+                  "Plain text rows",
+                  "Simple tabular input; built-in algorithms want no header and the label in the first column"
+                ],
+                [
+                  "**JSON Lines**",
+                  "One JSON object per line",
+                  "Semi-structured data; Bedrock fine-tuning and batch inference files"
+                ],
+                [
+                  "**Avro**",
+                  "Row-based binary with an embedded schema",
+                  "Streaming records, schema evolution"
+                ],
+                [
+                  "**RecordIO-protobuf**",
+                  "SageMaker binary record format",
+                  "Built-in algorithms, especially with Pipe mode"
+                ],
+                [
+                  "**File mode**",
+                  "Copies the full dataset to the instance before training",
+                  "Small or medium data; the default"
+                ],
+                [
+                  "**Fast File mode**",
+                  "Streams from S3 on demand but looks like local files",
+                  "Large data, fast start, no code change"
+                ],
+                [
+                  "**Pipe mode**",
+                  "Streams S3 data into the container through a pipe",
+                  "Older streaming option; Fast File is usually simpler now"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Streaming ingestion",
+              "head": [
+                "Service",
+                "What it does",
+                "Clue"
+              ],
+              "rows": [
+                [
+                  "**Kinesis Data Streams**",
+                  "Shards hold records (24 hours by default, up to 365 days); many consumers read and replay",
+                  "real-time, custom consumers, Lambda or endpoint per record"
+                ],
+                [
+                  "**Amazon Data Firehose**",
+                  "Managed delivery to S3, Redshift, OpenSearch, Splunk or HTTP; buffers, converts to Parquet or ORC, can call Lambda",
+                  "load into S3, no code; set buffering to 0 seconds for the lowest delay"
+                ],
+                [
+                  "**Amazon MSK**",
+                  "Managed Apache Kafka, provisioned or Serverless",
+                  "existing Kafka, open-source compatibility"
+                ],
+                [
+                  "**Managed Service for Apache Flink**",
+                  "Stateful real-time processing in Java, Python or SQL; Studio notebooks",
+                  "windows, joins, streaming feature calculation"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Vector stores for AI applications",
+              "head": [
+                "Store",
+                "Strengths",
+                "Pick it when"
+              ],
+              "rows": [
+                [
+                  "**OpenSearch Service** (managed or Serverless)",
+                  "k-NN vector engine (HNSW, IVF), hybrid keyword plus semantic search, metadata filters; Serverless scales capacity automatically",
+                  "Low latency at high query rates; the most common Bedrock knowledge base store"
+                ],
+                [
+                  "**Aurora PostgreSQL / RDS for PostgreSQL + pgvector**",
+                  "Vectors in a column beside relational data; SQL joins; HNSW or IVFFlat indexes",
+                  "Team already runs PostgreSQL; need joins or transactions with business data"
+                ],
+                [
+                  "**Amazon S3 Vectors**",
+                  "Vector buckets and indexes inside S3; no servers; pay for storage and queries; sub-second search",
+                  "Lowest cost for very large vector sets with moderate query rates"
+                ],
+                [
+                  "**Others**",
+                  "Neptune Analytics (GraphRAG), MemoryDB (in-memory, fastest), partners such as Pinecone, Redis, MongoDB Atlas",
+                  "The stem names that technology or needs graph relationships"
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "title": "Multimodal data (text, images, audio, video)",
+              "items": [
+                "Land raw files in **S3**; keep metadata and labels in DynamoDB or the Glue Data Catalog.",
+                "Audio to text with **Amazon Transcribe**; scanned documents with **Amazon Textract**; image labels with **Amazon Rekognition**.",
+                "**Bedrock Data Automation** turns documents, images, audio and video into structured output in one managed step.",
+                "Multimodal embedding models (Amazon Titan Multimodal Embeddings, Amazon Nova Multimodal Embeddings) put text and images in one vector space for cross-modal search.",
+                "Bedrock knowledge bases can parse charts and images inside documents with a foundation model or Data Automation parser.",
+                "Live video or audio streams: **Kinesis Video Streams**."
+              ]
+            },
+            {
+              "type": "trap",
+              "text": "Firehose is near real-time and cannot replay or feed custom consumers. If the stem needs sub-second processing, several independent readers or reprocessing of old records, pick **Kinesis Data Streams**."
+            }
+          ]
+        },
+        {
+          "id": "1.2",
+          "summary": "Clean and reshape data with the right AWS tool, turn raw columns into useful features, and prepare documents as chunks and embeddings for RAG.",
+          "minutes": 8,
+          "blocks": [
+            {
+              "type": "clues",
+              "title": "Spot it in a question",
+              "items": [
+                [
+                  "visual, no code, clean and profile data, analysts",
+                  "**AWS Glue DataBrew**"
+                ],
+                [
+                  "prepare ML data inside SageMaker, quality and insights report",
+                  "**SageMaker Data Wrangler** (in SageMaker Canvas)"
+                ],
+                [
+                  "serverless Spark ETL on a schedule, Data Catalog",
+                  "**AWS Glue** ETL job"
+                ],
+                [
+                  "flatten deeply nested JSON into tables",
+                  "Glue `Relationalize` transform"
+                ],
+                [
+                  "find duplicate records that share no common key",
+                  "Glue `FindMatches` ML transform"
+                ],
+                [
+                  "huge Spark or Hadoop jobs, existing cluster code",
+                  "**Amazon EMR** (Spot for task nodes)"
+                ],
+                [
+                  "run a scikit-learn preprocessing script as a managed job",
+                  "**SageMaker Processing** job"
+                ],
+                [
+                  "reuse features across teams, low-latency lookup at inference",
+                  "**SageMaker Feature Store**"
+                ],
+                [
+                  "skewed values such as income or price",
+                  "**Log transform**"
+                ],
+                [
+                  "hour of day, day of week, month",
+                  "**Cyclical encoding** (sine and cosine)"
+                ],
+                [
+                  "search small passages but return wider context to the model",
+                  "**Hierarchical chunking**"
+                ],
+                [
+                  "right passage retrieved but ranked low",
+                  "Add a **reranker** model after retrieval"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Which transform tool",
+              "head": [
+                "Tool",
+                "Best for",
+                "Clue"
+              ],
+              "rows": [
+                [
+                  "**SageMaker Data Wrangler**",
+                  "Visual ML data prep, 300+ transforms, Data Quality and Insights report, balance data, quick model",
+                  "inside SageMaker; export to Pipelines, Feature Store or a Processing job"
+                ],
+                [
+                  "**AWS Glue**",
+                  "Serverless Spark or Python ETL, crawlers, Data Catalog, job bookmarks, PII detection",
+                  "scheduled ETL at scale, serverless"
+                ],
+                [
+                  "**Glue DataBrew**",
+                  "No-code cleaning with 250+ transforms, reusable recipes, profile jobs",
+                  "analysts, no code, profile the data"
+                ],
+                [
+                  "**Amazon EMR / EMR Serverless**",
+                  "Large Spark, Hive or Presto workloads",
+                  "petabytes, existing Spark code, cluster control"
+                ],
+                [
+                  "**SageMaker Processing**",
+                  "Your own preprocessing or evaluation script on managed instances",
+                  "custom script, step in a pipeline"
+                ],
+                [
+                  "**Amazon Athena**",
+                  "Serverless SQL on S3; CTAS writes Parquet",
+                  "SQL, ad hoc filter or convert"
+                ],
+                [
+                  "**AWS Lambda**",
+                  "Light, event-driven transforms",
+                  "per-file or per-record work"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Feature engineering cheat sheet",
+              "head": [
+                "Problem",
+                "Technique",
+                "Note"
+              ],
+              "rows": [
+                [
+                  "Missing numbers",
+                  "Impute mean or median",
+                  "Median when there are outliers"
+                ],
+                [
+                  "Missing categories",
+                  "Impute the mode or add an unknown category",
+                  "Dropping rows loses data"
+                ],
+                [
+                  "Unordered categories, few values (colour)",
+                  "**One-hot encoding**",
+                  "One column per value"
+                ],
+                [
+                  "Ordered categories (low, medium, high)",
+                  "**Ordinal (label) encoding**",
+                  "Keeps the order"
+                ],
+                [
+                  "Many categories (zip code, product ID)",
+                  "Binary, hash or target encoding; embeddings",
+                  "One-hot would explode the columns"
+                ],
+                [
+                  "Features on very different scales",
+                  "**Standardisation** (z-score) or **min-max normalisation**",
+                  "Matters for distance and gradient models, not trees"
+                ],
+                [
+                  "Skew and outliers",
+                  "Log transform, clipping, or remove outliers",
+                  "Check the cause before removing"
+                ],
+                [
+                  "Dates",
+                  "Split into year, month, weekday; sine and cosine for cycles",
+                  "December sits next to January"
+                ],
+                [
+                  "Text",
+                  "Tokenise, n-grams, TF-IDF, embeddings",
+                  "BlazingText or an embedding model"
+                ],
+                [
+                  "Too many features",
+                  "PCA or feature selection",
+                  "Less noise, less overfitting"
+                ]
+              ]
+            },
+            {
+              "type": "pair",
+              "a": "Feature Store online store",
+              "b": "Feature Store offline store",
+              "rule": "Real-time inference lookup: online. Training sets and history: offline.",
+              "ta": "Latest value per record ID; millisecond reads with `GetRecord`; feeds real-time endpoints.",
+              "tb": "Full history in S3 (Parquet or Iceberg); query with Athena; point-in-time joins avoid leakage."
+            },
+            {
+              "type": "table",
+              "title": "Chunking for RAG (Bedrock knowledge bases)",
+              "head": [
+                "Strategy",
+                "How it works",
+                "Use when"
+              ],
+              "rows": [
+                [
+                  "**Default**",
+                  "About 300-token chunks that respect sentence ends",
+                  "No special needs"
+                ],
+                [
+                  "**Fixed-size**",
+                  "You set max tokens and overlap percentage",
+                  "Uniform documents; tune size for precision versus context"
+                ],
+                [
+                  "**Hierarchical**",
+                  "Small child chunks are searched; the larger parent chunk is returned",
+                  "Precise matching plus full context in answers"
+                ],
+                [
+                  "**Semantic**",
+                  "Splits where the meaning changes, using embeddings",
+                  "Long prose where topics shift"
+                ],
+                [
+                  "**None or custom**",
+                  "Each file is one chunk, or a Lambda function chunks it your way",
+                  "Content already split, or special rules"
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "title": "Embeddings for RAG",
+              "items": [
+                "Use the same embedding model for documents and queries. Changing models means re-embedding everything.",
+                "**Titan Text Embeddings V2** offers 256, 512 or 1,024 dimensions: fewer means cheaper storage and faster search, with a small accuracy cost.",
+                "Attach metadata (source, date, department) to chunks so retrieval can filter.",
+                "Chunk overlap keeps sentences that cross a boundary findable.",
+                "Re-sync the knowledge base data source when documents change."
+              ]
+            },
+            {
+              "type": "trap",
+              "text": "Fitting a scaler or imputer on the whole dataset leaks test information. Compute statistics (mean, min, max) on the training split only and reuse those same values for validation, test and inference."
+            }
+          ]
+        },
+        {
+          "id": "1.3",
+          "summary": "Check data for bias, imbalance, quality and sensitive content, label it, and split it correctly before any model sees it.",
+          "minutes": 8,
+          "blocks": [
+            {
+              "type": "clues",
+              "title": "Spot it in a question",
+              "items": [
+                [
+                  "detect bias in the training data before training",
+                  "**SageMaker Clarify** pre-training bias report"
+                ],
+                [
+                  "one group has far fewer rows than another",
+                  "**Class Imbalance (CI)** metric"
+                ],
+                [
+                  "share of positive labels differs between groups",
+                  "**Difference in Proportions of Labels (DPL)**"
+                ],
+                [
+                  "fraud is 1% of rows",
+                  "Resample (SMOTE, oversample), class weights, judge with F1 or PR AUC"
+                ],
+                [
+                  "rules for completeness, uniqueness, value ranges in a pipeline",
+                  "**AWS Glue Data Quality** (DQDL rules)"
+                ],
+                [
+                  "find PII across S3 buckets",
+                  "**Amazon Macie**"
+                ],
+                [
+                  "remove or mask PII in text before training",
+                  "Comprehend `DetectPiiEntities` or the Glue Detect PII transform"
+                ],
+                [
+                  "label images with our own employees",
+                  "**Ground Truth** private workforce"
+                ],
+                [
+                  "cut labelling cost on a large dataset",
+                  "Ground Truth **automated data labelling** (active learning)"
+                ],
+                [
+                  "managed expert labelling, no workforce to run",
+                  "**Ground Truth Plus**"
+                ],
+                [
+                  "humans review low-confidence predictions",
+                  "**Amazon A2I**"
+                ],
+                [
+                  "split time-series data",
+                  "Split by time, never shuffle"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Clarify pre-training bias metrics",
+              "head": [
+                "Metric",
+                "Measures",
+                "How to read it"
+              ],
+              "rows": [
+                [
+                  "**Class Imbalance (CI)**",
+                  "Difference in group sizes for a facet (for example age group)",
+                  "Range -1 to +1; near 0 is balanced"
+                ],
+                [
+                  "**DPL**",
+                  "Gap in positive label rate between groups",
+                  "Large gap means labels favour one group"
+                ],
+                [
+                  "**KL / JS divergence**",
+                  "How different the label distributions of two groups are",
+                  "0 means the same distribution"
+                ],
+                [
+                  "**CDDL**",
+                  "Disparity after grouping by another attribute",
+                  "Catches bias hidden in subgroups"
+                ],
+                [
+                  "Post-training (DPPL, disparate impact)",
+                  "Bias in the model's predictions",
+                  "See task 2.3 and Model Monitor bias drift"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Fixing class imbalance",
+              "head": [
+                "Fix",
+                "How",
+                "Note"
+              ],
+              "rows": [
+                [
+                  "Random oversampling",
+                  "Duplicate minority rows",
+                  "Can overfit to the copies"
+                ],
+                [
+                  "**SMOTE**",
+                  "Create synthetic minority rows between neighbours",
+                  "Data Wrangler balance data supports it"
+                ],
+                [
+                  "Undersampling",
+                  "Drop majority rows",
+                  "Loses information; fine when data is huge"
+                ],
+                [
+                  "Class weights",
+                  "Penalise minority errors more: XGBoost `scale_pos_weight`, Linear Learner `positive_example_weight_mult`",
+                  "No change to the data"
+                ],
+                [
+                  "Augmentation",
+                  "New variations of rare examples (flip, rotate, crop images)",
+                  "Common for image data"
+                ],
+                [
+                  "Better metric",
+                  "F1, recall or PR AUC instead of accuracy",
+                  "Accuracy hides a weak minority class"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Quality and sensitive data",
+              "head": [
+                "Need",
+                "Tool"
+              ],
+              "rows": [
+                [
+                  "Rule checks inside ETL or the Data Catalog, with suggested rules",
+                  "**Glue Data Quality**"
+                ],
+                [
+                  "Visual profile: missing values, distributions, duplicates",
+                  "**DataBrew** profile job or **Data Wrangler** Data Quality and Insights report"
+                ],
+                [
+                  "Spot target leakage, outliers and imbalance before training",
+                  "Data Wrangler insights report"
+                ],
+                [
+                  "Discover sensitive data in S3",
+                  "**Amazon Macie**"
+                ],
+                [
+                  "Redact or mask PII in text and tables",
+                  "Comprehend, Glue Detect PII, DataBrew masking"
+                ],
+                [
+                  "Limit who sees sensitive columns or rows",
+                  "**Lake Formation** (column, row and cell filters, LF-Tags)"
+                ],
+                [
+                  "Keep data in a required country",
+                  "Store and process only in that Region"
+                ]
+              ]
+            },
+            {
+              "type": "pair",
+              "a": "SageMaker Ground Truth",
+              "b": "Amazon A2I",
+              "rule": "Labelling data to train a model: Ground Truth. Humans checking a model's live predictions: A2I.",
+              "ta": "Labelling jobs for images, text, video and 3D point clouds; workforces: Mechanical Turk (public), private, or vendor; automated labelling; Ground Truth Plus is AWS-managed.",
+              "tb": "Human review loops triggered by rules such as low confidence; built in for Textract and Rekognition, or used with custom models."
+            },
+            {
+              "type": "list",
+              "title": "Splitting the data",
+              "items": [
+                "Typical split: train, validation, test (for example 80/10/10). Touch the test set once, at the end.",
+                "**Stratified split** keeps class ratios equal in every split; use it with imbalanced labels.",
+                "**Time series**: train on the past, test on the future.",
+                "**k-fold cross-validation** for small datasets: each fold takes a turn as validation.",
+                "Remove duplicates before splitting, or copies leak across splits.",
+                "Resample (SMOTE, oversampling) only the training split."
+              ]
+            },
+            {
+              "type": "trap",
+              "text": "Bias in raw training data is a **Clarify pre-training** job, run before training. Model Monitor watches a deployed endpoint, so it is the wrong answer when no model exists yet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "intro": "This domain (24%) is about choosing the right model, training it well and judging whether it works. Expect classic SageMaker AI questions (algorithms, tuning, metrics, overfitting) mixed with new generative AI ones (Bedrock model choice, fine-tuning, evaluation). Read the clue words, then match algorithm, metric or customisation method.",
+      "tasks": [
+        {
+          "id": "2.1",
+          "summary": "Pick the simplest approach that fits the problem: an AI service, a built-in algorithm, a foundation model or a custom model.",
+          "minutes": 8,
+          "blocks": [
+            {
+              "type": "clues",
+              "title": "Spot it in a question",
+              "items": [
+                [
+                  "tabular data, best accuracy, classification or regression",
+                  "**XGBoost**"
+                ],
+                [
+                  "simple, fast, interpretable baseline for numbers or labels",
+                  "**Linear Learner**"
+                ],
+                [
+                  "forecast many related time series",
+                  "**DeepAR**"
+                ],
+                [
+                  "word embeddings or fast text classification",
+                  "**BlazingText**"
+                ],
+                [
+                  "group customers, no labels",
+                  "**K-means**"
+                ],
+                [
+                  "anomaly scores on streaming or tabular data",
+                  "**Random Cut Forest (RCF)**"
+                ],
+                [
+                  "no ML team, add OCR, sentiment or translation to an app",
+                  "**AWS AI service** (Textract, Comprehend, Translate)"
+                ],
+                [
+                  "business analysts build a model, no code",
+                  "**SageMaker Canvas**"
+                ],
+                [
+                  "start from a pretrained model, deploy in a few clicks, own the endpoint",
+                  "**SageMaker JumpStart**"
+                ],
+                [
+                  "generative text through an API, no servers to manage",
+                  "**Amazon Bedrock**"
+                ],
+                [
+                  "small labelled image set, need a good image classifier",
+                  "**Transfer learning** from a pretrained model"
+                ],
+                [
+                  "regulated, must explain each prediction",
+                  "Simple interpretable model (linear, tree) plus **Clarify**"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Built-in algorithms by problem",
+              "head": [
+                "Problem",
+                "Algorithm",
+                "Key fact"
+              ],
+              "rows": [
+                [
+                  "Classification, regression (tabular)",
+                  "**XGBoost**",
+                  "Gradient-boosted trees; CSV or Parquet; strong default"
+                ],
+                [
+                  "Linear models, many hyperparameters to tune",
+                  "**Linear Learner**",
+                  "Trains many models in parallel and picks the best"
+                ],
+                [
+                  "Recommendation, sparse user-item data",
+                  "**Factorization Machines**",
+                  "Handles sparse features"
+                ],
+                [
+                  "Nearest neighbour search or classification",
+                  "**k-NN**",
+                  "Index-based; memory heavy"
+                ],
+                [
+                  "Time-series forecasting",
+                  "**DeepAR**",
+                  "RNN trained across many series; gives probability ranges"
+                ],
+                [
+                  "Clustering",
+                  "**K-means**",
+                  "You choose k; unsupervised"
+                ],
+                [
+                  "Dimensionality reduction",
+                  "**PCA**",
+                  "Fewer features, keeps variance"
+                ],
+                [
+                  "Anomaly detection",
+                  "**Random Cut Forest**",
+                  "Unsupervised; gives an anomaly score per point"
+                ],
+                [
+                  "Text classification, Word2vec",
+                  "**BlazingText**",
+                  "Very fast; supervised and unsupervised modes"
+                ],
+                [
+                  "Topic modelling",
+                  "**LDA** or **NTM**",
+                  "Finds topics in documents"
+                ],
+                [
+                  "Image classification, object detection",
+                  "**Image Classification**, **Object Detection**",
+                  "Transfer learning from pretrained weights"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Build, buy or customise",
+              "head": [
+                "Option",
+                "Choose it when",
+                "Effort"
+              ],
+              "rows": [
+                [
+                  "**AI service** (Rekognition, Textract, Comprehend, Transcribe, Translate)",
+                  "The task is common and a ready API is accurate enough",
+                  "Lowest"
+                ],
+                [
+                  "**Bedrock foundation model**",
+                  "Generative text, image, embeddings or chat; serverless API",
+                  "Low"
+                ],
+                [
+                  "**JumpStart** model",
+                  "Open-weight or pretrained model you want to host, fine-tune or control",
+                  "Low to medium"
+                ],
+                [
+                  "**Built-in algorithm**",
+                  "Standard tabular, text or time-series problem, your own data",
+                  "Medium"
+                ],
+                [
+                  "**Custom framework** (PyTorch, TensorFlow, scikit-learn)",
+                  "Special architecture or custom training code",
+                  "Highest"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Choosing a foundation model in Bedrock",
+              "head": [
+                "Factor",
+                "What to check",
+                "Example"
+              ],
+              "rows": [
+                [
+                  "Modality",
+                  "Text, image, embeddings, multimodal input",
+                  "Embeddings model for search; image model for pictures"
+                ],
+                [
+                  "Quality",
+                  "Model evaluation on your own prompts",
+                  "Compare two models on your test set"
+                ],
+                [
+                  "Latency and cost",
+                  "Smaller model is faster and cheaper; price per input and output token",
+                  "Lightweight model for simple classification"
+                ],
+                [
+                  "Context window",
+                  "Maximum tokens the model accepts",
+                  "Long documents need a large window"
+                ],
+                [
+                  "Customisation",
+                  "Which models support fine-tuning or continued pre-training",
+                  "Check the model before planning"
+                ],
+                [
+                  "Region and access",
+                  "Model must be offered in your Region and enabled for your account",
+                  "Cross-Region inference profiles add capacity"
+                ]
+              ]
+            },
+            {
+              "type": "pair",
+              "a": "Amazon Bedrock",
+              "b": "SageMaker JumpStart",
+              "rule": "Serverless API, pay per token, no infrastructure: Bedrock. You want the model weights on an endpoint you control: JumpStart.",
+              "ta": "Foundation models from several providers behind one API; knowledge bases, agents, Guardrails; on-demand or provisioned throughput.",
+              "tb": "Hub of pretrained and open-weight models in SageMaker AI; you pick instances; supports fine-tuning and deployment to endpoints."
+            },
+            {
+              "type": "list",
+              "title": "Model selection trade-offs",
+              "items": [
+                "Interpretability and accuracy often pull apart: linear and tree models explain; deep networks and boosted ensembles predict better.",
+                "Try a simple baseline first. Move up only if the metric demands it.",
+                "Little labelled data: transfer learning or a foundation model with few-shot prompts.",
+                "Prompt engineering, then RAG, then fine-tuning: cheapest first.",
+                "Use **SageMaker Canvas** for no-code, **AutoPilot** (AutoML) to compare algorithms automatically."
+              ]
+            },
+            {
+              "type": "trap",
+              "text": "Do not build a custom model when an AI service or a Bedrock model already does the job. The cheapest correct answer on the exam is usually the most managed one that meets the requirement."
+            }
+          ]
+        },
+        {
+          "id": "2.2",
+          "summary": "Train, tune and fine-tune: training jobs, cost and speed options, hyperparameter tuning, overfitting controls, and customising foundation models.",
+          "minutes": 9,
+          "blocks": [
+            {
+              "type": "clues",
+              "title": "Spot it in a question",
+              "items": [
+                [
+                  "cut training cost by up to 90%, job can be interrupted",
+                  "**Managed Spot Training** with checkpointing to S3"
+                ],
+                [
+                  "model too big for one GPU",
+                  "**Model parallel** (SageMaker model parallelism library)"
+                ],
+                [
+                  "dataset too big, model fits one GPU",
+                  "**Data parallel** distributed training"
+                ],
+                [
+                  "find best hyperparameters automatically",
+                  "**Automatic Model Tuning (AMT)**"
+                ],
+                [
+                  "fewest tuning jobs, learn from past results",
+                  "**Bayesian** search"
+                ],
+                [
+                  "many cheap parallel trials, no learning needed",
+                  "**Random** search"
+                ],
+                [
+                  "stop poor trials early to save money",
+                  "**Hyperband** or `early_stopping_type: Auto`"
+                ],
+                [
+                  "training loss falls but validation loss rises",
+                  "**Overfitting**: regularise, add data, stop early"
+                ],
+                [
+                  "train and validation both bad",
+                  "**Underfitting**: bigger model, more features, train longer"
+                ],
+                [
+                  "adapt a model to our company's labelled prompt and answer pairs",
+                  "**Fine-tuning** (Bedrock customisation or JumpStart)"
+                ],
+                [
+                  "adapt a model to our unlabelled domain text",
+                  "**Continued pre-training**"
+                ],
+                [
+                  "keep track of model versions and approvals",
+                  "**SageMaker Model Registry**"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Automatic Model Tuning strategies",
+              "head": [
+                "Strategy",
+                "How it works",
+                "Pick it when"
+              ],
+              "rows": [
+                [
+                  "**Bayesian**",
+                  "Builds a model of past trials to choose the next ones",
+                  "Default; few trials, expensive jobs"
+                ],
+                [
+                  "**Random**",
+                  "Samples values at random",
+                  "Many trials in parallel; simple and unbiased"
+                ],
+                [
+                  "**Grid**",
+                  "Tries every combination of categorical values",
+                  "Small, discrete search space; reproducible"
+                ],
+                [
+                  "**Hyperband**",
+                  "Allocates resources dynamically and stops weak trials early",
+                  "Iterative training such as deep learning; saves time and cost"
+                ],
+                [
+                  "**Warm start**",
+                  "Reuses results of earlier tuning jobs",
+                  "Continue or refine a previous search"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Regularisation and training controls",
+              "head": [
+                "Lever",
+                "Effect",
+                "Use for"
+              ],
+              "rows": [
+                [
+                  "**L1 (lasso)**",
+                  "Pushes some weights to zero",
+                  "Feature selection, sparse models"
+                ],
+                [
+                  "**L2 (ridge, weight decay)**",
+                  "Shrinks all weights",
+                  "General overfitting control"
+                ],
+                [
+                  "**Dropout**",
+                  "Randomly switches off neurons while training",
+                  "Neural networks"
+                ],
+                [
+                  "**Early stopping**",
+                  "Stop when validation metric stops improving",
+                  "Overfitting and saved cost"
+                ],
+                [
+                  "**Learning rate**",
+                  "Too high: loss jumps or diverges. Too low: slow training",
+                  "Tune first in neural networks"
+                ],
+                [
+                  "**Batch size**",
+                  "Larger is faster per epoch but can generalise worse",
+                  "Match to GPU memory"
+                ],
+                [
+                  "**Epochs / tree depth**",
+                  "More capacity can overfit",
+                  "Lower to reduce overfitting"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Customising a foundation model",
+              "head": [
+                "Method",
+                "Data you need",
+                "Use when"
+              ],
+              "rows": [
+                [
+                  "**Prompt engineering**",
+                  "None",
+                  "First try; cheapest"
+                ],
+                [
+                  "**RAG** (knowledge base)",
+                  "Documents in S3",
+                  "Answers must use fresh or private facts; no retraining"
+                ],
+                [
+                  "**Fine-tuning**",
+                  "Labelled prompt and completion pairs (JSON Lines in S3)",
+                  "Change style, format or task skill"
+                ],
+                [
+                  "**Continued pre-training**",
+                  "Large unlabelled domain text",
+                  "Teach domain vocabulary"
+                ],
+                [
+                  "**Distillation**",
+                  "Prompts; a large teacher model labels them",
+                  "Smaller, cheaper model for one task"
+                ],
+                [
+                  "**Custom model import**",
+                  "Open-weight model files from S3",
+                  "Run your own trained model through the Bedrock API"
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "title": "Training job practicalities",
+              "items": [
+                "Training data in S3, output model to S3 as `model.tar.gz`. Pick the instance type from the algorithm: GPU for deep learning, CPU for XGBoost.",
+                "**Checkpointing** to S3 lets Spot jobs resume after interruption. Set `MaxWaitTimeInSeconds` above the run time.",
+                "**Warm pools** keep instances ready between jobs to start faster.",
+                "**SageMaker Experiments** (MLflow) track runs, parameters and metrics.",
+                "**Model Registry**: model package groups hold versions; status is `PendingManualApproval`, `Approved` or `Rejected`.",
+                "Fine-tuned Bedrock models need **Provisioned Throughput** to run them."
+              ]
+            },
+            {
+              "type": "pair",
+              "a": "Fine-tuning",
+              "b": "Continued pre-training",
+              "rule": "Labelled input and output examples: fine-tuning. Raw domain text with no labels: continued pre-training.",
+              "ta": "Teaches a task, tone or format; small labelled dataset.",
+              "tb": "Teaches domain knowledge and vocabulary; large unlabelled corpus."
+            },
+            {
+              "type": "trap",
+              "text": "RAG adds knowledge at query time and fine-tuning changes behaviour. If the stem says facts change daily, fine-tuning is wrong because the model would be stale again. Use **RAG**."
+            }
+          ]
+        },
+        {
+          "id": "2.3",
+          "summary": "Read the right metric for the problem, diagnose overfitting and underfitting, explain and debug models, compare versions, and evaluate foundation models.",
+          "minutes": 9,
+          "blocks": [
+            {
+              "type": "clues",
+              "title": "Spot it in a question",
+              "items": [
+                [
+                  "false negatives are very costly (missed fraud, missed disease)",
+                  "Maximise **recall**"
+                ],
+                [
+                  "false positives are very costly (flagging good customers)",
+                  "Maximise **precision**"
+                ],
+                [
+                  "balance precision and recall, imbalanced classes",
+                  "**F1 score**"
+                ],
+                [
+                  "compare classifiers across all thresholds",
+                  "**AUC-ROC** (or PR AUC when positives are rare)"
+                ],
+                [
+                  "regression, penalise large errors more",
+                  "**RMSE**"
+                ],
+                [
+                  "regression, easy to read in original units, robust to outliers",
+                  "**MAE**"
+                ],
+                [
+                  "see which classes are mixed up",
+                  "**Confusion matrix**"
+                ],
+                [
+                  "find vanishing gradients, overfitting, idle GPU during training",
+                  "**SageMaker Debugger**"
+                ],
+                [
+                  "which features drove this prediction",
+                  "**Clarify** SHAP values"
+                ],
+                [
+                  "send some live traffic to a new model, users see the old answers",
+                  "**Shadow testing** (shadow variant)"
+                ],
+                [
+                  "split live traffic between model versions and compare",
+                  "**A/B test** with production variants"
+                ],
+                [
+                  "rate summaries from a model against a reference text",
+                  "**ROUGE**, or **BERTScore** for meaning"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Metrics cheat sheet",
+              "head": [
+                "Metric",
+                "Formula idea",
+                "Use for"
+              ],
+              "rows": [
+                [
+                  "**Accuracy**",
+                  "Correct / all",
+                  "Balanced classes only"
+                ],
+                [
+                  "**Precision**",
+                  "TP / (TP + FP)",
+                  "Cost of false alarms"
+                ],
+                [
+                  "**Recall (sensitivity)**",
+                  "TP / (TP + FN)",
+                  "Cost of misses"
+                ],
+                [
+                  "**F1**",
+                  "Harmonic mean of precision and recall",
+                  "Imbalanced classes"
+                ],
+                [
+                  "**AUC-ROC**",
+                  "Area under TPR versus FPR curve",
+                  "Ranking quality, threshold free"
+                ],
+                [
+                  "**RMSE / MSE**",
+                  "Square root of mean squared error",
+                  "Regression; big misses hurt"
+                ],
+                [
+                  "**MAE**",
+                  "Mean absolute error",
+                  "Regression; outlier robust"
+                ],
+                [
+                  "**R squared**",
+                  "Share of variance explained",
+                  "Regression fit"
+                ],
+                [
+                  "**Perplexity**",
+                  "How surprised a language model is",
+                  "Language models; lower is better"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Overfitting or underfitting",
+              "head": [
+                "Symptom",
+                "Diagnosis",
+                "Fix"
+              ],
+              "rows": [
+                [
+                  "Train score high, validation score low",
+                  "**Overfitting** (high variance)",
+                  "More data, regularisation, dropout, simpler model, early stopping"
+                ],
+                [
+                  "Both scores low",
+                  "**Underfitting** (high bias)",
+                  "More features, more capacity, train longer, lower regularisation"
+                ],
+                [
+                  "Loss shows NaN or explodes",
+                  "Learning rate too high or bad inputs",
+                  "Lower learning rate, clip gradients, check data"
+                ],
+                [
+                  "Loss barely moves",
+                  "Learning rate too low or vanishing gradients",
+                  "Raise rate, change activation, use Debugger rules"
+                ],
+                [
+                  "Good offline, bad in production",
+                  "Data drift or leakage",
+                  "Check splits; monitor with Model Monitor"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Evaluating foundation models",
+              "head": [
+                "Method",
+                "What it does",
+                "Clue"
+              ],
+              "rows": [
+                [
+                  "**Bedrock automatic evaluation**",
+                  "Scores with built-in metrics (accuracy, robustness, toxicity) on built-in or your own datasets",
+                  "fast, repeatable, low cost"
+                ],
+                [
+                  "**Human evaluation**",
+                  "Your team or an AWS-managed team rates responses",
+                  "style, brand voice, nuance"
+                ],
+                [
+                  "**LLM as a judge**",
+                  "A second model scores responses against criteria",
+                  "scale without many human raters"
+                ],
+                [
+                  "**RAG evaluation**",
+                  "Scores retrieval quality and answer faithfulness for a knowledge base",
+                  "checks the retriever and the generator"
+                ],
+                [
+                  "**ROUGE / BLEU / BERTScore**",
+                  "Overlap or meaning match against reference text",
+                  "summaries and translation"
+                ],
+                [
+                  "**SageMaker Clarify FM evaluation**",
+                  "Evaluates JumpStart and other models for quality and responsibility",
+                  "model hosted in SageMaker AI"
+                ]
+              ]
+            },
+            {
+              "type": "pair",
+              "a": "Shadow testing",
+              "b": "A/B testing (production variants)",
+              "rule": "Risk-free comparison on real traffic: shadow. Real users receive the new model's answers: A/B.",
+              "ta": "Copy of requests goes to the shadow variant; responses are logged, never returned.",
+              "tb": "Traffic split by weight between variants; users get responses from both; compare business metrics."
+            },
+            {
+              "type": "list",
+              "title": "Debugger and Clarify at a glance",
+              "items": [
+                "**Debugger** collects tensors and system metrics, and built-in rules flag `vanishing_gradient`, `overfit`, `loss_not_decreasing` and `LowGPUUtilization`. A rule can stop the job.",
+                "**Clarify** explainability uses SHAP values: feature importance per prediction and overall.",
+                "**Clarify** post-training bias metrics (such as DPPL) check predictions across groups.",
+                "**Model cards** record purpose, data, metrics and limits for governance.",
+                "Compare the new version with the champion on a held-out set before approving it in the registry."
+              ]
+            },
+            {
+              "type": "trap",
+              "text": "Accuracy looks great when 99% of rows are one class. If the stem mentions rare events such as fraud, answer with recall, F1 or PR AUC, not accuracy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "intro": "This domain (24%) turns a trained model into a running, repeatable system. Questions describe traffic, latency, payload size and release risk, then ask for the right endpoint, infrastructure tool, pipeline service or deployment strategy. Learn the endpoint types and the orchestration service you would pick for each clue.",
+      "tasks": [
+        {
+          "id": "3.1",
+          "summary": "Choose where and how a model runs: endpoint type, instance family, Bedrock throughput mode, or the edge.",
+          "minutes": 9,
+          "blocks": [
+            {
+              "type": "clues",
+              "title": "Spot it in a question",
+              "items": [
+                [
+                  "steady traffic, low latency, always on",
+                  "**Real-time endpoint**"
+                ],
+                [
+                  "spiky or unpredictable traffic, can tolerate cold start, pay per use",
+                  "**Serverless inference**"
+                ],
+                [
+                  "large payload, minutes of processing, scale to zero",
+                  "**Asynchronous inference**"
+                ],
+                [
+                  "score a whole S3 dataset, no endpoint to keep",
+                  "**Batch transform**"
+                ],
+                [
+                  "hundreds of similar models, each used rarely",
+                  "**Multi-model endpoint (MME)**"
+                ],
+                [
+                  "preprocessing, model and postprocessing as separate containers in a chain",
+                  "**Inference pipeline** (serial multi-container)"
+                ],
+                [
+                  "lowest cost per inference for deep learning, high throughput",
+                  "**AWS Inferentia** (Inf2) instances"
+                ],
+                [
+                  "train large deep learning models cost-effectively",
+                  "**AWS Trainium** (Trn1) instances"
+                ],
+                [
+                  "generative text, pay only for tokens, no capacity planning",
+                  "**Bedrock on-demand**"
+                ],
+                [
+                  "steady high volume or a fine-tuned model in Bedrock",
+                  "**Provisioned Throughput** (model units)"
+                ],
+                [
+                  "process thousands of Bedrock prompts overnight at a discount",
+                  "**Bedrock batch inference**"
+                ],
+                [
+                  "no network at the site, local inference on a device",
+                  "Run the model at the **edge** (IoT Greengrass)"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "SageMaker AI inference options",
+              "head": [
+                "Option",
+                "Latency and payload",
+                "Scaling and cost"
+              ],
+              "rows": [
+                [
+                  "**Real-time**",
+                  "Milliseconds; payload up to 25 MB",
+                  "Instances run all the time; autoscaling"
+                ],
+                [
+                  "**Serverless**",
+                  "Cold starts; small payload (4 MB); up to 6 GB memory",
+                  "Scales to zero; pay per request and duration"
+                ],
+                [
+                  "**Asynchronous**",
+                  "Up to 1 GB payload and 1 hour processing; result to S3",
+                  "Queue; can scale to zero when idle"
+                ],
+                [
+                  "**Batch transform**",
+                  "Offline, whole dataset",
+                  "Instances only during the job"
+                ],
+                [
+                  "**Multi-model**",
+                  "Models loaded from S3 on demand",
+                  "One fleet shared by many models"
+                ],
+                [
+                  "**Multi-container**",
+                  "Several containers on one endpoint, called directly or in series",
+                  "Share instances; isolate frameworks"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Instance families",
+              "head": [
+                "Family",
+                "Good for",
+                "Note"
+              ],
+              "rows": [
+                [
+                  "**M, C** (CPU)",
+                  "Classic ML, XGBoost, light inference",
+                  "Cheapest start"
+                ],
+                [
+                  "**G, P** (NVIDIA GPU)",
+                  "Deep learning training and inference, large models",
+                  "P for training scale, G for cost-effective inference"
+                ],
+                [
+                  "**Inf2** (Inferentia)",
+                  "High-throughput, low-cost inference",
+                  "Model compiled with the Neuron SDK"
+                ],
+                [
+                  "**Trn1** (Trainium)",
+                  "Cost-efficient training",
+                  "Neuron SDK"
+                ],
+                [
+                  "**R** (memory)",
+                  "Large in-memory data",
+                  "Feature-heavy models"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Bedrock capacity choices",
+              "head": [
+                "Mode",
+                "Pay for",
+                "Pick it when"
+              ],
+              "rows": [
+                [
+                  "**On-demand**",
+                  "Input and output tokens",
+                  "Variable or low volume; experiments"
+                ],
+                [
+                  "**Provisioned Throughput**",
+                  "Model units per hour with a 1 or 6 month commitment, or no commitment",
+                  "Steady load, guaranteed throughput, custom or fine-tuned models"
+                ],
+                [
+                  "**Batch inference**",
+                  "Tokens at a lower price",
+                  "Large offline jobs, no real-time need"
+                ],
+                [
+                  "**Cross-Region inference**",
+                  "Tokens; requests routed across Regions",
+                  "Absorb traffic bursts and raise limits"
+                ],
+                [
+                  "**Custom model import**",
+                  "Per model copy, per minute in use",
+                  "Run your own open-weight model through Bedrock"
+                ]
+              ]
+            },
+            {
+              "type": "pair",
+              "a": "Asynchronous inference",
+              "b": "Batch transform",
+              "rule": "Individual requests that take long: async. A whole dataset in one go: batch transform.",
+              "ta": "Endpoint with a queue; request pointers in S3; results to S3 and SNS notice; scale to zero.",
+              "tb": "Job reads an S3 prefix, writes output, then shuts down. No persistent endpoint."
+            },
+            {
+              "type": "list",
+              "title": "Cloud or edge",
+              "items": [
+                "Cloud endpoint when you need big models, central updates and easy monitoring.",
+                "Edge when latency must be milliseconds, the link is unreliable or data must stay on site.",
+                "Package edge models with **IoT Greengrass** or run on-device; SageMaker Neo edge compilation is no longer in scope.",
+                "Compress or quantise a model to fit small devices."
+              ]
+            },
+            {
+              "type": "trap",
+              "text": "Serverless inference has cold starts and no GPU. If the stem needs consistent low latency, a large model or GPU, a **real-time endpoint** is the answer. For tolerant, spiky traffic, serverless wins on cost."
+            }
+          ]
+        },
+        {
+          "id": "3.2",
+          "summary": "Script the infrastructure: infrastructure as code, autoscaling, containers, networking and the SageMaker Python SDK.",
+          "minutes": 7,
+          "blocks": [
+            {
+              "type": "clues",
+              "title": "Spot it in a question",
+              "items": [
+                [
+                  "repeatable, reviewable stack of AWS resources in templates",
+                  "**AWS CloudFormation**"
+                ],
+                [
+                  "define infrastructure in Python or TypeScript",
+                  "**AWS CDK**"
+                ],
+                [
+                  "add endpoint instances when requests per instance rise",
+                  "**Target tracking** on `SageMakerVariantInvocationsPerInstance`"
+                ],
+                [
+                  "scale on a schedule, known peak at 9 am",
+                  "**Scheduled scaling**"
+                ],
+                [
+                  "scale in and out for async endpoint queue length",
+                  "Target tracking on `ApproximateBacklogSizePerInstance`"
+                ],
+                [
+                  "store a custom container image for training or inference",
+                  "**Amazon ECR**"
+                ],
+                [
+                  "build and push the image automatically",
+                  "**CodeBuild**"
+                ],
+                [
+                  "training data must not cross the public internet",
+                  "**VPC** config with private subnets and endpoints"
+                ],
+                [
+                  "notebook or job needs no internet at all",
+                  "**Network isolation** (`EnableNetworkIsolation`)"
+                ],
+                [
+                  "start training, create an endpoint from a Python script",
+                  "**SageMaker Python SDK** (`Estimator`, `deploy`)"
+                ],
+                [
+                  "same endpoint in dev, test and prod accounts",
+                  "Parameterised CloudFormation or CDK stacks"
+                ],
+                [
+                  "reuse a ready framework image, only provide a script",
+                  "AWS **Deep Learning Containers** (script mode)"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Autoscaling for endpoints",
+              "head": [
+                "Policy",
+                "How it works",
+                "Use when"
+              ],
+              "rows": [
+                [
+                  "**Target tracking**",
+                  "Keep a metric near a target value (invocations per instance)",
+                  "Default for real-time endpoints"
+                ],
+                [
+                  "**Step scaling**",
+                  "Add or remove set amounts at CloudWatch alarm thresholds",
+                  "Different reactions for small and large spikes"
+                ],
+                [
+                  "**Scheduled**",
+                  "Change min and max capacity at set times",
+                  "Predictable daily or weekly patterns"
+                ],
+                [
+                  "**Cooldowns**",
+                  "Scale-in is slower than scale-out",
+                  "Avoid flapping"
+                ],
+                [
+                  "**Concurrency** (serverless)",
+                  "Set maximum concurrency and optional provisioned concurrency",
+                  "Keep serverless warm for predictable bursts"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Infrastructure as code tools",
+              "head": [
+                "Tool",
+                "Style",
+                "Best for"
+              ],
+              "rows": [
+                [
+                  "**CloudFormation**",
+                  "Declarative YAML or JSON templates, stacks, change sets, drift detection",
+                  "Native AWS standard; SageMaker projects use it"
+                ],
+                [
+                  "**AWS CDK**",
+                  "Code that synthesises CloudFormation",
+                  "Developers who prefer Python or TypeScript"
+                ],
+                [
+                  "**SageMaker Python SDK**",
+                  "Jobs and endpoints from notebooks and scripts",
+                  "Experiments and pipeline definitions"
+                ],
+                [
+                  "**AWS CLI / Boto3**",
+                  "Direct API calls",
+                  "Quick scripts and automation"
+                ],
+                [
+                  "**SageMaker Projects**",
+                  "Templates that create pipeline, repo and CI/CD",
+                  "Standard MLOps setup for teams"
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "title": "Containers and networking",
+              "items": [
+                "Prefer AWS-provided images (Deep Learning Containers, built-in algorithm images) and **script mode**: you supply the training script only.",
+                "Store custom images in **ECR**; the SageMaker execution role needs pull permission.",
+                "Put training and endpoints in a **VPC** with private subnets, security groups and VPC endpoints for S3 and SageMaker API.",
+                "A private subnet reaches AWS services through **VPC endpoints** or a NAT gateway.",
+                "Use **Inference Recommender** load tests to choose instance size before scripting the final stack."
+              ]
+            },
+            {
+              "type": "pair",
+              "a": "CloudFormation",
+              "b": "AWS CDK",
+              "rule": "Template file you review as text: CloudFormation. Programming language that generates the template: CDK.",
+              "ta": "YAML or JSON; native; change sets and drift detection.",
+              "tb": "Loops, classes and reuse in Python or TypeScript; output is a CloudFormation template."
+            },
+            {
+              "type": "trap",
+              "text": "Scaling an endpoint on CPU alone may miss the real load. The standard SageMaker metric is **invocations per instance**. Also set a sensible minimum capacity so a cold fleet does not drop requests."
+            }
+          ]
+        },
+        {
+          "id": "3.3",
+          "summary": "Automate the ML lifecycle: pick the orchestrator, trigger runs, gate releases with the registry, and ship models with a safe deployment strategy.",
+          "minutes": 9,
+          "blocks": [
+            {
+              "type": "clues",
+              "title": "Spot it in a question",
+              "items": [
+                [
+                  "ML-only workflow, steps for process, train, evaluate, register",
+                  "**SageMaker Pipelines**"
+                ],
+                [
+                  "coordinate many AWS services with branching and retries",
+                  "**AWS Step Functions**"
+                ],
+                [
+                  "team already uses Apache Airflow DAGs",
+                  "**Amazon MWAA**"
+                ],
+                [
+                  "start a pipeline when new data lands in S3 or on a schedule",
+                  "**Amazon EventBridge** rule"
+                ],
+                [
+                  "code commit triggers build, test and deploy",
+                  "**CodePipeline** with **CodeBuild**"
+                ],
+                [
+                  "approve a model before it reaches production",
+                  "Model Registry **approval status**, then an EventBridge-triggered deploy"
+                ],
+                [
+                  "shift traffic to the new model in small steps, auto rollback on alarm",
+                  "**Canary** or **linear** deployment guardrails"
+                ],
+                [
+                  "two full fleets, instant switch back",
+                  "**Blue/green** deployment"
+                ],
+                [
+                  "new model gets a copy of live traffic, no user impact",
+                  "**Shadow** deployment"
+                ],
+                [
+                  "skip repeated steps whose inputs did not change",
+                  "Pipelines **step caching**"
+                ],
+                [
+                  "only run the deploy if accuracy passes a threshold",
+                  "Pipelines **ConditionStep**"
+                ],
+                [
+                  "retrain automatically when drift is detected",
+                  "Model Monitor alarm, EventBridge, Pipelines"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Which orchestrator",
+              "head": [
+                "Service",
+                "Strength",
+                "Pick it when"
+              ],
+              "rows": [
+                [
+                  "**SageMaker Pipelines**",
+                  "ML-native DAG: Processing, Training, Tuning, Condition, RegisterModel, Lambda steps; lineage",
+                  "The whole flow is ML and lives in SageMaker AI"
+                ],
+                [
+                  "**Step Functions**",
+                  "General workflows, many service integrations, error handling, human approval",
+                  "ML is one part of a bigger business flow"
+                ],
+                [
+                  "**Amazon MWAA**",
+                  "Managed Airflow, Python DAGs, many operators",
+                  "Existing Airflow skills or code"
+                ],
+                [
+                  "**EventBridge**",
+                  "Rules and schedules that start things",
+                  "Event-driven trigger, not a workflow engine"
+                ],
+                [
+                  "**CodePipeline / CodeBuild / CodeDeploy**",
+                  "CI/CD for code and image builds",
+                  "Source change must build, test and release"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Deployment strategies",
+              "head": [
+                "Strategy",
+                "How traffic moves",
+                "Rollback"
+              ],
+              "rows": [
+                [
+                  "**All at once**",
+                  "Everything to the new fleet immediately",
+                  "Redeploy; riskiest"
+                ],
+                [
+                  "**Blue/green**",
+                  "New fleet beside the old, then switch",
+                  "Fast: keep the old fleet for a while"
+                ],
+                [
+                  "**Canary**",
+                  "Small slice first, then the rest after a wait",
+                  "Auto rollback if CloudWatch alarms fire"
+                ],
+                [
+                  "**Linear**",
+                  "Equal steps of traffic at fixed intervals",
+                  "Auto rollback on alarm"
+                ],
+                [
+                  "**Shadow**",
+                  "Copy of requests; responses not returned",
+                  "No user risk; compare offline"
+                ],
+                [
+                  "**Rolling**",
+                  "Replace instances in batches",
+                  "Capacity stays up during update"
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "title": "MLOps flow in one line each",
+              "items": [
+                "Code and data change, **EventBridge** or **CodePipeline** starts the **Pipelines** run.",
+                "Pipeline processes data, trains, evaluates and registers a model version in the **Model Registry**.",
+                "A person or rule sets the version to `Approved`; an event triggers deployment.",
+                "Deploy with **deployment guardrails** (blue/green with canary or linear) and CloudWatch alarms.",
+                "**Model Monitor** watches production and can start retraining."
+              ]
+            },
+            {
+              "type": "pair",
+              "a": "SageMaker Pipelines",
+              "b": "Step Functions",
+              "rule": "Inside SageMaker AI and ML-specific: Pipelines. Across many AWS services with custom branching: Step Functions.",
+              "ta": "Native steps for training, tuning, processing; model lineage; SageMaker Studio view.",
+              "tb": "Visual state machine; Lambda, Glue, ECS and SageMaker integrations."
+            },
+            {
+              "type": "trap",
+              "text": "EventBridge starts workflows but does not run steps. If the stem asks for the service that orchestrates the steps, do not choose EventBridge. If it asks what fires on a schedule or an S3 event, do."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "intro": "This domain (24%) is about keeping a deployed model healthy, affordable and safe. Expect questions on drift monitoring, CloudWatch signals, right-sizing and cost tools, and locking down access and networks. For generative AI, add Guardrails and Bedrock invocation logging.",
+      "tasks": [
+        {
+          "id": "4.1",
+          "summary": "Watch models and AI applications in production for drift, errors and unsafe output, and alert when something changes.",
+          "minutes": 8,
+          "blocks": [
+            {
+              "type": "clues",
+              "title": "Spot it in a question",
+              "items": [
+                [
+                  "input data in production differs from training data",
+                  "**Model Monitor** data quality (data drift)"
+                ],
+                [
+                  "accuracy fell after ground-truth labels arrived",
+                  "**Model Monitor** model quality"
+                ],
+                [
+                  "fairness metrics worsen over time",
+                  "**Model Monitor** bias drift (Clarify)"
+                ],
+                [
+                  "feature importance ranking changes in production",
+                  "**Feature attribution drift** (Clarify SHAP)"
+                ],
+                [
+                  "compare live data to a reference",
+                  "Create a **baseline** first, from training data"
+                ],
+                [
+                  "endpoint latency, errors, CPU, invocations",
+                  "**CloudWatch** metrics and alarms"
+                ],
+                [
+                  "search and analyse container logs",
+                  "**CloudWatch Logs** and Logs Insights"
+                ],
+                [
+                  "trigger retraining when drift alarm fires",
+                  "CloudWatch alarm or Model Monitor event to **EventBridge**"
+                ],
+                [
+                  "block harmful or off-topic prompts and answers",
+                  "**Guardrails for Amazon Bedrock**"
+                ],
+                [
+                  "record every prompt and response of a Bedrock model",
+                  "**Bedrock model invocation logging** to S3 or CloudWatch Logs"
+                ],
+                [
+                  "trace an agent's reasoning steps",
+                  "Bedrock agent **trace**"
+                ],
+                [
+                  "who called which API",
+                  "**CloudTrail**"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Model Monitor monitor types",
+              "head": [
+                "Monitor",
+                "Checks",
+                "Needs"
+              ],
+              "rows": [
+                [
+                  "**Data quality**",
+                  "Missing values, data types, distribution changes in inputs",
+                  "Baseline statistics and constraints from training data"
+                ],
+                [
+                  "**Model quality**",
+                  "Accuracy, precision, recall, RMSE against real labels",
+                  "Ground-truth labels merged with predictions"
+                ],
+                [
+                  "**Bias drift**",
+                  "Clarify bias metrics over time",
+                  "Baseline of bias metrics; facet to watch"
+                ],
+                [
+                  "**Feature attribution drift**",
+                  "Change in SHAP-based feature ranking",
+                  "Baseline of attributions"
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "title": "How Model Monitor is set up",
+              "items": [
+                "Turn on **data capture** on the endpoint so requests and responses go to S3.",
+                "Run a **baseline job** on training data. It makes statistics and constraints.",
+                "Create a **monitoring schedule** (hourly, daily). It compares captured data with the baseline.",
+                "Violations go to S3 reports and CloudWatch metrics; set alarms on them.",
+                "Batch transform and real-time endpoints are supported; use your own container for custom checks."
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Monitoring generative AI applications",
+              "head": [
+                "Need",
+                "Tool",
+                "Note"
+              ],
+              "rows": [
+                [
+                  "Block denied topics, profanity, PII, prompt attacks",
+                  "**Guardrails** (content filters, denied topics, word filters, sensitive information filters)",
+                  "Works on input and output; `ApplyGuardrail` works with any model"
+                ],
+                [
+                  "Check answers against source text",
+                  "Guardrails **contextual grounding check**",
+                  "Cuts hallucination in RAG"
+                ],
+                [
+                  "Audit prompts and outputs",
+                  "**Invocation logging**",
+                  "Off by default; choose S3 and or CloudWatch Logs"
+                ],
+                [
+                  "Runtime metrics",
+                  "CloudWatch `Invocations`, `InvocationLatency`, `InvocationThrottles`, token counts",
+                  "Alarm on throttles"
+                ],
+                [
+                  "Check answer quality over time",
+                  "Bedrock **model evaluation** on a regular dataset",
+                  "Catches regressions after model changes"
+                ]
+              ]
+            },
+            {
+              "type": "pair",
+              "a": "Data quality monitor",
+              "b": "Model quality monitor",
+              "rule": "Only inputs available, no labels yet: data quality. Real outcomes known later: model quality.",
+              "ta": "Works immediately; flags drift in feature values versus baseline.",
+              "tb": "Needs ground-truth labels joined to predictions; tracks metrics like accuracy."
+            },
+            {
+              "type": "trap",
+              "text": "Model Monitor needs a **baseline** and **data capture** before the schedule can find any violation. If a stem says the monitor reports nothing, check that both exist."
+            }
+          ]
+        },
+        {
+          "id": "4.2",
+          "summary": "Cut cost and raise performance: read the right metrics, size resources, pick pricing models and track spend.",
+          "minutes": 8,
+          "blocks": [
+            {
+              "type": "clues",
+              "title": "Spot it in a question",
+              "items": [
+                [
+                  "find the best instance type for an endpoint with a load test",
+                  "**SageMaker Inference Recommender**"
+                ],
+                [
+                  "see who spends what on ML",
+                  "**Cost Explorer** with **cost allocation tags**"
+                ],
+                [
+                  "set a monthly alert before overspending",
+                  "**AWS Budgets**"
+                ],
+                [
+                  "commit for a steady SageMaker AI spend for 1 or 3 years",
+                  "**SageMaker AI Savings Plans**"
+                ],
+                [
+                  "interruptible training, up to 90% cheaper",
+                  "**Spot** (Managed Spot Training)"
+                ],
+                [
+                  "right-size under-used EC2 or other instances",
+                  "**AWS Compute Optimizer**"
+                ],
+                [
+                  "idle notebooks or endpoints running",
+                  "Stop or delete them; auto-shutdown for Studio apps"
+                ],
+                [
+                  "many low-use models on one fleet",
+                  "**Multi-model endpoint**"
+                ],
+                [
+                  "endpoint latency spikes under load",
+                  "Check `ModelLatency`, `OverheadLatency`, scale out"
+                ],
+                [
+                  "GPU underused during training",
+                  "**Debugger** profiler; smaller instance or bigger batch"
+                ],
+                [
+                  "cut Bedrock cost on repeated long prompts",
+                  "**Prompt caching**; smaller model; batch inference"
+                ],
+                [
+                  "route simple requests to a cheaper model",
+                  "Bedrock **Intelligent Prompt Routing**"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "CloudWatch metrics to know",
+              "head": [
+                "Metric",
+                "Meaning",
+                "Action"
+              ],
+              "rows": [
+                [
+                  "`Invocations`, `InvocationsPerInstance`",
+                  "Request count",
+                  "Basis for autoscaling"
+                ],
+                [
+                  "`ModelLatency`",
+                  "Time inside the model container",
+                  "High: bigger instance, optimise model"
+                ],
+                [
+                  "`OverheadLatency`",
+                  "SageMaker overhead outside the model",
+                  "High: network or payload size"
+                ],
+                [
+                  "`Invocation4XXErrors` / `5XXErrors`",
+                  "Client or server errors",
+                  "4XX: bad input. 5XX: model or capacity"
+                ],
+                [
+                  "`CPUUtilization`, `GPUUtilization`, `MemoryUtilization`",
+                  "Resource use on instances",
+                  "Low: downsize. High: scale out or up"
+                ],
+                [
+                  "`ApproximateBacklogSize`",
+                  "Async queue length",
+                  "Scale on this for async endpoints"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Cost levers",
+              "head": [
+                "Lever",
+                "Saves on",
+                "Note"
+              ],
+              "rows": [
+                [
+                  "**Spot training**",
+                  "Training",
+                  "Add checkpoints; jobs may wait"
+                ],
+                [
+                  "**Savings Plans**",
+                  "Steady SageMaker AI instance use",
+                  "Flexible across instance family and Region"
+                ],
+                [
+                  "**Right-sizing**",
+                  "Over-provisioned endpoints",
+                  "Use Inference Recommender or load tests"
+                ],
+                [
+                  "**Serverless or async endpoints**",
+                  "Idle endpoint hours",
+                  "Scale to zero"
+                ],
+                [
+                  "**Multi-model endpoints**",
+                  "Many small models",
+                  "One fleet, shared"
+                ],
+                [
+                  "**Inferentia / Trainium**",
+                  "Deep learning inference or training",
+                  "Neuron SDK needed"
+                ],
+                [
+                  "**Tags and budgets**",
+                  "Visibility",
+                  "Tag by project or team; activate tags for billing"
+                ],
+                [
+                  "**Smaller or cheaper FM**",
+                  "Generative AI tokens",
+                  "Test quality with model evaluation first"
+                ]
+              ]
+            },
+            {
+              "type": "pair",
+              "a": "Inference Recommender",
+              "b": "Compute Optimizer",
+              "rule": "Pick the best instance for a SageMaker model by load testing: Inference Recommender. Right-size existing EC2 and similar from usage history: Compute Optimizer.",
+              "ta": "Instant recommendations or an advanced load test across instance types; reports cost per inference and latency.",
+              "tb": "Analyses CloudWatch usage of running resources and suggests smaller or different types."
+            },
+            {
+              "type": "list",
+              "title": "Performance tips",
+              "items": [
+                "Use **autoscaling** with a sensible minimum and scale-in cooldown.",
+                "Compile or optimise models for the instance (Neuron for Inferentia, TensorRT for GPU).",
+                "Batch requests where latency allows; use **Provisioned Throughput** for steady Bedrock load.",
+                "Quantise or distil a model for faster, cheaper inference.",
+                "Reduce prompt length and cap `max_tokens` to cut Bedrock cost."
+              ]
+            },
+            {
+              "type": "trap",
+              "text": "Cost Explorer shows spend, it does not enforce a limit. For alerts or actions at a threshold, use **AWS Budgets**. For per-team reports, tags must be **activated** as cost allocation tags first."
+            }
+          ]
+        },
+        {
+          "id": "4.3",
+          "summary": "Secure ML and AI resources: least-privilege roles, private networking, encryption, auditing and sensitive-data discovery.",
+          "minutes": 8,
+          "blocks": [
+            {
+              "type": "clues",
+              "title": "Spot it in a question",
+              "items": [
+                [
+                  "training job needs S3 access, minimum permissions",
+                  "**SageMaker execution role** with least privilege"
+                ],
+                [
+                  "create roles for ML personas quickly",
+                  "**SageMaker Role Manager**"
+                ],
+                [
+                  "traffic to SageMaker or Bedrock must not use the internet",
+                  "**VPC interface endpoint** (AWS PrivateLink)"
+                ],
+                [
+                  "S3 access from a private subnet without internet",
+                  "**S3 gateway endpoint**"
+                ],
+                [
+                  "container must not make any outbound call",
+                  "**Network isolation**"
+                ],
+                [
+                  "encrypt training volumes, model artefacts and endpoints with our key",
+                  "**AWS KMS** customer managed key"
+                ],
+                [
+                  "audit who invoked an API or changed an endpoint",
+                  "**AWS CloudTrail**"
+                ],
+                [
+                  "find PII in S3 training data",
+                  "**Amazon Macie**"
+                ],
+                [
+                  "limit access to one project's data in Studio",
+                  "IAM policies with **tags** or separate roles"
+                ],
+                [
+                  "keep a Bedrock knowledge base private",
+                  "VPC endpoints, KMS, and a least-privilege service role"
+                ],
+                [
+                  "rotate and store a database password for a job",
+                  "**AWS Secrets Manager**"
+                ],
+                [
+                  "stop a user passing a powerful role to a job",
+                  "Limit `iam:PassRole`"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Security controls by layer",
+              "head": [
+                "Layer",
+                "Control",
+                "Detail"
+              ],
+              "rows": [
+                [
+                  "**Identity**",
+                  "IAM roles, policies, permission boundaries, Identity Center",
+                  "Least privilege; one role per job type; no shared keys"
+                ],
+                [
+                  "**Network**",
+                  "VPC, private subnets, security groups, VPC endpoints, PrivateLink",
+                  "Training and endpoints in your VPC; endpoint policies"
+                ],
+                [
+                  "**Isolation**",
+                  "`EnableNetworkIsolation`",
+                  "No outbound network from the container"
+                ],
+                [
+                  "**Encryption at rest**",
+                  "KMS keys on S3, EBS volumes, endpoints, Bedrock custom models",
+                  "Customer managed keys for control and audit"
+                ],
+                [
+                  "**Encryption in transit**",
+                  "TLS; inter-container traffic encryption for distributed training",
+                  "Optional setting on jobs"
+                ],
+                [
+                  "**Audit**",
+                  "CloudTrail, CloudWatch Logs, Bedrock invocation logs",
+                  "Log management and data events"
+                ],
+                [
+                  "**Data protection**",
+                  "Macie, Lake Formation, Guardrails PII filters",
+                  "Find, restrict and mask sensitive data"
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "title": "Securing generative AI",
+              "items": [
+                "**Guardrails** block prompt attacks, denied topics and PII in prompts and answers.",
+                "Give Bedrock agents and knowledge bases a **service role** with only the actions and S3 or vector store resources they need.",
+                "Use resource policies and **VPC endpoints** so Bedrock calls stay on the AWS network.",
+                "Keep invocation logs in an encrypted bucket with restricted access, as prompts may hold sensitive data.",
+                "Fine-tuning data stays in your account; model providers do not see it."
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Which service answers which question",
+              "head": [
+                "Question",
+                "Service"
+              ],
+              "rows": [
+                [
+                  "Who did what, when?",
+                  "**CloudTrail**"
+                ],
+                [
+                  "What is the metric trend or alarm?",
+                  "**CloudWatch**"
+                ],
+                [
+                  "Is there sensitive data in S3?",
+                  "**Macie**"
+                ],
+                [
+                  "Is the configuration compliant over time?",
+                  "**AWS Config**"
+                ],
+                [
+                  "Are there software vulnerabilities in images?",
+                  "**Amazon Inspector** (ECR scanning)"
+                ],
+                [
+                  "Where are credentials kept?",
+                  "**Secrets Manager** or Parameter Store"
+                ]
+              ]
+            },
+            {
+              "type": "pair",
+              "a": "Interface endpoint (PrivateLink)",
+              "b": "Gateway endpoint",
+              "rule": "S3 or DynamoDB through a route table entry, free: gateway. SageMaker, Bedrock and most other services through a private IP: interface.",
+              "ta": "Network interface in your subnet; security group applies; hourly and data charges; used for SageMaker API, Runtime, Bedrock.",
+              "tb": "Route table target for S3 and DynamoDB only; no extra charge."
+            },
+            {
+              "type": "trap",
+              "text": "Putting a job in a private subnet does not by itself give it S3 access. Add an **S3 gateway endpoint** (or NAT). Network isolation goes further and blocks all outbound traffic, including S3 calls the container makes itself."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

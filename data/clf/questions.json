@@ -565,63 +565,6 @@
   {
     "id": "clf-0021",
     "domain": 1,
-    "task": "1.1",
-    "type": "single",
-    "pick": 1,
-    "stem": "A company is studying the benefits of cloud computing and wants to understand the operational advantage known as agility. In what way does AWS give users agility?",
-    "options": {
-      "A": "By ensuring high availability through deployments across multiple Regions",
-      "B": "By letting users transfer infrastructure management to the AWS Cloud",
-      "C": "By letting users provision and deprovision resources quickly with minimal effort",
-      "D": "By offering a pay-as-you-go model for many services and resources"
-    },
-    "answer": [
-      "C"
-    ],
-    "clues": [
-      "operational advantage known as agility"
-    ],
-    "explain": "Agility means users can create and remove resources quickly and with little effort. Teams can experiment, test ideas, and respond to change without waiting through long hardware procurement cycles.",
-    "trap": "Pay-as-you-go pricing is a cost benefit, and multi-Region deployment is about availability; neither describes the speed and ease of provisioning that defines agility.",
-    "learn": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html",
-    "origin": "community",
-    "tags": [
-      "agility",
-      "cloud-benefits"
-    ]
-  },
-  {
-    "id": "clf-0022",
-    "domain": 1,
-    "task": "1.1",
-    "type": "single",
-    "pick": 1,
-    "stem": "A company wants access to the newest technologies while keeping its capital investment as low as possible. Rather than upgrade its on-premises hardware, the company decides to move to the AWS Cloud. Which AWS Cloud benefit does this decision reflect?",
-    "options": {
-      "A": "Trading infrastructure expenses for operating expenses",
-      "B": "Massive economies of scale",
-      "C": "Faster speed to market",
-      "D": "Going global in minutes"
-    },
-    "answer": [
-      "A"
-    ],
-    "clues": [
-      "keeping its capital investment as low as possible",
-      "Rather than upgrade its on-premises hardware"
-    ],
-    "explain": "Instead of buying hardware up front, the company pays for AWS resources as an operating expense only when it uses them. Replacing large capital purchases with pay-as-you-go spending is the trade of capital expense for variable expense.",
-    "trap": "Economies of scale explain why AWS prices are low, but the deciding detail here is avoiding up-front capital spending on infrastructure.",
-    "learn": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html",
-    "origin": "community",
-    "tags": [
-      "capex-opex",
-      "cloud-economics"
-    ]
-  },
-  {
-    "id": "clf-0023",
-    "domain": 1,
     "task": "1.2",
     "type": "single",
     "pick": 1,
@@ -648,7 +591,7 @@
     ]
   },
   {
-    "id": "clf-0024",
+    "id": "clf-0022",
     "domain": 1,
     "task": "1.2",
     "type": "single",
@@ -675,7 +618,7 @@
     ]
   },
   {
-    "id": "clf-0025",
+    "id": "clf-0023",
     "domain": 1,
     "task": "1.2",
     "type": "single",
@@ -703,7 +646,7 @@
     ]
   },
   {
-    "id": "clf-0026",
+    "id": "clf-0024",
     "domain": 1,
     "task": "1.2",
     "type": "single",
@@ -731,7 +674,7 @@
     ]
   },
   {
-    "id": "clf-0027",
+    "id": "clf-0025",
     "domain": 1,
     "task": "1.2",
     "type": "multi",
@@ -760,7 +703,7 @@
     ]
   },
   {
-    "id": "clf-0028",
+    "id": "clf-0026",
     "domain": 1,
     "task": "1.2",
     "type": "single",
@@ -787,7 +730,7 @@
     ]
   },
   {
-    "id": "clf-0029",
+    "id": "clf-0027",
     "domain": 1,
     "task": "1.2",
     "type": "single",
@@ -815,7 +758,7 @@
     ]
   },
   {
-    "id": "clf-0030",
+    "id": "clf-0028",
     "domain": 1,
     "task": "1.2",
     "type": "single",
@@ -843,7 +786,7 @@
     ]
   },
   {
-    "id": "clf-0031",
+    "id": "clf-0029",
     "domain": 1,
     "task": "1.2",
     "type": "single",
@@ -871,7 +814,7 @@
     ]
   },
   {
-    "id": "clf-0032",
+    "id": "clf-0030",
     "domain": 1,
     "task": "1.2",
     "type": "single",
@@ -899,7 +842,7 @@
     ]
   },
   {
-    "id": "clf-0033",
+    "id": "clf-0031",
     "domain": 1,
     "task": "1.2",
     "type": "single",
@@ -927,7 +870,7 @@
     ]
   },
   {
-    "id": "clf-0034",
+    "id": "clf-0032",
     "domain": 1,
     "task": "1.2",
     "type": "single",
@@ -955,7 +898,7 @@
     ]
   },
   {
-    "id": "clf-0035",
+    "id": "clf-0033",
     "domain": 1,
     "task": "1.2",
     "type": "multi",
@@ -984,7 +927,7 @@
     ]
   },
   {
-    "id": "clf-0036",
+    "id": "clf-0034",
     "domain": 1,
     "task": "1.2",
     "type": "single",
@@ -1011,7 +954,7 @@
     ]
   },
   {
-    "id": "clf-0037",
+    "id": "clf-0035",
     "domain": 1,
     "task": "1.2",
     "type": "single",
@@ -1038,7 +981,7 @@
     ]
   },
   {
-    "id": "clf-0038",
+    "id": "clf-0036",
     "domain": 1,
     "task": "1.2",
     "type": "multi",
@@ -1069,7 +1012,7 @@
     ]
   },
   {
-    "id": "clf-0039",
+    "id": "clf-0037",
     "domain": 1,
     "task": "1.2",
     "type": "single",
@@ -1099,7 +1042,7 @@
     ]
   },
   {
-    "id": "clf-0040",
+    "id": "clf-0038",
     "domain": 1,
     "task": "1.2",
     "type": "single",
@@ -1127,7 +1070,7 @@
     ]
   },
   {
-    "id": "clf-0041",
+    "id": "clf-0039",
     "domain": 1,
     "task": "1.2",
     "type": "single",
@@ -1155,155 +1098,7 @@
     ]
   },
   {
-    "id": "clf-0042",
-    "domain": 1,
-    "task": "1.2",
-    "type": "single",
-    "pick": 1,
-    "stem": "A team is designing a new application for the AWS Cloud and wants a failure or change in one part of the system to have little effect on the others. Which design principle should the team apply?",
-    "options": {
-      "A": "Design components that are loosely coupled.",
-      "B": "Apply the least permissive rules to security groups.",
-      "C": "Treat servers as permanent, non-disposable resources.",
-      "D": "Integrate services synchronously."
-    },
-    "answer": [
-      "A"
-    ],
-    "clues": [
-      "little effect on the others"
-    ],
-    "explain": "Loosely coupled components interact through well-defined interfaces, often asynchronously through queues or events. A failure or change in one component does not cascade to the others, which makes the system more resilient and easier to scale.",
-    "trap": "Restrictive security group rules are a good security practice, but they do not reduce dependencies between components. Synchronous integration actually increases coupling.",
-    "learn": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html",
-    "origin": "community",
-    "tags": [
-      "loose-coupling",
-      "design-principles"
-    ]
-  },
-  {
-    "id": "clf-0043",
-    "domain": 1,
-    "task": "1.2",
-    "type": "multi",
-    "pick": 2,
-    "stem": "A company wants its AWS workloads to have as little environmental impact as possible. Which design principles should the company follow to maximize sustainability? (Select TWO.)",
-    "options": {
-      "A": "Use as few managed services as possible.",
-      "B": "Maximize the utilization of Amazon EC2 instances.",
-      "C": "Make users reinstall applications frequently.",
-      "D": "Minimize the utilization of Amazon EC2 instances.",
-      "E": "Reduce how often users must reinstall applications."
-    },
-    "answer": [
-      "B",
-      "E"
-    ],
-    "clues": [
-      "as little environmental impact as possible",
-      "maximize sustainability"
-    ],
-    "explain": "The sustainability pillar recommends maximizing utilization so provisioned resources are not sitting idle, and reducing the downstream impact on users, such as having to reinstall software or upgrade devices. Both cut the total resources consumed.",
-    "trap": "Minimizing EC2 utilization sounds green, but it means running underused capacity that still draws energy. Avoiding managed services also goes against AWS guidance, because shared managed services are more efficient.",
-    "learn": "https://docs.aws.amazon.com/wellarchitected/latest/sustainability-pillar/design-principles.html",
-    "origin": "community",
-    "tags": [
-      "well-architected",
-      "sustainability",
-      "ec2"
-    ]
-  },
-  {
-    "id": "clf-0044",
-    "domain": 1,
-    "task": "1.2",
-    "type": "single",
-    "pick": 1,
-    "stem": "A company wants a body of AWS best practices to guide how it designs and runs systems that are reliable, secure, efficient, and cost-effective. Which AWS resource provides this guidance?",
-    "options": {
-      "A": "The principle of least privilege",
-      "B": "AWS Serverless Application Model (AWS SAM)",
-      "C": "AWS Well-Architected Framework",
-      "D": "AWS Business Support"
-    },
-    "answer": [
-      "C"
-    ],
-    "clues": [
-      "best practices",
-      "reliable, secure, efficient, and cost-effective"
-    ],
-    "explain": "The AWS Well-Architected Framework describes architectural best practices across six pillars: operational excellence, security, reliability, performance efficiency, cost optimization, and sustainability.",
-    "trap": "Least privilege is a single security practice, not a complete body of architectural guidance. AWS SAM is a framework for deploying serverless applications.",
-    "learn": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
-    "origin": "community",
-    "tags": [
-      "well-architected"
-    ]
-  },
-  {
-    "id": "clf-0045",
-    "domain": 1,
-    "task": "1.2",
-    "type": "single",
-    "pick": 1,
-    "stem": "A company uses Amazon Elastic Container Service (Amazon ECS) to split a monolithic application into a set of microservices. What type of architecture does this create?",
-    "options": {
-      "A": "A tightly coupled architecture",
-      "B": "A stateful architecture",
-      "C": "A stateless architecture",
-      "D": "A loosely coupled architecture"
-    },
-    "answer": [
-      "D"
-    ],
-    "clues": [
-      "split a monolithic application",
-      "microservices"
-    ],
-    "explain": "Breaking a monolith into microservices that run as separate ECS services creates a loosely coupled architecture. Each service can be deployed, scaled, and fail independently because services interact only through defined interfaces.",
-    "trap": "Microservices are often stateless, but statelessness describes how session data is handled, not how much the components depend on each other.",
-    "learn": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html",
-    "origin": "community",
-    "tags": [
-      "ecs",
-      "microservices",
-      "loose-coupling"
-    ]
-  },
-  {
-    "id": "clf-0046",
-    "domain": 1,
-    "task": "1.2",
-    "type": "multi",
-    "pick": 2,
-    "stem": "A cloud architect is listing the general design principles from the AWS Well-Architected Framework. Which principles belong on the list? (Select TWO.)",
-    "options": {
-      "A": "Refine operational procedures only rarely.",
-      "B": "Pay for compute resources ahead of time.",
-      "C": "Rely on manual processes so that changes are possible.",
-      "D": "Test systems at production scale.",
-      "E": "Use data to drive cloud architecture design decisions."
-    },
-    "answer": [
-      "D",
-      "E"
-    ],
-    "clues": [
-      "general design principles"
-    ],
-    "explain": "The Well-Architected general design principles include using data to drive architectural choices and testing systems at production scale, because the cloud lets you create a full-size test environment on demand and remove it when you are done.",
-    "trap": "Paying for compute in advance reflects the old on-premises model; the cloud favors pay-as-you-go. Manual processes and rarely refined procedures go against the guidance to automate and iterate.",
-    "learn": "https://docs.aws.amazon.com/wellarchitected/latest/framework/design-principles.html",
-    "origin": "community",
-    "tags": [
-      "well-architected",
-      "design-principles"
-    ]
-  },
-  {
-    "id": "clf-0047",
+    "id": "clf-0040",
     "domain": 1,
     "task": "1.3",
     "type": "single",
@@ -1330,7 +1125,7 @@
     ]
   },
   {
-    "id": "clf-0048",
+    "id": "clf-0041",
     "domain": 1,
     "task": "1.3",
     "type": "single",
@@ -1357,7 +1152,7 @@
     ]
   },
   {
-    "id": "clf-0049",
+    "id": "clf-0042",
     "domain": 1,
     "task": "1.3",
     "type": "single",
@@ -1384,7 +1179,7 @@
     ]
   },
   {
-    "id": "clf-0050",
+    "id": "clf-0043",
     "domain": 1,
     "task": "1.3",
     "type": "single",
@@ -1411,7 +1206,7 @@
     ]
   },
   {
-    "id": "clf-0051",
+    "id": "clf-0044",
     "domain": 1,
     "task": "1.3",
     "type": "single",
@@ -1438,7 +1233,7 @@
     ]
   },
   {
-    "id": "clf-0052",
+    "id": "clf-0045",
     "domain": 1,
     "task": "1.3",
     "type": "single",
@@ -1465,7 +1260,7 @@
     ]
   },
   {
-    "id": "clf-0053",
+    "id": "clf-0046",
     "domain": 1,
     "task": "1.3",
     "type": "single",
@@ -1492,7 +1287,7 @@
     ]
   },
   {
-    "id": "clf-0054",
+    "id": "clf-0047",
     "domain": 1,
     "task": "1.3",
     "type": "single",
@@ -1519,7 +1314,7 @@
     ]
   },
   {
-    "id": "clf-0055",
+    "id": "clf-0048",
     "domain": 1,
     "task": "1.3",
     "type": "single",
@@ -1547,7 +1342,7 @@
     ]
   },
   {
-    "id": "clf-0056",
+    "id": "clf-0049",
     "domain": 1,
     "task": "1.3",
     "type": "single",
@@ -1575,7 +1370,7 @@
     ]
   },
   {
-    "id": "clf-0057",
+    "id": "clf-0050",
     "domain": 1,
     "task": "1.3",
     "type": "multi",
@@ -1604,7 +1399,7 @@
     ]
   },
   {
-    "id": "clf-0058",
+    "id": "clf-0051",
     "domain": 1,
     "task": "1.3",
     "type": "multi",
@@ -1633,7 +1428,7 @@
     ]
   },
   {
-    "id": "clf-0059",
+    "id": "clf-0052",
     "domain": 1,
     "task": "1.3",
     "type": "single",
@@ -1661,7 +1456,7 @@
     ]
   },
   {
-    "id": "clf-0060",
+    "id": "clf-0053",
     "domain": 1,
     "task": "1.3",
     "type": "single",
@@ -1690,7 +1485,7 @@
     ]
   },
   {
-    "id": "clf-0061",
+    "id": "clf-0054",
     "domain": 1,
     "task": "1.3",
     "type": "multi",
@@ -1720,7 +1515,7 @@
     ]
   },
   {
-    "id": "clf-0062",
+    "id": "clf-0055",
     "domain": 1,
     "task": "1.3",
     "type": "single",
@@ -1750,7 +1545,7 @@
     ]
   },
   {
-    "id": "clf-0063",
+    "id": "clf-0056",
     "domain": 1,
     "task": "1.3",
     "type": "single",
@@ -1778,7 +1573,7 @@
     ]
   },
   {
-    "id": "clf-0064",
+    "id": "clf-0057",
     "domain": 1,
     "task": "1.3",
     "type": "single",
@@ -1806,7 +1601,7 @@
     ]
   },
   {
-    "id": "clf-0065",
+    "id": "clf-0058",
     "domain": 1,
     "task": "1.3",
     "type": "multi",
@@ -1836,180 +1631,7 @@
     ]
   },
   {
-    "id": "clf-0066",
-    "domain": 1,
-    "task": "1.3",
-    "type": "multi",
-    "pick": 2,
-    "stem": "A cloud program office is mapping its planned activities to the AWS Cloud Adoption Framework (AWS CAF). Which capabilities belong to the governance perspective? (Select TWO.)",
-    "options": {
-      "A": "Event management",
-      "B": "Product management",
-      "C": "Risk management",
-      "D": "Program and project management",
-      "E": "Portfolio management"
-    },
-    "answer": [
-      "C",
-      "D"
-    ],
-    "clues": [
-      "governance perspective"
-    ],
-    "explain": "The governance perspective helps orchestrate cloud initiatives while maximizing benefits and minimizing risk. Program and project management and risk management are both governance capabilities, alongside benefits management and cloud financial management.",
-    "trap": "Plain portfolio management is a business capability; governance has application portfolio management instead. Product management is also business, and event management is operations.",
-    "learn": "https://docs.aws.amazon.com/whitepapers/latest/overview-aws-cloud-adoption-framework/governance-perspective.html",
-    "origin": "community",
-    "tags": [
-      "caf",
-      "governance-perspective"
-    ]
-  },
-  {
-    "id": "clf-0067",
-    "domain": 1,
-    "task": "1.3",
-    "type": "multi",
-    "pick": 2,
-    "stem": "A consultant is explaining how the AWS Cloud Adoption Framework (AWS CAF) is organized. Which of the following are AWS CAF perspectives? (Select TWO.)",
-    "options": {
-      "A": "Cloud fluency",
-      "B": "Security",
-      "C": "Change acceleration",
-      "D": "Business",
-      "E": "Architecture"
-    },
-    "answer": [
-      "B",
-      "D"
-    ],
-    "clues": [
-      "AWS CAF perspectives"
-    ],
-    "explain": "The AWS CAF groups its capabilities into six perspectives: business, people, governance, platform, security, and operations. Security and business are two of them.",
-    "trap": "Cloud fluency and change acceleration are capabilities inside the people perspective, not perspectives themselves. Architecture is not a CAF perspective.",
-    "learn": "https://aws.amazon.com/cloud-adoption-framework/",
-    "origin": "community",
-    "tags": [
-      "caf"
-    ]
-  },
-  {
-    "id": "clf-0068",
-    "domain": 1,
-    "task": "1.3",
-    "type": "single",
-    "pick": 1,
-    "stem": "A company operates a legacy application in its on-premises data center and plans to move it to AWS. The application must not be modified in any way during the migration. Which migration strategy should the company use?",
-    "options": {
-      "A": "Rehost",
-      "B": "Repurchase",
-      "C": "Replatform",
-      "D": "Refactor"
-    },
-    "answer": [
-      "A"
-    ],
-    "clues": [
-      "must not be modified in any way"
-    ],
-    "explain": "Rehost, often called lift and shift, moves an application to AWS as it is, with no code or architecture changes. It suits a legacy workload that must stay unmodified.",
-    "trap": "Replatform makes small optimizations and refactor redesigns the application, while repurchase replaces it with a different product. All of them involve change.",
-    "learn": "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migration-guide/migration-strategies.html",
-    "origin": "community",
-    "tags": [
-      "migration",
-      "7-rs",
-      "rehost"
-    ]
-  },
-  {
-    "id": "clf-0069",
-    "domain": 1,
-    "task": "1.3",
-    "type": "single",
-    "pick": 1,
-    "stem": "Ahead of a move to the AWS Cloud, a company is collecting details about its on-premises infrastructure. It needs data such as each server's hostname, IP address, and MAC address. Which AWS service meets these requirements?",
-    "options": {
-      "A": "AWS DataSync",
-      "B": "AWS Application Migration Service",
-      "C": "AWS Database Migration Service (AWS DMS)",
-      "D": "AWS Application Discovery Service"
-    },
-    "answer": [
-      "D"
-    ],
-    "clues": [
-      "collecting details about its on-premises infrastructure",
-      "hostname, IP address, and MAC address"
-    ],
-    "explain": "AWS Application Discovery Service gathers information about on-premises servers, including hostnames, IP and MAC addresses, configuration and utilization, to help plan a migration to AWS.",
-    "trap": "AWS Application Migration Service performs the actual lift-and-shift of servers; it is not the tool for building an inventory of the existing environment during planning.",
-    "origin": "community",
-    "tags": [
-      "application-discovery-service",
-      "migration"
-    ]
-  },
-  {
-    "id": "clf-0070",
-    "domain": 1,
-    "task": "1.3",
-    "type": "single",
-    "pick": 1,
-    "stem": "A company is getting ready to migrate servers and applications to AWS. It needs one place to plan the migration and to track its inventory and progress.\nWhich AWS service meets this need?",
-    "options": {
-      "A": "AWS Application Migration Service",
-      "B": "AWS Migration Hub",
-      "C": "Amazon CloudWatch",
-      "D": "AWS DataSync"
-    },
-    "answer": [
-      "B"
-    ],
-    "clues": [
-      "plan the migration",
-      "track its inventory and progress"
-    ],
-    "explain": "AWS Migration Hub offers a central place to discover servers and applications, plan their migration and track progress across the AWS and partner tools that perform the moves.",
-    "trap": "Application Migration Service performs server rehosting and DataSync copies files, but neither is the central planning and tracking view. CloudWatch monitors running resources.",
-    "origin": "community",
-    "tags": [
-      "migration-hub",
-      "migration"
-    ]
-  },
-  {
-    "id": "clf-0071",
-    "domain": 1,
-    "task": "1.3",
-    "type": "single",
-    "pick": 1,
-    "stem": "A company runs a virtualized Windows Server 2022 machine in its own data center and wants to move it to AWS. The server should be converted automatically so that it runs natively on AWS infrastructure instead of on the company's virtualization platform.\nWhich AWS service meets these requirements?",
-    "options": {
-      "A": "AWS Database Migration Service (AWS DMS)",
-      "B": "AWS Application Discovery Service",
-      "C": "AWS Application Migration Service",
-      "D": "AWS DataSync"
-    },
-    "answer": [
-      "C"
-    ],
-    "clues": [
-      "converted automatically",
-      "runs natively on AWS infrastructure"
-    ],
-    "explain": "AWS Application Migration Service continuously replicates source servers and automatically converts them to run natively on Amazon EC2, a lift-and-shift (rehost) migration that needs no application changes.",
-    "trap": "DataSync copies files, DMS moves databases and Application Discovery Service only gathers information about on-premises servers; none converts and launches a server on AWS.",
-    "origin": "community",
-    "tags": [
-      "application-migration-service",
-      "rehost",
-      "migration"
-    ]
-  },
-  {
-    "id": "clf-0072",
+    "id": "clf-0059",
     "domain": 1,
     "task": "1.4",
     "type": "single",
@@ -2036,7 +1658,7 @@
     ]
   },
   {
-    "id": "clf-0073",
+    "id": "clf-0060",
     "domain": 1,
     "task": "1.4",
     "type": "multi",
@@ -2066,7 +1688,7 @@
     ]
   },
   {
-    "id": "clf-0074",
+    "id": "clf-0061",
     "domain": 1,
     "task": "1.4",
     "type": "single",
@@ -2093,7 +1715,7 @@
     ]
   },
   {
-    "id": "clf-0075",
+    "id": "clf-0062",
     "domain": 1,
     "task": "1.4",
     "type": "multi",
@@ -2123,7 +1745,7 @@
     ]
   },
   {
-    "id": "clf-0076",
+    "id": "clf-0063",
     "domain": 1,
     "task": "1.4",
     "type": "multi",
@@ -2154,7 +1776,7 @@
     ]
   },
   {
-    "id": "clf-0077",
+    "id": "clf-0064",
     "domain": 1,
     "task": "1.4",
     "type": "multi",
@@ -2184,7 +1806,7 @@
     ]
   },
   {
-    "id": "clf-0078",
+    "id": "clf-0065",
     "domain": 1,
     "task": "1.4",
     "type": "multi",
@@ -2214,7 +1836,7 @@
     ]
   },
   {
-    "id": "clf-0079",
+    "id": "clf-0066",
     "domain": 1,
     "task": "1.4",
     "type": "multi",
@@ -2244,7 +1866,7 @@
     ]
   },
   {
-    "id": "clf-0080",
+    "id": "clf-0067",
     "domain": 1,
     "task": "1.4",
     "type": "single",
@@ -2272,7 +1894,7 @@
     ]
   },
   {
-    "id": "clf-0081",
+    "id": "clf-0068",
     "domain": 1,
     "task": "1.4",
     "type": "single",
@@ -2299,7 +1921,7 @@
     ]
   },
   {
-    "id": "clf-0082",
+    "id": "clf-0069",
     "domain": 1,
     "task": "1.4",
     "type": "multi",
@@ -2328,7 +1950,7 @@
     ]
   },
   {
-    "id": "clf-0083",
+    "id": "clf-0070",
     "domain": 1,
     "task": "1.4",
     "type": "multi",
@@ -2357,7 +1979,7 @@
     ]
   },
   {
-    "id": "clf-0084",
+    "id": "clf-0071",
     "domain": 1,
     "task": "1.4",
     "type": "single",
@@ -2385,7 +2007,7 @@
     ]
   },
   {
-    "id": "clf-0085",
+    "id": "clf-0072",
     "domain": 1,
     "task": "1.4",
     "type": "single",
@@ -2414,7 +2036,7 @@
     ]
   },
   {
-    "id": "clf-0086",
+    "id": "clf-0073",
     "domain": 2,
     "task": "2.1",
     "type": "single",
@@ -2444,7 +2066,7 @@
     ]
   },
   {
-    "id": "clf-0087",
+    "id": "clf-0074",
     "domain": 2,
     "task": "2.1",
     "type": "single",
@@ -2472,7 +2094,7 @@
     ]
   },
   {
-    "id": "clf-0088",
+    "id": "clf-0075",
     "domain": 2,
     "task": "2.1",
     "type": "single",
@@ -2498,7 +2120,7 @@
     ]
   },
   {
-    "id": "clf-0089",
+    "id": "clf-0076",
     "domain": 2,
     "task": "2.1",
     "type": "single",
@@ -2525,7 +2147,7 @@
     ]
   },
   {
-    "id": "clf-0090",
+    "id": "clf-0077",
     "domain": 2,
     "task": "2.1",
     "type": "single",
@@ -2552,7 +2174,7 @@
     ]
   },
   {
-    "id": "clf-0091",
+    "id": "clf-0078",
     "domain": 2,
     "task": "2.1",
     "type": "multi",
@@ -2582,7 +2204,7 @@
     ]
   },
   {
-    "id": "clf-0092",
+    "id": "clf-0079",
     "domain": 2,
     "task": "2.1",
     "type": "single",
@@ -2610,7 +2232,7 @@
     ]
   },
   {
-    "id": "clf-0093",
+    "id": "clf-0080",
     "domain": 2,
     "task": "2.1",
     "type": "single",
@@ -2637,7 +2259,7 @@
     ]
   },
   {
-    "id": "clf-0094",
+    "id": "clf-0081",
     "domain": 2,
     "task": "2.1",
     "type": "multi",
@@ -2666,7 +2288,7 @@
     ]
   },
   {
-    "id": "clf-0095",
+    "id": "clf-0082",
     "domain": 2,
     "task": "2.2",
     "type": "single",
@@ -2696,7 +2318,7 @@
     ]
   },
   {
-    "id": "clf-0096",
+    "id": "clf-0083",
     "domain": 2,
     "task": "2.2",
     "type": "single",
@@ -2724,7 +2346,7 @@
     ]
   },
   {
-    "id": "clf-0097",
+    "id": "clf-0084",
     "domain": 2,
     "task": "2.2",
     "type": "single",
@@ -2753,7 +2375,7 @@
     ]
   },
   {
-    "id": "clf-0098",
+    "id": "clf-0085",
     "domain": 2,
     "task": "2.2",
     "type": "single",
@@ -2782,7 +2404,7 @@
     ]
   },
   {
-    "id": "clf-0099",
+    "id": "clf-0086",
     "domain": 2,
     "task": "2.2",
     "type": "single",
@@ -2810,7 +2432,7 @@
     ]
   },
   {
-    "id": "clf-0100",
+    "id": "clf-0087",
     "domain": 2,
     "task": "2.2",
     "type": "single",
@@ -2839,7 +2461,7 @@
     ]
   },
   {
-    "id": "clf-0101",
+    "id": "clf-0088",
     "domain": 2,
     "task": "2.2",
     "type": "single",
@@ -2869,7 +2491,7 @@
     ]
   },
   {
-    "id": "clf-0102",
+    "id": "clf-0089",
     "domain": 2,
     "task": "2.2",
     "type": "single",
@@ -2899,7 +2521,7 @@
     ]
   },
   {
-    "id": "clf-0103",
+    "id": "clf-0090",
     "domain": 2,
     "task": "2.2",
     "type": "single",
@@ -2928,7 +2550,7 @@
     ]
   },
   {
-    "id": "clf-0104",
+    "id": "clf-0091",
     "domain": 2,
     "task": "2.2",
     "type": "single",
@@ -2956,7 +2578,7 @@
     ]
   },
   {
-    "id": "clf-0105",
+    "id": "clf-0092",
     "domain": 2,
     "task": "2.2",
     "type": "single",
@@ -2984,7 +2606,7 @@
     ]
   },
   {
-    "id": "clf-0106",
+    "id": "clf-0093",
     "domain": 2,
     "task": "2.2",
     "type": "single",
@@ -3012,7 +2634,7 @@
     ]
   },
   {
-    "id": "clf-0107",
+    "id": "clf-0094",
     "domain": 2,
     "task": "2.2",
     "type": "single",
@@ -3040,7 +2662,7 @@
     ]
   },
   {
-    "id": "clf-0108",
+    "id": "clf-0095",
     "domain": 2,
     "task": "2.2",
     "type": "single",
@@ -3068,7 +2690,7 @@
     ]
   },
   {
-    "id": "clf-0109",
+    "id": "clf-0096",
     "domain": 2,
     "task": "2.2",
     "type": "single",
@@ -3096,7 +2718,7 @@
     ]
   },
   {
-    "id": "clf-0110",
+    "id": "clf-0097",
     "domain": 2,
     "task": "2.2",
     "type": "single",
@@ -3124,7 +2746,7 @@
     ]
   },
   {
-    "id": "clf-0111",
+    "id": "clf-0098",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -3154,7 +2776,7 @@
     ]
   },
   {
-    "id": "clf-0112",
+    "id": "clf-0099",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -3184,7 +2806,7 @@
     ]
   },
   {
-    "id": "clf-0113",
+    "id": "clf-0100",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -3214,7 +2836,7 @@
     ]
   },
   {
-    "id": "clf-0114",
+    "id": "clf-0101",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -3243,7 +2865,7 @@
     ]
   },
   {
-    "id": "clf-0115",
+    "id": "clf-0102",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -3272,7 +2894,7 @@
     ]
   },
   {
-    "id": "clf-0116",
+    "id": "clf-0103",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -3301,7 +2923,7 @@
     ]
   },
   {
-    "id": "clf-0117",
+    "id": "clf-0104",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -3329,7 +2951,7 @@
     ]
   },
   {
-    "id": "clf-0118",
+    "id": "clf-0105",
     "domain": 2,
     "task": "2.3",
     "type": "multi",
@@ -3361,7 +2983,7 @@
     ]
   },
   {
-    "id": "clf-0119",
+    "id": "clf-0106",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -3390,7 +3012,7 @@
     ]
   },
   {
-    "id": "clf-0120",
+    "id": "clf-0107",
     "domain": 2,
     "task": "2.3",
     "type": "multi",
@@ -3422,7 +3044,7 @@
     ]
   },
   {
-    "id": "clf-0121",
+    "id": "clf-0108",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -3451,7 +3073,7 @@
     ]
   },
   {
-    "id": "clf-0122",
+    "id": "clf-0109",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -3480,7 +3102,7 @@
     ]
   },
   {
-    "id": "clf-0123",
+    "id": "clf-0110",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -3508,7 +3130,7 @@
     ]
   },
   {
-    "id": "clf-0124",
+    "id": "clf-0111",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -3536,7 +3158,7 @@
     ]
   },
   {
-    "id": "clf-0125",
+    "id": "clf-0112",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -3566,7 +3188,7 @@
     ]
   },
   {
-    "id": "clf-0126",
+    "id": "clf-0113",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -3593,7 +3215,7 @@
     ]
   },
   {
-    "id": "clf-0127",
+    "id": "clf-0114",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -3620,7 +3242,7 @@
     ]
   },
   {
-    "id": "clf-0128",
+    "id": "clf-0115",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -3648,7 +3270,7 @@
     ]
   },
   {
-    "id": "clf-0129",
+    "id": "clf-0116",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -3676,7 +3298,7 @@
     ]
   },
   {
-    "id": "clf-0130",
+    "id": "clf-0117",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -3704,7 +3326,7 @@
     ]
   },
   {
-    "id": "clf-0131",
+    "id": "clf-0118",
     "domain": 2,
     "task": "2.3",
     "type": "multi",
@@ -3734,7 +3356,7 @@
     ]
   },
   {
-    "id": "clf-0132",
+    "id": "clf-0119",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -3762,7 +3384,7 @@
     ]
   },
   {
-    "id": "clf-0133",
+    "id": "clf-0120",
     "domain": 2,
     "task": "2.3",
     "type": "multi",
@@ -3792,7 +3414,7 @@
     ]
   },
   {
-    "id": "clf-0134",
+    "id": "clf-0121",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -3820,7 +3442,7 @@
     ]
   },
   {
-    "id": "clf-0135",
+    "id": "clf-0122",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -3848,7 +3470,7 @@
     ]
   },
   {
-    "id": "clf-0136",
+    "id": "clf-0123",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -3877,7 +3499,7 @@
     ]
   },
   {
-    "id": "clf-0137",
+    "id": "clf-0124",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -3905,7 +3527,7 @@
     ]
   },
   {
-    "id": "clf-0138",
+    "id": "clf-0125",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -3934,7 +3556,7 @@
     ]
   },
   {
-    "id": "clf-0139",
+    "id": "clf-0126",
     "domain": 2,
     "task": "2.3",
     "type": "multi",
@@ -3964,7 +3586,7 @@
     ]
   },
   {
-    "id": "clf-0140",
+    "id": "clf-0127",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -3991,7 +3613,7 @@
     ]
   },
   {
-    "id": "clf-0141",
+    "id": "clf-0128",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -4019,7 +3641,7 @@
     ]
   },
   {
-    "id": "clf-0142",
+    "id": "clf-0129",
     "domain": 2,
     "task": "2.3",
     "type": "multi",
@@ -4049,7 +3671,7 @@
     ]
   },
   {
-    "id": "clf-0143",
+    "id": "clf-0130",
     "domain": 2,
     "task": "2.3",
     "type": "multi",
@@ -4080,7 +3702,7 @@
     ]
   },
   {
-    "id": "clf-0144",
+    "id": "clf-0131",
     "domain": 2,
     "task": "2.3",
     "type": "multi",
@@ -4110,7 +3732,7 @@
     ]
   },
   {
-    "id": "clf-0145",
+    "id": "clf-0132",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -4139,235 +3761,7 @@
     ]
   },
   {
-    "id": "clf-0146",
-    "domain": 2,
-    "task": "2.3",
-    "type": "single",
-    "pick": 1,
-    "stem": "A company needs a secure way to sign in to its Linux-based Amazon EC2 instances. How can the company achieve this?",
-    "options": {
-      "A": "Use end-to-end encryption.",
-      "B": "Use a VPN connection.",
-      "C": "Use Amazon Route 53.",
-      "D": "Use SSH key pairs."
-    },
-    "answer": [
-      "D"
-    ],
-    "clues": [
-      "sign in to its Linux-based"
-    ],
-    "explain": "Linux instances are launched with an SSH key pair. The administrator connects over SSH and authenticates with the private key, so only someone who holds that key can sign in.",
-    "trap": "A VPN and end-to-end encryption protect traffic in transit but do not authenticate a login to the instance. Route 53 is a DNS service.",
-    "origin": "community",
-    "tags": [
-      "ec2",
-      "ssh",
-      "key-pairs"
-    ]
-  },
-  {
-    "id": "clf-0147",
-    "domain": 2,
-    "task": "2.3",
-    "type": "single",
-    "pick": 1,
-    "stem": "An information security manager is overseeing a company's migration to AWS and wants the team to follow AWS best practices. The manager is worried that the AWS account root user credentials could be misused. Which approach is an AWS best practice for the root user credentials?",
-    "options": {
-      "A": "Use the root user credentials only for Amazon EC2 instances in the AWS Free Tier.",
-      "B": "Use the root user credentials only for tasks that no other identity can perform.",
-      "C": "Let only the manager use the root user credentials for everyday activities.",
-      "D": "Use the root user credentials only to create private subnets in a VPC."
-    },
-    "answer": [
-      "B"
-    ],
-    "clues": [
-      "could be misused",
-      "root user credentials"
-    ],
-    "explain": "AWS recommends using the root user only for the small set of tasks that require it, such as closing the account, and protecting it with MFA. Routine work should be done with IAM identities that have least-privilege permissions.",
-    "trap": "Using the root user for everyday activities, even by one trusted manager, is exactly the misuse to avoid. Free Tier usage and creating subnets need no root credentials.",
-    "origin": "community",
-    "tags": [
-      "root-user",
-      "best-practices"
-    ]
-  },
-  {
-    "id": "clf-0148",
-    "domain": 2,
-    "task": "2.3",
-    "type": "single",
-    "pick": 1,
-    "stem": "A new IAM user has been created, but no IAM policy is attached to it. What happens when this user signs in and tries to view the resources in the AWS account?",
-    "options": {
-      "A": "The user can reach AWS resources through the AWS CLI.",
-      "B": "The user is denied access to all AWS resources.",
-      "C": "The user gets read-only access to all AWS services by default.",
-      "D": "The user is allowed to access the AWS billing services."
-    },
-    "answer": [
-      "B"
-    ],
-    "clues": [
-      "no IAM policy is attached"
-    ],
-    "explain": "IAM denies all requests by default and allows an action only when a policy explicitly permits it. A user with no policies therefore has no permissions, and every attempt to view resources is denied.",
-    "trap": "IAM never grants implicit read-only access, and switching to the AWS CLI does not get around the missing permissions.",
-    "origin": "community",
-    "tags": [
-      "iam",
-      "implicit-deny"
-    ]
-  },
-  {
-    "id": "clf-0149",
-    "domain": 2,
-    "task": "2.3",
-    "type": "multi",
-    "pick": 2,
-    "stem": "Which of the following does AWS recommend as best practices for AWS Identity and Access Management (IAM)? (Select TWO.)",
-    "options": {
-      "A": "Store access keys and secret access keys on Amazon EC2 instances.",
-      "B": "Rotate credentials regularly.",
-      "C": "Create one shared set of access keys for system administrators.",
-      "D": "Use the AWS account root user for day-to-day access.",
-      "E": "Set up multi-factor authentication (MFA)."
-    },
-    "answer": [
-      "B",
-      "E"
-    ],
-    "clues": [
-      "best practices for AWS Identity and Access Management"
-    ],
-    "explain": "AWS recommends requiring MFA so that sign-in needs a second factor, and regularly rotating any long-term credentials, such as access keys, while removing ones that are no longer used.",
-    "trap": "The root user should not be used for daily work, shared keys destroy accountability, and EC2 workloads should get temporary credentials from an IAM role instead of stored access keys.",
-    "origin": "community",
-    "tags": [
-      "iam",
-      "mfa",
-      "best-practices"
-    ]
-  },
-  {
-    "id": "clf-0150",
-    "domain": 2,
-    "task": "2.3",
-    "type": "single",
-    "pick": 1,
-    "stem": "A user needs to manage and rotate credentials that several applications share. The process must be secure and automated, and it must require the LEAST amount of time spent on management tasks. Which AWS service or feature should the user choose?",
-    "options": {
-      "A": "AWS Secrets Manager",
-      "B": "Server-side encryption",
-      "C": "AWS Key Management Service (AWS KMS)",
-      "D": "AWS CloudHSM"
-    },
-    "answer": [
-      "A"
-    ],
-    "clues": [
-      "manage and rotate credentials",
-      "LEAST amount of time"
-    ],
-    "explain": "AWS Secrets Manager stores credentials such as database passwords and API keys and can rotate them automatically on a schedule. Applications retrieve the current value at runtime, so no one has to update secrets by hand.",
-    "trap": "AWS KMS and CloudHSM manage encryption keys, not application credentials and their rotation. Server-side encryption only protects stored data.",
-    "origin": "community",
-    "tags": [
-      "secrets-manager",
-      "credential-rotation"
-    ]
-  },
-  {
-    "id": "clf-0151",
-    "domain": 2,
-    "task": "2.3",
-    "type": "single",
-    "pick": 1,
-    "stem": "A company needs to confirm whether every user in its AWS accounts has multi-factor authentication (MFA) turned on. Which AWS service or resource meets this need?",
-    "options": {
-      "A": "IAM credential reports",
-      "B": "AWS Cost and Usage Report",
-      "C": "AWS Artifact",
-      "D": "Amazon CloudFront reports"
-    },
-    "answer": [
-      "A"
-    ],
-    "clues": [
-      "multi-factor authentication (MFA) turned on",
-      "every user"
-    ],
-    "explain": "An IAM credential report lists every IAM user in the account with credential details such as password status, access key age and whether an MFA device is active, so it shows exactly who lacks MFA.",
-    "trap": "AWS Artifact sounds compliance-related, but it only provides AWS audit reports and agreements; it does not report on your own users' MFA settings.",
-    "origin": "community",
-    "tags": [
-      "iam",
-      "mfa",
-      "credential-report"
-    ]
-  },
-  {
-    "id": "clf-0152",
-    "domain": 2,
-    "task": "2.3",
-    "type": "single",
-    "pick": 1,
-    "stem": "A company wants to find IAM access keys that have gone a long time without being rotated. Which AWS service should the company use for this check?",
-    "options": {
-      "A": "AWS Trusted Advisor",
-      "B": "AWS WAF",
-      "C": "AWS Shield",
-      "D": "Amazon Cognito"
-    },
-    "answer": [
-      "A"
-    ],
-    "clues": [
-      "IAM access keys",
-      "without being rotated"
-    ],
-    "explain": "AWS Trusted Advisor includes a security check for IAM access key rotation that flags active keys that have not been rotated recently, helping reduce the risk from long-lived credentials.",
-    "trap": "Amazon Cognito handles sign-in for application end users, not auditing the age of IAM access keys; WAF and Shield protect web traffic.",
-    "origin": "community",
-    "tags": [
-      "trusted-advisor",
-      "iam",
-      "access-keys"
-    ]
-  },
-  {
-    "id": "clf-0153",
-    "domain": 2,
-    "task": "2.3",
-    "type": "single",
-    "pick": 1,
-    "stem": "A company already authenticates its employees through a third-party identity provider (IdP). It wants those employees to reach AWS accounts and services without having to remember a separate set of sign-in credentials. Which AWS service meets this requirement?",
-    "options": {
-      "A": "AWS IAM Identity Center",
-      "B": "AWS Resource Access Manager (AWS RAM)",
-      "C": "Amazon Cognito",
-      "D": "AWS Directory Service"
-    },
-    "answer": [
-      "A"
-    ],
-    "clues": [
-      "third-party identity provider (IdP)",
-      "separate set of sign-in credentials"
-    ],
-    "explain": "AWS IAM Identity Center connects to an external IdP through SAML 2.0 and SCIM, so workforce users sign in with their existing corporate credentials and get single sign-on access to multiple AWS accounts and applications.",
-    "trap": "Amazon Cognito can federate identities too, but it is designed for the end users of your own web and mobile apps, not for workforce access to AWS accounts.",
-    "origin": "community",
-    "tags": [
-      "iam-identity-center",
-      "federation",
-      "sso"
-    ]
-  },
-  {
-    "id": "clf-0154",
+    "id": "clf-0133",
     "domain": 2,
     "task": "2.4",
     "type": "single",
@@ -4397,7 +3791,7 @@
     ]
   },
   {
-    "id": "clf-0155",
+    "id": "clf-0134",
     "domain": 2,
     "task": "2.4",
     "type": "single",
@@ -4425,7 +3819,7 @@
     ]
   },
   {
-    "id": "clf-0156",
+    "id": "clf-0135",
     "domain": 2,
     "task": "2.4",
     "type": "single",
@@ -4454,7 +3848,7 @@
     ]
   },
   {
-    "id": "clf-0157",
+    "id": "clf-0136",
     "domain": 2,
     "task": "2.4",
     "type": "single",
@@ -4484,7 +3878,7 @@
     ]
   },
   {
-    "id": "clf-0158",
+    "id": "clf-0137",
     "domain": 2,
     "task": "2.4",
     "type": "multi",
@@ -4516,7 +3910,7 @@
     ]
   },
   {
-    "id": "clf-0159",
+    "id": "clf-0138",
     "domain": 2,
     "task": "2.4",
     "type": "single",
@@ -4545,7 +3939,7 @@
     ]
   },
   {
-    "id": "clf-0160",
+    "id": "clf-0139",
     "domain": 2,
     "task": "2.4",
     "type": "single",
@@ -4574,7 +3968,7 @@
     ]
   },
   {
-    "id": "clf-0161",
+    "id": "clf-0140",
     "domain": 2,
     "task": "2.4",
     "type": "single",
@@ -4602,7 +3996,7 @@
     ]
   },
   {
-    "id": "clf-0162",
+    "id": "clf-0141",
     "domain": 2,
     "task": "2.4",
     "type": "single",
@@ -4632,7 +4026,7 @@
     ]
   },
   {
-    "id": "clf-0163",
+    "id": "clf-0142",
     "domain": 2,
     "task": "2.4",
     "type": "single",
@@ -4661,7 +4055,7 @@
     ]
   },
   {
-    "id": "clf-0164",
+    "id": "clf-0143",
     "domain": 2,
     "task": "2.4",
     "type": "multi",
@@ -4692,7 +4086,7 @@
     ]
   },
   {
-    "id": "clf-0165",
+    "id": "clf-0144",
     "domain": 2,
     "task": "2.4",
     "type": "single",
@@ -4720,7 +4114,7 @@
     ]
   },
   {
-    "id": "clf-0166",
+    "id": "clf-0145",
     "domain": 2,
     "task": "2.4",
     "type": "single",
@@ -4748,7 +4142,7 @@
     ]
   },
   {
-    "id": "clf-0167",
+    "id": "clf-0146",
     "domain": 2,
     "task": "2.4",
     "type": "single",
@@ -4776,7 +4170,7 @@
     ]
   },
   {
-    "id": "clf-0168",
+    "id": "clf-0147",
     "domain": 2,
     "task": "2.4",
     "type": "single",
@@ -4803,7 +4197,7 @@
     ]
   },
   {
-    "id": "clf-0169",
+    "id": "clf-0148",
     "domain": 2,
     "task": "2.4",
     "type": "single",
@@ -4831,7 +4225,7 @@
     ]
   },
   {
-    "id": "clf-0170",
+    "id": "clf-0149",
     "domain": 2,
     "task": "2.4",
     "type": "single",
@@ -4860,7 +4254,7 @@
     ]
   },
   {
-    "id": "clf-0171",
+    "id": "clf-0150",
     "domain": 2,
     "task": "2.4",
     "type": "single",
@@ -4888,7 +4282,7 @@
     ]
   },
   {
-    "id": "clf-0172",
+    "id": "clf-0151",
     "domain": 2,
     "task": "2.4",
     "type": "single",
@@ -4915,7 +4309,7 @@
     ]
   },
   {
-    "id": "clf-0173",
+    "id": "clf-0152",
     "domain": 2,
     "task": "2.4",
     "type": "single",
@@ -4943,7 +4337,7 @@
     ]
   },
   {
-    "id": "clf-0174",
+    "id": "clf-0153",
     "domain": 2,
     "task": "2.4",
     "type": "single",
@@ -4971,7 +4365,7 @@
     ]
   },
   {
-    "id": "clf-0175",
+    "id": "clf-0154",
     "domain": 2,
     "task": "2.4",
     "type": "single",
@@ -4999,7 +4393,7 @@
     ]
   },
   {
-    "id": "clf-0176",
+    "id": "clf-0155",
     "domain": 2,
     "task": "2.4",
     "type": "multi",
@@ -5029,7 +4423,7 @@
     ]
   },
   {
-    "id": "clf-0177",
+    "id": "clf-0156",
     "domain": 2,
     "task": "2.4",
     "type": "single",
@@ -5057,7 +4451,7 @@
     ]
   },
   {
-    "id": "clf-0178",
+    "id": "clf-0157",
     "domain": 2,
     "task": "2.4",
     "type": "single",
@@ -5085,7 +4479,7 @@
     ]
   },
   {
-    "id": "clf-0179",
+    "id": "clf-0158",
     "domain": 2,
     "task": "2.4",
     "type": "single",
@@ -5112,7 +4506,7 @@
     ]
   },
   {
-    "id": "clf-0180",
+    "id": "clf-0159",
     "domain": 2,
     "task": "2.4",
     "type": "single",
@@ -5140,7 +4534,7 @@
     ]
   },
   {
-    "id": "clf-0181",
+    "id": "clf-0160",
     "domain": 2,
     "task": "2.4",
     "type": "single",
@@ -5169,7 +4563,7 @@
     ]
   },
   {
-    "id": "clf-0182",
+    "id": "clf-0161",
     "domain": 2,
     "task": "2.4",
     "type": "single",
@@ -5196,7 +4590,7 @@
     ]
   },
   {
-    "id": "clf-0183",
+    "id": "clf-0162",
     "domain": 2,
     "task": "2.4",
     "type": "single",
@@ -5223,7 +4617,7 @@
     ]
   },
   {
-    "id": "clf-0184",
+    "id": "clf-0163",
     "domain": 3,
     "task": "3.1",
     "type": "single",
@@ -5252,7 +4646,7 @@
     ]
   },
   {
-    "id": "clf-0185",
+    "id": "clf-0164",
     "domain": 3,
     "task": "3.1",
     "type": "single",
@@ -5279,7 +4673,7 @@
     ]
   },
   {
-    "id": "clf-0186",
+    "id": "clf-0165",
     "domain": 3,
     "task": "3.1",
     "type": "single",
@@ -5306,7 +4700,7 @@
     ]
   },
   {
-    "id": "clf-0187",
+    "id": "clf-0166",
     "domain": 3,
     "task": "3.1",
     "type": "single",
@@ -5335,7 +4729,7 @@
     ]
   },
   {
-    "id": "clf-0188",
+    "id": "clf-0167",
     "domain": 3,
     "task": "3.1",
     "type": "single",
@@ -5363,7 +4757,7 @@
     ]
   },
   {
-    "id": "clf-0189",
+    "id": "clf-0168",
     "domain": 3,
     "task": "3.1",
     "type": "single",
@@ -5389,7 +4783,7 @@
     ]
   },
   {
-    "id": "clf-0190",
+    "id": "clf-0169",
     "domain": 3,
     "task": "3.1",
     "type": "single",
@@ -5418,7 +4812,7 @@
     ]
   },
   {
-    "id": "clf-0191",
+    "id": "clf-0170",
     "domain": 3,
     "task": "3.1",
     "type": "multi",
@@ -5449,7 +4843,7 @@
     ]
   },
   {
-    "id": "clf-0192",
+    "id": "clf-0171",
     "domain": 3,
     "task": "3.1",
     "type": "single",
@@ -5478,7 +4872,7 @@
     ]
   },
   {
-    "id": "clf-0193",
+    "id": "clf-0172",
     "domain": 3,
     "task": "3.1",
     "type": "single",
@@ -5506,7 +4900,7 @@
     ]
   },
   {
-    "id": "clf-0194",
+    "id": "clf-0173",
     "domain": 3,
     "task": "3.1",
     "type": "single",
@@ -5534,7 +4928,7 @@
     ]
   },
   {
-    "id": "clf-0195",
+    "id": "clf-0174",
     "domain": 3,
     "task": "3.1",
     "type": "single",
@@ -5563,7 +4957,7 @@
     ]
   },
   {
-    "id": "clf-0196",
+    "id": "clf-0175",
     "domain": 3,
     "task": "3.1",
     "type": "multi",
@@ -5592,7 +4986,7 @@
     ]
   },
   {
-    "id": "clf-0197",
+    "id": "clf-0176",
     "domain": 3,
     "task": "3.1",
     "type": "single",
@@ -5619,66 +5013,7 @@
     ]
   },
   {
-    "id": "clf-0198",
-    "domain": 3,
-    "task": "3.1",
-    "type": "single",
-    "pick": 1,
-    "stem": "An online store plans to use Amazon EC2 Auto Scaling to launch and terminate EC2 instances as CPU utilization changes.\nWhich AWS service or feature can trigger the Auto Scaling action to make this happen?",
-    "options": {
-      "A": "Amazon CloudWatch alarm",
-      "B": "Amazon Simple Notification Service (Amazon SNS)",
-      "C": "Amazon Simple Queue Service (Amazon SQS)",
-      "D": "AWS Systems Manager"
-    },
-    "answer": [
-      "A"
-    ],
-    "clues": [
-      "as CPU utilization changes",
-      "trigger the Auto Scaling action"
-    ],
-    "explain": "A CloudWatch alarm watches a metric such as average CPU utilization. When the metric crosses its threshold, the alarm invokes the Auto Scaling policy, which adds or removes instances.",
-    "trap": "Amazon SNS can send a notification when an alarm fires, but it does not start the scaling action. SQS is a message queue, and Systems Manager manages instances rather than driving scaling policies.",
-    "learn": "https://docs.aws.amazon.com/autoscaling/ec2/userguide/ec2-auto-scaling-cloudwatch-monitoring.html",
-    "origin": "community",
-    "tags": [
-      "cloudwatch",
-      "auto-scaling",
-      "ec2"
-    ]
-  },
-  {
-    "id": "clf-0199",
-    "domain": 3,
-    "task": "3.1",
-    "type": "single",
-    "pick": 1,
-    "stem": "A development team needs an AWS service that automates the continuous delivery and deployment of its code.\nWhich AWS service should the team use?",
-    "options": {
-      "A": "AWS CodeArtifact",
-      "B": "AWS CodePipeline",
-      "C": "AWS AppSync",
-      "D": "AWS CloudShell"
-    },
-    "answer": [
-      "B"
-    ],
-    "clues": [
-      "continuous delivery and deployment"
-    ],
-    "explain": "AWS CodePipeline is a continuous delivery service. It models the source, build, test and deploy stages of a release and moves each code change through them automatically.",
-    "trap": "CodeArtifact stores software packages, CloudShell is a browser-based command line, and AppSync builds GraphQL APIs; none of them orchestrates a release pipeline.",
-    "learn": "https://docs.aws.amazon.com/codepipeline/latest/userguide/welcome.html",
-    "origin": "community",
-    "tags": [
-      "codepipeline",
-      "ci-cd",
-      "developer-tools"
-    ]
-  },
-  {
-    "id": "clf-0200",
+    "id": "clf-0177",
     "domain": 3,
     "task": "3.2",
     "type": "single",
@@ -5705,7 +5040,7 @@
     ]
   },
   {
-    "id": "clf-0201",
+    "id": "clf-0178",
     "domain": 3,
     "task": "3.2",
     "type": "single",
@@ -5734,7 +5069,7 @@
     ]
   },
   {
-    "id": "clf-0202",
+    "id": "clf-0179",
     "domain": 3,
     "task": "3.2",
     "type": "single",
@@ -5762,7 +5097,7 @@
     ]
   },
   {
-    "id": "clf-0203",
+    "id": "clf-0180",
     "domain": 3,
     "task": "3.2",
     "type": "single",
@@ -5791,7 +5126,7 @@
     ]
   },
   {
-    "id": "clf-0204",
+    "id": "clf-0181",
     "domain": 3,
     "task": "3.2",
     "type": "single",
@@ -5818,7 +5153,7 @@
     ]
   },
   {
-    "id": "clf-0205",
+    "id": "clf-0182",
     "domain": 3,
     "task": "3.2",
     "type": "multi",
@@ -5850,7 +5185,7 @@
     ]
   },
   {
-    "id": "clf-0206",
+    "id": "clf-0183",
     "domain": 3,
     "task": "3.2",
     "type": "single",
@@ -5878,7 +5213,7 @@
     ]
   },
   {
-    "id": "clf-0207",
+    "id": "clf-0184",
     "domain": 3,
     "task": "3.2",
     "type": "single",
@@ -5907,7 +5242,7 @@
     ]
   },
   {
-    "id": "clf-0208",
+    "id": "clf-0185",
     "domain": 3,
     "task": "3.2",
     "type": "single",
@@ -5936,7 +5271,7 @@
     ]
   },
   {
-    "id": "clf-0209",
+    "id": "clf-0186",
     "domain": 3,
     "task": "3.2",
     "type": "single",
@@ -5966,7 +5301,7 @@
     ]
   },
   {
-    "id": "clf-0210",
+    "id": "clf-0187",
     "domain": 3,
     "task": "3.2",
     "type": "single",
@@ -5994,7 +5329,7 @@
     ]
   },
   {
-    "id": "clf-0211",
+    "id": "clf-0188",
     "domain": 3,
     "task": "3.2",
     "type": "multi",
@@ -6025,7 +5360,7 @@
     ]
   },
   {
-    "id": "clf-0212",
+    "id": "clf-0189",
     "domain": 3,
     "task": "3.2",
     "type": "single",
@@ -6055,7 +5390,7 @@
     ]
   },
   {
-    "id": "clf-0213",
+    "id": "clf-0190",
     "domain": 3,
     "task": "3.2",
     "type": "multi",
@@ -6086,37 +5421,7 @@
     ]
   },
   {
-    "id": "clf-0214",
-    "domain": 3,
-    "task": "3.2",
-    "type": "single",
-    "pick": 1,
-    "stem": "A company plans to run an application across several Availability Zones within one AWS Region.\nWhat benefit does this design give the company?",
-    "options": {
-      "A": "A resilient and highly available architecture",
-      "B": "The option to turn off an Availability Zone when demand is low",
-      "C": "Lower total data storage costs",
-      "D": "Faster connections for customers around the world"
-    },
-    "answer": [
-      "A"
-    ],
-    "clues": [
-      "several Availability Zones",
-      "within one AWS Region"
-    ],
-    "explain": "Availability Zones are isolated from each other's failures. Spreading the application across several of them keeps it running if one zone has a problem, which gives resilience and high availability.",
-    "trap": "Multiple AZs in one Region do not cut latency for global users; that needs edge locations or more Regions. They also do not lower storage costs, and customers cannot shut down an AZ.",
-    "learn": "https://aws.amazon.com/about-aws/global-infrastructure/regions_az/",
-    "origin": "community",
-    "tags": [
-      "availability-zones",
-      "high-availability",
-      "resilience"
-    ]
-  },
-  {
-    "id": "clf-0215",
+    "id": "clf-0191",
     "domain": 3,
     "task": "3.3",
     "type": "single",
@@ -6145,7 +5450,7 @@
     ]
   },
   {
-    "id": "clf-0216",
+    "id": "clf-0192",
     "domain": 3,
     "task": "3.3",
     "type": "single",
@@ -6173,7 +5478,7 @@
     ]
   },
   {
-    "id": "clf-0217",
+    "id": "clf-0193",
     "domain": 3,
     "task": "3.3",
     "type": "single",
@@ -6200,7 +5505,7 @@
     ]
   },
   {
-    "id": "clf-0218",
+    "id": "clf-0194",
     "domain": 3,
     "task": "3.3",
     "type": "single",
@@ -6228,7 +5533,7 @@
     ]
   },
   {
-    "id": "clf-0219",
+    "id": "clf-0195",
     "domain": 3,
     "task": "3.3",
     "type": "single",
@@ -6256,7 +5561,7 @@
     ]
   },
   {
-    "id": "clf-0220",
+    "id": "clf-0196",
     "domain": 3,
     "task": "3.3",
     "type": "single",
@@ -6284,7 +5589,7 @@
     ]
   },
   {
-    "id": "clf-0221",
+    "id": "clf-0197",
     "domain": 3,
     "task": "3.3",
     "type": "single",
@@ -6312,7 +5617,7 @@
     ]
   },
   {
-    "id": "clf-0222",
+    "id": "clf-0198",
     "domain": 3,
     "task": "3.3",
     "type": "multi",
@@ -6342,7 +5647,7 @@
     ]
   },
   {
-    "id": "clf-0223",
+    "id": "clf-0199",
     "domain": 3,
     "task": "3.3",
     "type": "single",
@@ -6371,7 +5676,7 @@
     ]
   },
   {
-    "id": "clf-0224",
+    "id": "clf-0200",
     "domain": 3,
     "task": "3.3",
     "type": "single",
@@ -6399,7 +5704,7 @@
     ]
   },
   {
-    "id": "clf-0225",
+    "id": "clf-0201",
     "domain": 3,
     "task": "3.3",
     "type": "single",
@@ -6428,7 +5733,7 @@
     ]
   },
   {
-    "id": "clf-0226",
+    "id": "clf-0202",
     "domain": 3,
     "task": "3.3",
     "type": "single",
@@ -6457,7 +5762,7 @@
     ]
   },
   {
-    "id": "clf-0227",
+    "id": "clf-0203",
     "domain": 3,
     "task": "3.3",
     "type": "single",
@@ -6486,7 +5791,7 @@
     ]
   },
   {
-    "id": "clf-0228",
+    "id": "clf-0204",
     "domain": 3,
     "task": "3.3",
     "type": "single",
@@ -6515,65 +5820,7 @@
     ]
   },
   {
-    "id": "clf-0229",
-    "domain": 3,
-    "task": "3.3",
-    "type": "single",
-    "pick": 1,
-    "stem": "A company needs its Amazon EC2 capacity to grow and shrink automatically. Instances should be launched and removed dynamically as the workload changes.\nWhich service or feature meets these requirements?",
-    "options": {
-      "A": "Amazon EC2 Spot Instances",
-      "B": "AWS Snow Family",
-      "C": "Amazon EC2 Auto Scaling",
-      "D": "Amazon DynamoDB"
-    },
-    "answer": [
-      "C"
-    ],
-    "clues": [
-      "grow and shrink automatically",
-      "as the workload changes"
-    ],
-    "explain": "Amazon EC2 Auto Scaling launches or terminates instances based on scaling policies, schedules or metrics, so the number of running instances tracks demand automatically.",
-    "trap": "Spot Instances are a purchasing option for spare capacity, not a mechanism that adds or removes instances. DynamoDB is a database, and the Snow Family moves data physically.",
-    "learn": "https://docs.aws.amazon.com/autoscaling/ec2/userguide/what-is-amazon-ec2-auto-scaling.html",
-    "origin": "community",
-    "tags": [
-      "auto-scaling",
-      "ec2",
-      "elasticity"
-    ]
-  },
-  {
-    "id": "clf-0230",
-    "domain": 3,
-    "task": "3.3",
-    "type": "single",
-    "pick": 1,
-    "stem": "A company wants its application to run on a serverless compute service.\nWhich AWS service should the company choose?",
-    "options": {
-      "A": "AWS CloudFormation",
-      "B": "AWS Elastic Beanstalk",
-      "C": "Elastic Load Balancing",
-      "D": "AWS Lambda"
-    },
-    "answer": [
-      "D"
-    ],
-    "clues": [
-      "serverless compute service"
-    ],
-    "explain": "AWS Lambda runs code in response to events without any servers for the customer to provision or manage. It scales automatically and charges only for the compute time used.",
-    "trap": "Elastic Beanstalk automates deployment but still launches EC2 instances behind the scenes. CloudFormation provisions infrastructure from templates, and Elastic Load Balancing only distributes traffic.",
-    "learn": "https://docs.aws.amazon.com/lambda/latest/dg/welcome.html",
-    "origin": "community",
-    "tags": [
-      "lambda",
-      "serverless"
-    ]
-  },
-  {
-    "id": "clf-0231",
+    "id": "clf-0205",
     "domain": 3,
     "task": "3.4",
     "type": "single",
@@ -6601,7 +5848,7 @@
     ]
   },
   {
-    "id": "clf-0232",
+    "id": "clf-0206",
     "domain": 3,
     "task": "3.4",
     "type": "single",
@@ -6630,7 +5877,7 @@
     ]
   },
   {
-    "id": "clf-0233",
+    "id": "clf-0207",
     "domain": 3,
     "task": "3.4",
     "type": "single",
@@ -6659,7 +5906,7 @@
     ]
   },
   {
-    "id": "clf-0234",
+    "id": "clf-0208",
     "domain": 3,
     "task": "3.4",
     "type": "single",
@@ -6687,7 +5934,7 @@
     ]
   },
   {
-    "id": "clf-0235",
+    "id": "clf-0209",
     "domain": 3,
     "task": "3.4",
     "type": "single",
@@ -6716,7 +5963,7 @@
     ]
   },
   {
-    "id": "clf-0236",
+    "id": "clf-0210",
     "domain": 3,
     "task": "3.4",
     "type": "multi",
@@ -6747,7 +5994,7 @@
     ]
   },
   {
-    "id": "clf-0237",
+    "id": "clf-0211",
     "domain": 3,
     "task": "3.4",
     "type": "single",
@@ -6776,7 +6023,7 @@
     ]
   },
   {
-    "id": "clf-0238",
+    "id": "clf-0212",
     "domain": 3,
     "task": "3.4",
     "type": "single",
@@ -6805,7 +6052,7 @@
     ]
   },
   {
-    "id": "clf-0239",
+    "id": "clf-0213",
     "domain": 3,
     "task": "3.4",
     "type": "single",
@@ -6834,7 +6081,7 @@
     ]
   },
   {
-    "id": "clf-0240",
+    "id": "clf-0214",
     "domain": 3,
     "task": "3.4",
     "type": "multi",
@@ -6865,7 +6112,7 @@
     ]
   },
   {
-    "id": "clf-0241",
+    "id": "clf-0215",
     "domain": 3,
     "task": "3.4",
     "type": "single",
@@ -6893,7 +6140,7 @@
     ]
   },
   {
-    "id": "clf-0242",
+    "id": "clf-0216",
     "domain": 3,
     "task": "3.4",
     "type": "single",
@@ -6922,7 +6169,7 @@
     ]
   },
   {
-    "id": "clf-0243",
+    "id": "clf-0217",
     "domain": 3,
     "task": "3.4",
     "type": "multi",
@@ -6952,7 +6199,7 @@
     ]
   },
   {
-    "id": "clf-0244",
+    "id": "clf-0218",
     "domain": 3,
     "task": "3.4",
     "type": "single",
@@ -6982,37 +6229,7 @@
     ]
   },
   {
-    "id": "clf-0245",
-    "domain": 3,
-    "task": "3.4",
-    "type": "single",
-    "pick": 1,
-    "stem": "A company runs its MySQL database on one Amazon EC2 instance. The database now needs to stay available if an outage occurs.\nWhich approach meets this requirement?",
-    "options": {
-      "A": "Set up EC2 Auto Recovery to relocate the instance to a different Availability Zone.",
-      "B": "Turn on termination protection for the EC2 instance to prevent outages.",
-      "C": "Place an Application Load Balancer in front of the EC2 instance.",
-      "D": "Move the database to Amazon RDS and turn on Multi-AZ."
-    },
-    "answer": [
-      "D"
-    ],
-    "clues": [
-      "one Amazon EC2 instance",
-      "stay available if an outage occurs"
-    ],
-    "explain": "Amazon RDS Multi-AZ keeps a synchronized standby in a second Availability Zone and fails over to it automatically if the primary has a problem, giving the database much higher availability.",
-    "trap": "EC2 Auto Recovery restores an impaired instance within the same Availability Zone; it does not move it elsewhere. A load balancer in front of a single instance adds no redundancy.",
-    "learn": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.MultiAZ.html",
-    "origin": "community",
-    "tags": [
-      "rds",
-      "multi-az",
-      "high-availability"
-    ]
-  },
-  {
-    "id": "clf-0246",
+    "id": "clf-0219",
     "domain": 3,
     "task": "3.5",
     "type": "single",
@@ -7040,7 +6257,7 @@
     ]
   },
   {
-    "id": "clf-0247",
+    "id": "clf-0220",
     "domain": 3,
     "task": "3.5",
     "type": "single",
@@ -7067,7 +6284,7 @@
     ]
   },
   {
-    "id": "clf-0248",
+    "id": "clf-0221",
     "domain": 3,
     "task": "3.5",
     "type": "single",
@@ -7096,7 +6313,7 @@
     ]
   },
   {
-    "id": "clf-0249",
+    "id": "clf-0222",
     "domain": 3,
     "task": "3.5",
     "type": "single",
@@ -7125,7 +6342,7 @@
     ]
   },
   {
-    "id": "clf-0250",
+    "id": "clf-0223",
     "domain": 3,
     "task": "3.5",
     "type": "single",
@@ -7154,7 +6371,7 @@
     ]
   },
   {
-    "id": "clf-0251",
+    "id": "clf-0224",
     "domain": 3,
     "task": "3.5",
     "type": "multi",
@@ -7184,7 +6401,7 @@
     ]
   },
   {
-    "id": "clf-0252",
+    "id": "clf-0225",
     "domain": 3,
     "task": "3.5",
     "type": "single",
@@ -7212,7 +6429,7 @@
     ]
   },
   {
-    "id": "clf-0253",
+    "id": "clf-0226",
     "domain": 3,
     "task": "3.5",
     "type": "single",
@@ -7241,7 +6458,7 @@
     ]
   },
   {
-    "id": "clf-0254",
+    "id": "clf-0227",
     "domain": 3,
     "task": "3.5",
     "type": "single",
@@ -7269,7 +6486,7 @@
     ]
   },
   {
-    "id": "clf-0255",
+    "id": "clf-0228",
     "domain": 3,
     "task": "3.5",
     "type": "single",
@@ -7298,7 +6515,7 @@
     ]
   },
   {
-    "id": "clf-0256",
+    "id": "clf-0229",
     "domain": 3,
     "task": "3.5",
     "type": "multi",
@@ -7328,7 +6545,7 @@
     ]
   },
   {
-    "id": "clf-0257",
+    "id": "clf-0230",
     "domain": 3,
     "task": "3.5",
     "type": "single",
@@ -7357,7 +6574,7 @@
     ]
   },
   {
-    "id": "clf-0258",
+    "id": "clf-0231",
     "domain": 3,
     "task": "3.5",
     "type": "single",
@@ -7384,7 +6601,7 @@
     ]
   },
   {
-    "id": "clf-0259",
+    "id": "clf-0232",
     "domain": 3,
     "task": "3.5",
     "type": "multi",
@@ -7414,65 +6631,7 @@
     ]
   },
   {
-    "id": "clf-0260",
-    "domain": 3,
-    "task": "3.5",
-    "type": "single",
-    "pick": 1,
-    "stem": "An online retailer has launched a new web application on a group of Amazon EC2 instances. It needs incoming HTTP requests spread evenly across every instance that is running.\nWhich AWS service or resource meets this requirement?",
-    "options": {
-      "A": "Network Load Balancer",
-      "B": "Application Load Balancer",
-      "C": "Amazon EC2 Auto Scaling",
-      "D": "Gateway Load Balancer"
-    },
-    "answer": [
-      "B"
-    ],
-    "clues": [
-      "incoming HTTP requests spread evenly",
-      "across every instance"
-    ],
-    "explain": "An Application Load Balancer operates at layer 7 and routes HTTP and HTTPS requests across registered targets such as EC2 instances, spreading the load evenly between them.",
-    "trap": "Network Load Balancer works at layer 4 for TCP and UDP traffic, Gateway Load Balancer fronts third-party network appliances, and Auto Scaling changes the instance count without distributing requests.",
-    "learn": "https://docs.aws.amazon.com/elasticloadbalancing/latest/application/introduction.html",
-    "origin": "community",
-    "tags": [
-      "elb",
-      "application-load-balancer",
-      "ec2"
-    ]
-  },
-  {
-    "id": "clf-0261",
-    "domain": 3,
-    "task": "3.5",
-    "type": "single",
-    "pick": 1,
-    "stem": "A company wants its own private, logically isolated portion of the AWS Cloud in which to launch resources.\nWhich AWS service or feature provides this?",
-    "options": {
-      "A": "Amazon Virtual Private Cloud (Amazon VPC)",
-      "B": "Availability Zones",
-      "C": "AWS Regions",
-      "D": "AWS VPN"
-    },
-    "answer": [
-      "A"
-    ],
-    "clues": [
-      "logically isolated portion of the AWS Cloud"
-    ],
-    "explain": "Amazon VPC gives a customer a logically isolated virtual network in the AWS Cloud. The company controls its IP address ranges, subnets, route tables and gateways.",
-    "trap": "AWS VPN creates encrypted connections into a network but does not create the isolated network itself. Regions and Availability Zones are physical locations shared by all customers.",
-    "learn": "https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html",
-    "origin": "community",
-    "tags": [
-      "vpc",
-      "networking"
-    ]
-  },
-  {
-    "id": "clf-0262",
+    "id": "clf-0233",
     "domain": 3,
     "task": "3.6",
     "type": "single",
@@ -7502,7 +6661,7 @@
     ]
   },
   {
-    "id": "clf-0263",
+    "id": "clf-0234",
     "domain": 3,
     "task": "3.6",
     "type": "single",
@@ -7531,7 +6690,7 @@
     ]
   },
   {
-    "id": "clf-0264",
+    "id": "clf-0235",
     "domain": 3,
     "task": "3.6",
     "type": "single",
@@ -7559,7 +6718,7 @@
     ]
   },
   {
-    "id": "clf-0265",
+    "id": "clf-0236",
     "domain": 3,
     "task": "3.6",
     "type": "single",
@@ -7586,7 +6745,7 @@
     ]
   },
   {
-    "id": "clf-0266",
+    "id": "clf-0237",
     "domain": 3,
     "task": "3.6",
     "type": "single",
@@ -7615,7 +6774,7 @@
     ]
   },
   {
-    "id": "clf-0267",
+    "id": "clf-0238",
     "domain": 3,
     "task": "3.6",
     "type": "single",
@@ -7645,7 +6804,7 @@
     ]
   },
   {
-    "id": "clf-0268",
+    "id": "clf-0239",
     "domain": 3,
     "task": "3.6",
     "type": "single",
@@ -7675,7 +6834,7 @@
     ]
   },
   {
-    "id": "clf-0269",
+    "id": "clf-0240",
     "domain": 3,
     "task": "3.6",
     "type": "single",
@@ -7704,7 +6863,7 @@
     ]
   },
   {
-    "id": "clf-0270",
+    "id": "clf-0241",
     "domain": 3,
     "task": "3.6",
     "type": "single",
@@ -7734,7 +6893,7 @@
     ]
   },
   {
-    "id": "clf-0271",
+    "id": "clf-0242",
     "domain": 3,
     "task": "3.6",
     "type": "single",
@@ -7763,7 +6922,7 @@
     ]
   },
   {
-    "id": "clf-0272",
+    "id": "clf-0243",
     "domain": 3,
     "task": "3.6",
     "type": "single",
@@ -7791,7 +6950,7 @@
     ]
   },
   {
-    "id": "clf-0273",
+    "id": "clf-0244",
     "domain": 3,
     "task": "3.6",
     "type": "single",
@@ -7819,7 +6978,7 @@
     ]
   },
   {
-    "id": "clf-0274",
+    "id": "clf-0245",
     "domain": 3,
     "task": "3.6",
     "type": "single",
@@ -7849,36 +7008,7 @@
     ]
   },
   {
-    "id": "clf-0275",
-    "domain": 3,
-    "task": "3.6",
-    "type": "single",
-    "pick": 1,
-    "stem": "A company wants to publish a static website by using AWS.\nWhich solution meets this requirement with the LEAST operational overhead?",
-    "options": {
-      "A": "Run the website on Amazon EC2 instances.",
-      "B": "Serve the website from Amazon S3.",
-      "C": "Launch the website on Amazon Lightsail.",
-      "D": "Deploy the website to AWS Elastic Beanstalk."
-    },
-    "answer": [
-      "B"
-    ],
-    "clues": [
-      "static website",
-      "LEAST operational overhead"
-    ],
-    "explain": "Amazon S3 static website hosting serves HTML, CSS, images and scripts directly from a bucket. There are no servers to patch or scale, so the operational effort is minimal.",
-    "trap": "Lightsail and Elastic Beanstalk simplify setup but still run servers that need care, and EC2 requires the most administration of all.",
-    "learn": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/WebsiteHosting.html",
-    "origin": "community",
-    "tags": [
-      "s3",
-      "static-website"
-    ]
-  },
-  {
-    "id": "clf-0276",
+    "id": "clf-0246",
     "domain": 3,
     "task": "3.7",
     "type": "multi",
@@ -7908,7 +7038,7 @@
     ]
   },
   {
-    "id": "clf-0277",
+    "id": "clf-0247",
     "domain": 3,
     "task": "3.7",
     "type": "single",
@@ -7938,7 +7068,7 @@
     ]
   },
   {
-    "id": "clf-0278",
+    "id": "clf-0248",
     "domain": 3,
     "task": "3.7",
     "type": "single",
@@ -7965,7 +7095,7 @@
     ]
   },
   {
-    "id": "clf-0279",
+    "id": "clf-0249",
     "domain": 3,
     "task": "3.7",
     "type": "single",
@@ -7993,7 +7123,7 @@
     ]
   },
   {
-    "id": "clf-0280",
+    "id": "clf-0250",
     "domain": 3,
     "task": "3.7",
     "type": "single",
@@ -8020,7 +7150,7 @@
     ]
   },
   {
-    "id": "clf-0281",
+    "id": "clf-0251",
     "domain": 3,
     "task": "3.7",
     "type": "single",
@@ -8047,7 +7177,7 @@
     ]
   },
   {
-    "id": "clf-0282",
+    "id": "clf-0252",
     "domain": 3,
     "task": "3.7",
     "type": "single",
@@ -8076,7 +7206,7 @@
     ]
   },
   {
-    "id": "clf-0283",
+    "id": "clf-0253",
     "domain": 3,
     "task": "3.7",
     "type": "single",
@@ -8104,7 +7234,7 @@
     ]
   },
   {
-    "id": "clf-0284",
+    "id": "clf-0254",
     "domain": 3,
     "task": "3.7",
     "type": "single",
@@ -8131,7 +7261,7 @@
     ]
   },
   {
-    "id": "clf-0285",
+    "id": "clf-0255",
     "domain": 3,
     "task": "3.7",
     "type": "single",
@@ -8159,7 +7289,7 @@
     ]
   },
   {
-    "id": "clf-0286",
+    "id": "clf-0256",
     "domain": 3,
     "task": "3.7",
     "type": "single",
@@ -8188,7 +7318,7 @@
     ]
   },
   {
-    "id": "clf-0287",
+    "id": "clf-0257",
     "domain": 3,
     "task": "3.7",
     "type": "single",
@@ -8216,7 +7346,7 @@
     ]
   },
   {
-    "id": "clf-0288",
+    "id": "clf-0258",
     "domain": 3,
     "task": "3.8",
     "type": "single",
@@ -8243,7 +7373,7 @@
     ]
   },
   {
-    "id": "clf-0289",
+    "id": "clf-0259",
     "domain": 3,
     "task": "3.8",
     "type": "single",
@@ -8270,7 +7400,7 @@
     ]
   },
   {
-    "id": "clf-0290",
+    "id": "clf-0260",
     "domain": 3,
     "task": "3.8",
     "type": "single",
@@ -8297,7 +7427,7 @@
     ]
   },
   {
-    "id": "clf-0291",
+    "id": "clf-0261",
     "domain": 3,
     "task": "3.8",
     "type": "single",
@@ -8325,7 +7455,7 @@
     ]
   },
   {
-    "id": "clf-0292",
+    "id": "clf-0262",
     "domain": 3,
     "task": "3.8",
     "type": "single",
@@ -8353,7 +7483,7 @@
     ]
   },
   {
-    "id": "clf-0293",
+    "id": "clf-0263",
     "domain": 3,
     "task": "3.8",
     "type": "single",
@@ -8381,7 +7511,7 @@
     ]
   },
   {
-    "id": "clf-0294",
+    "id": "clf-0264",
     "domain": 3,
     "task": "3.8",
     "type": "single",
@@ -8410,7 +7540,7 @@
     ]
   },
   {
-    "id": "clf-0295",
+    "id": "clf-0265",
     "domain": 4,
     "task": "4.1",
     "type": "single",
@@ -8440,7 +7570,7 @@
     ]
   },
   {
-    "id": "clf-0296",
+    "id": "clf-0266",
     "domain": 4,
     "task": "4.1",
     "type": "single",
@@ -8470,7 +7600,7 @@
     ]
   },
   {
-    "id": "clf-0297",
+    "id": "clf-0267",
     "domain": 4,
     "task": "4.1",
     "type": "single",
@@ -8500,7 +7630,7 @@
     ]
   },
   {
-    "id": "clf-0298",
+    "id": "clf-0268",
     "domain": 4,
     "task": "4.1",
     "type": "single",
@@ -8528,7 +7658,7 @@
     ]
   },
   {
-    "id": "clf-0299",
+    "id": "clf-0269",
     "domain": 4,
     "task": "4.1",
     "type": "multi",
@@ -8561,7 +7691,7 @@
     ]
   },
   {
-    "id": "clf-0300",
+    "id": "clf-0270",
     "domain": 4,
     "task": "4.1",
     "type": "single",
@@ -8590,7 +7720,7 @@
     ]
   },
   {
-    "id": "clf-0301",
+    "id": "clf-0271",
     "domain": 4,
     "task": "4.1",
     "type": "single",
@@ -8620,7 +7750,7 @@
     ]
   },
   {
-    "id": "clf-0302",
+    "id": "clf-0272",
     "domain": 4,
     "task": "4.1",
     "type": "single",
@@ -8651,7 +7781,120 @@
     ]
   },
   {
-    "id": "clf-0303",
+    "id": "clf-0273",
+    "domain": 4,
+    "task": "4.1",
+    "type": "single",
+    "pick": 1,
+    "stem": "A company runs an application on Amazon EC2 instances that cannot be interrupted. The application steadily works through a backlog of files in an Amazon Simple Queue Service (Amazon SQS) queue, and this load is expected to keep growing for several years. Which EC2 purchasing model is MOST cost-effective?",
+    "options": {
+      "A": "On-Demand Instances",
+      "B": "Spot Instances",
+      "C": "Dedicated Hosts",
+      "D": "Savings Plans"
+    },
+    "answer": [
+      "D"
+    ],
+    "clues": [
+      "cannot be interrupted",
+      "keep growing for several years"
+    ],
+    "explain": "A one- or three-year Savings Plans commitment gives large discounts for steady, long-running usage and stays flexible as usage grows.",
+    "trap": "Spot Instances can be interrupted, On-Demand costs more for constant use, and Dedicated Hosts address licensing or compliance rather than lowest cost.",
+    "learn": "https://docs.aws.amazon.com/savingsplans/latest/userguide/what-is-savings-plans.html",
+    "origin": "community",
+    "tags": [
+      "savings-plans",
+      "ec2-pricing"
+    ]
+  },
+  {
+    "id": "clf-0274",
+    "domain": 4,
+    "task": "4.1",
+    "type": "single",
+    "pick": 1,
+    "stem": "A company running on AWS needs to move 2 TB of data. Which kind of transfer would cost the company nothing?",
+    "options": {
+      "A": "Outbound data transfer to the internet",
+      "B": "Inbound data transfer from the internet",
+      "C": "Data transfer between AWS Regions",
+      "D": "Data transfer between Availability Zones"
+    },
+    "answer": [
+      "B"
+    ],
+    "clues": [
+      "cost the company nothing"
+    ],
+    "explain": "AWS does not charge for data transferred into AWS from the internet.",
+    "trap": "Outbound internet transfer, cross-Region transfer, and transfer between Availability Zones are all billed.",
+    "learn": "https://aws.amazon.com/blogs/architecture/overview-of-data-transfer-costs-for-common-architectures/",
+    "origin": "community",
+    "tags": [
+      "data-transfer",
+      "pricing"
+    ]
+  },
+  {
+    "id": "clf-0275",
+    "domain": 4,
+    "task": "4.1",
+    "type": "single",
+    "pick": 1,
+    "stem": "A customer runs an On-Demand Amazon Linux EC2 instance for 3 hours, 5 minutes and 6 seconds. For how long will the customer be billed?",
+    "options": {
+      "A": "3 hours, 5 minutes, and 6 seconds",
+      "B": "3 hours, 6 minutes",
+      "C": "4 hours",
+      "D": "3 hours, 5 minutes"
+    },
+    "answer": [
+      "A"
+    ],
+    "clues": [
+      "On-Demand Amazon Linux EC2 instance"
+    ],
+    "explain": "On-Demand Linux instances are billed per second, with a 60-second minimum, so the exact runtime is charged.",
+    "trap": "Rounding to the minute or the hour reflects older hourly billing, which no longer applies to Linux instances.",
+    "learn": "https://aws.amazon.com/ec2/pricing/on-demand/",
+    "origin": "community",
+    "tags": [
+      "ec2-pricing",
+      "per-second-billing"
+    ]
+  },
+  {
+    "id": "clf-0276",
+    "domain": 4,
+    "task": "4.1",
+    "type": "single",
+    "pick": 1,
+    "stem": "A company is moving to AWS and will run experimental workloads for 3 to 6 months. Which pricing model meets these requirements?",
+    "options": {
+      "A": "Dedicated Hosts",
+      "B": "On-Demand Instances",
+      "C": "Savings Plans with a 3-year term",
+      "D": "Reserved Instances"
+    },
+    "answer": [
+      "B"
+    ],
+    "clues": [
+      "experimental workloads for 3 to 6 months"
+    ],
+    "explain": "On-Demand has no commitment, which suits short-lived experimental workloads of uncertain duration.",
+    "trap": "Savings Plans and Reserved Instances require one- or three-year commitments, and Dedicated Hosts add cost for isolation that is not needed.",
+    "learn": "https://aws.amazon.com/ec2/pricing/on-demand/",
+    "origin": "community",
+    "tags": [
+      "on-demand",
+      "ec2-pricing"
+    ]
+  },
+  {
+    "id": "clf-0277",
     "domain": 4,
     "task": "4.2",
     "type": "multi",
@@ -8682,7 +7925,7 @@
     ]
   },
   {
-    "id": "clf-0304",
+    "id": "clf-0278",
     "domain": 4,
     "task": "4.2",
     "type": "multi",
@@ -8713,7 +7956,7 @@
     ]
   },
   {
-    "id": "clf-0305",
+    "id": "clf-0279",
     "domain": 4,
     "task": "4.2",
     "type": "single",
@@ -8742,7 +7985,7 @@
     ]
   },
   {
-    "id": "clf-0306",
+    "id": "clf-0280",
     "domain": 4,
     "task": "4.2",
     "type": "multi",
@@ -8774,7 +8017,7 @@
     ]
   },
   {
-    "id": "clf-0307",
+    "id": "clf-0281",
     "domain": 4,
     "task": "4.2",
     "type": "multi",
@@ -8805,7 +8048,7 @@
     ]
   },
   {
-    "id": "clf-0308",
+    "id": "clf-0282",
     "domain": 4,
     "task": "4.2",
     "type": "single",
@@ -8834,7 +8077,7 @@
     ]
   },
   {
-    "id": "clf-0309",
+    "id": "clf-0283",
     "domain": 4,
     "task": "4.2",
     "type": "single",
@@ -8863,7 +8106,7 @@
     ]
   },
   {
-    "id": "clf-0310",
+    "id": "clf-0284",
     "domain": 4,
     "task": "4.2",
     "type": "multi",
@@ -8895,7 +8138,122 @@
     ]
   },
   {
-    "id": "clf-0311",
+    "id": "clf-0285",
+    "domain": 4,
+    "task": "4.2",
+    "type": "single",
+    "pick": 1,
+    "stem": "A company wants to build weekly Amazon QuickSight dashboards from its billing data. Which AWS feature or tool should it use?",
+    "options": {
+      "A": "AWS Budgets",
+      "B": "AWS Cost Explorer",
+      "C": "AWS Cost and Usage Report",
+      "D": "AWS Cost Anomaly Detection"
+    },
+    "answer": [
+      "C"
+    ],
+    "clues": [
+      "QuickSight dashboards",
+      "billing data"
+    ],
+    "explain": "The AWS Cost and Usage Report delivers detailed billing data to S3 on a schedule, which can feed QuickSight dashboards.",
+    "trap": "Budgets and Anomaly Detection send alerts, and Cost Explorer has its own console visualizations rather than a dataset to feed QuickSight.",
+    "learn": "https://docs.aws.amazon.com/cur/latest/userguide/what-is-cur.html",
+    "origin": "community",
+    "tags": [
+      "cur",
+      "quicksight"
+    ]
+  },
+  {
+    "id": "clf-0286",
+    "domain": 4,
+    "task": "4.2",
+    "type": "single",
+    "pick": 1,
+    "stem": "A company will run several workloads on AWS, each belonging to a different business unit. It wants to keep costs separate and track them per unit with the LEAST operational overhead. Which solution meets these requirements?",
+    "options": {
+      "A": "Use the AWS Billing console to assign owners to resources and track their costs.",
+      "B": "Record each unit's costs in an Amazon DynamoDB table.",
+      "C": "Keep a spreadsheet of resource owners and the cost of each resource.",
+      "D": "Use AWS Organizations and create a separate account for each business unit."
+    },
+    "answer": [
+      "D"
+    ],
+    "clues": [
+      "keep costs separate",
+      "LEAST operational overhead"
+    ],
+    "explain": "Separate accounts under AWS Organizations isolate each unit's usage, and consolidated billing reports the costs per account automatically.",
+    "trap": "A spreadsheet or DynamoDB table needs manual upkeep, and the Billing console cannot assign owners to individual resources.",
+    "learn": "https://docs.aws.amazon.com/organizations/latest/userguide/orgs_introduction.html",
+    "origin": "community",
+    "tags": [
+      "organizations",
+      "cost-tracking"
+    ]
+  },
+  {
+    "id": "clf-0287",
+    "domain": 4,
+    "task": "4.2",
+    "type": "single",
+    "pick": 1,
+    "stem": "Which cloud concept is shown by using AWS Cost Explorer?",
+    "options": {
+      "A": "Reliability",
+      "B": "Rightsizing",
+      "C": "Resilience",
+      "D": "Modernization"
+    },
+    "answer": [
+      "B"
+    ],
+    "clues": [
+      "AWS Cost Explorer"
+    ],
+    "explain": "Cost Explorer provides rightsizing recommendations by analyzing utilization, so using it illustrates the rightsizing concept.",
+    "trap": "Reliability and resilience are about availability and recovery, and modernization concerns updating applications, not cost-driven resource sizing.",
+    "learn": "https://docs.aws.amazon.com/cost-management/latest/userguide/ce-rightsizing.html",
+    "origin": "community",
+    "tags": [
+      "cost-explorer",
+      "rightsizing"
+    ]
+  },
+  {
+    "id": "clf-0288",
+    "domain": 4,
+    "task": "4.2",
+    "type": "single",
+    "pick": 1,
+    "stem": "A company runs a web application on Amazon EC2 instances that show low utilization. Which AWS service or feature should the company use to rightsize them?",
+    "options": {
+      "A": "AWS Compute Optimizer",
+      "B": "AWS Config",
+      "C": "AWS Budgets",
+      "D": "AWS Cost Anomaly Detection"
+    },
+    "answer": [
+      "A"
+    ],
+    "clues": [
+      "show low utilization",
+      "rightsize them"
+    ],
+    "explain": "AWS Compute Optimizer analyzes utilization metrics and recommends better-sized EC2 instance types.",
+    "trap": "Config tracks configuration changes, Anomaly Detection flags unusual spend, and Budgets sets spending alerts; none recommend instance sizes.",
+    "learn": "https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html",
+    "origin": "community",
+    "tags": [
+      "compute-optimizer",
+      "rightsizing"
+    ]
+  },
+  {
+    "id": "clf-0289",
     "domain": 4,
     "task": "4.3",
     "type": "single",
@@ -8923,7 +8281,7 @@
     ]
   },
   {
-    "id": "clf-0312",
+    "id": "clf-0290",
     "domain": 4,
     "task": "4.3",
     "type": "single",
@@ -8952,7 +8310,7 @@
     ]
   },
   {
-    "id": "clf-0313",
+    "id": "clf-0291",
     "domain": 4,
     "task": "4.3",
     "type": "single",
@@ -8980,7 +8338,7 @@
     ]
   },
   {
-    "id": "clf-0314",
+    "id": "clf-0292",
     "domain": 4,
     "task": "4.3",
     "type": "single",
@@ -9010,7 +8368,7 @@
     ]
   },
   {
-    "id": "clf-0315",
+    "id": "clf-0293",
     "domain": 4,
     "task": "4.3",
     "type": "single",
@@ -9038,7 +8396,7 @@
     ]
   },
   {
-    "id": "clf-0316",
+    "id": "clf-0294",
     "domain": 4,
     "task": "4.3",
     "type": "single",
@@ -9066,7 +8424,7 @@
     ]
   },
   {
-    "id": "clf-0317",
+    "id": "clf-0295",
     "domain": 4,
     "task": "4.3",
     "type": "single",
@@ -9095,7 +8453,7 @@
     ]
   },
   {
-    "id": "clf-0318",
+    "id": "clf-0296",
     "domain": 4,
     "task": "4.3",
     "type": "single",
@@ -9122,6 +8480,123 @@
       "re-post",
       "community",
       "support-resources"
+    ]
+  },
+  {
+    "id": "clf-0297",
+    "domain": 4,
+    "task": "4.3",
+    "type": "single",
+    "pick": 1,
+    "stem": "A new AWS user needs to use API calls to interact with AWS Support. Which AWS Support plan meets this requirement MOST cost-effectively?",
+    "options": {
+      "A": "AWS Developer Support",
+      "B": "AWS Basic Support",
+      "C": "AWS Enterprise Support",
+      "D": "AWS Business Support"
+    },
+    "answer": [
+      "D"
+    ],
+    "clues": [
+      "use API calls to interact with AWS Support",
+      "MOST cost-effectively"
+    ],
+    "explain": "The AWS Support API is included starting with Business Support, which is the lowest-cost plan that offers it.",
+    "trap": "Basic and Developer have no Support API access, and Enterprise provides the capability at a higher price.",
+    "learn": "https://docs.aws.amazon.com/awssupport/latest/user/aws-support-plans.html",
+    "origin": "community",
+    "tags": [
+      "support-plans",
+      "business-support"
+    ]
+  },
+  {
+    "id": "clf-0298",
+    "domain": 4,
+    "task": "4.3",
+    "type": "single",
+    "pick": 1,
+    "stem": "A company runs its production workload on AWS and must pick a Support plan. The company needs 24/7 phone, chat and email access to Cloud Support Engineers for production issues. Which plan meets these requirements at the LOWEST cost?",
+    "options": {
+      "A": "Enterprise",
+      "B": "Developer",
+      "C": "Enterprise On-Ramp",
+      "D": "Business"
+    },
+    "answer": [
+      "D"
+    ],
+    "clues": [
+      "24/7 phone, chat and email access",
+      "LOWEST cost"
+    ],
+    "explain": "Business Support is the lowest-priced plan with 24/7 access to Cloud Support Engineers for production workloads.",
+    "trap": "Developer offers only business-hours email support. Enterprise On-Ramp and Enterprise also meet the need but cost more.",
+    "learn": "https://docs.aws.amazon.com/awssupport/latest/user/aws-support-plans.html",
+    "origin": "community",
+    "tags": [
+      "support-plans",
+      "business-support"
+    ]
+  },
+  {
+    "id": "clf-0299",
+    "domain": 4,
+    "task": "4.3",
+    "type": "multi",
+    "pick": 2,
+    "stem": "A company hosts an application on AWS and wants to confirm that the underlying AWS services and general AWS infrastructure are operating normally. Which TWO tools can provide this information? (Select TWO.)",
+    "options": {
+      "A": "AWS Trusted Advisor",
+      "B": "AWS Systems Manager",
+      "C": "AWS Health Dashboard, service health view",
+      "D": "AWS Health Dashboard, account health view",
+      "E": "AWS Service Catalog"
+    },
+    "answer": [
+      "C",
+      "D"
+    ],
+    "clues": [
+      "underlying AWS services and general AWS infrastructure"
+    ],
+    "explain": "The AWS Health Dashboard shows the overall status of AWS services (service health) and events affecting your own resources (account health).",
+    "trap": "Systems Manager operates resources, Trusted Advisor gives best-practice checks, and Service Catalog manages approved products; none report AWS service status.",
+    "learn": "https://docs.aws.amazon.com/health/latest/ug/what-is-aws-health.html",
+    "origin": "community",
+    "tags": [
+      "health-dashboard"
+    ]
+  },
+  {
+    "id": "clf-0300",
+    "domain": 4,
+    "task": "4.3",
+    "type": "multi",
+    "pick": 2,
+    "stem": "Which benefits can customers get from using AWS Marketplace? (Select TWO.)",
+    "options": {
+      "A": "Fewer legal objections to purchases",
+      "B": "Faster time to do business",
+      "C": "Free use of all services for the first hour",
+      "D": "No license required for any product",
+      "E": "The option to pay with credit cards"
+    },
+    "answer": [
+      "A",
+      "B"
+    ],
+    "clues": [
+      "benefits can customers get",
+      "AWS Marketplace"
+    ],
+    "explain": "Marketplace lets customers find and deploy software quickly, and its standardized terms and procurement process reduce legal friction.",
+    "trap": "Product licensing still applies, paying with a credit card is not a distinguishing Marketplace benefit, and no free first hour exists for all services.",
+    "learn": "https://docs.aws.amazon.com/marketplace/latest/buyerguide/what-is-marketplace.html",
+    "origin": "community",
+    "tags": [
+      "marketplace"
     ]
   }
 ]

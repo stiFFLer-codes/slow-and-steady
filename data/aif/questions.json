@@ -147,6 +147,34 @@
     "task": "1.1",
     "type": "single",
     "pick": 1,
+    "stem": "A company must train an ML model that classifies pictures of different animal species. It already has a large set of labeled images and will not label any more data. Which type of learning should the company use?",
+    "options": {
+      "A": "Supervised learning",
+      "B": "Reinforcement learning",
+      "C": "Unsupervised learning",
+      "D": "Active learning"
+    },
+    "answer": [
+      "A"
+    ],
+    "clues": [
+      "large set of labeled images",
+      "will not label any more data"
+    ],
+    "explain": "Supervised learning trains on labeled examples, which matches a large labeled image dataset for classification.",
+    "trap": "Unsupervised learning ignores labels, reinforcement learning needs reward feedback, and active learning depends on labeling additional data, which the company will not do.",
+    "origin": "community",
+    "tags": [
+      "supervised-learning",
+      "classification"
+    ]
+  },
+  {
+    "id": "aif-0007",
+    "domain": 1,
+    "task": "1.1",
+    "type": "single",
+    "pick": 1,
     "stem": "A team needs an AI model whose output is a number, such as a forecasted price. Which type of model should the team use?",
     "options": {
       "A": "Regression",
@@ -169,7 +197,7 @@
     ]
   },
   {
-    "id": "aif-0007",
+    "id": "aif-0008",
     "domain": 1,
     "task": "1.1",
     "type": "single",
@@ -197,7 +225,7 @@
     ]
   },
   {
-    "id": "aif-0008",
+    "id": "aif-0009",
     "domain": 1,
     "task": "1.1",
     "type": "single",
@@ -224,7 +252,7 @@
     ]
   },
   {
-    "id": "aif-0009",
+    "id": "aif-0010",
     "domain": 1,
     "task": "1.1",
     "type": "single",
@@ -252,7 +280,7 @@
     ]
   },
   {
-    "id": "aif-0010",
+    "id": "aif-0011",
     "domain": 1,
     "task": "1.1",
     "type": "single",
@@ -280,7 +308,34 @@
     ]
   },
   {
-    "id": "aif-0011",
+    "id": "aif-0012",
+    "domain": 1,
+    "task": "1.1",
+    "type": "single",
+    "pick": 1,
+    "stem": "A hospital is building an AI solution to predict whether a patient will be readmitted within 30 days of discharge. A model trained on past patient data, including medical history, demographics and treatments, supplies predictions in real time. Which task describes model inference in this scenario?",
+    "options": {
+      "A": "Use the trained model to predict patient readmission.",
+      "B": "Collect historical readmission data.",
+      "C": "Use data to find patterns and correlations among patients.",
+      "D": "Assess model performance with suitable metrics."
+    },
+    "answer": [
+      "A"
+    ],
+    "clues": [
+      "supplies predictions in real time"
+    ],
+    "explain": "Inference means applying an already trained model to new input to produce a prediction.",
+    "trap": "Gathering data, finding patterns and measuring performance belong to data collection, training and evaluation stages, not inference.",
+    "origin": "community",
+    "tags": [
+      "inference",
+      "ml-lifecycle"
+    ]
+  },
+  {
+    "id": "aif-0013",
     "domain": 1,
     "task": "1.1",
     "type": "single",
@@ -307,7 +362,7 @@
     ]
   },
   {
-    "id": "aif-0012",
+    "id": "aif-0014",
     "domain": 1,
     "task": "1.1",
     "type": "single",
@@ -334,7 +389,7 @@
     ]
   },
   {
-    "id": "aif-0013",
+    "id": "aif-0015",
     "domain": 1,
     "task": "1.1",
     "type": "single",
@@ -362,7 +417,7 @@
     ]
   },
   {
-    "id": "aif-0014",
+    "id": "aif-0016",
     "domain": 1,
     "task": "1.1",
     "type": "single",
@@ -389,7 +444,7 @@
     ]
   },
   {
-    "id": "aif-0015",
+    "id": "aif-0017",
     "domain": 1,
     "task": "1.1",
     "type": "single",
@@ -419,7 +474,7 @@
     ]
   },
   {
-    "id": "aif-0016",
+    "id": "aif-0018",
     "domain": 1,
     "task": "1.1",
     "type": "single",
@@ -446,7 +501,7 @@
     ]
   },
   {
-    "id": "aif-0017",
+    "id": "aif-0019",
     "domain": 1,
     "task": "1.2",
     "type": "single",
@@ -474,7 +529,7 @@
     ]
   },
   {
-    "id": "aif-0018",
+    "id": "aif-0020",
     "domain": 1,
     "task": "1.2",
     "type": "single",
@@ -503,7 +558,7 @@
     ]
   },
   {
-    "id": "aif-0019",
+    "id": "aif-0021",
     "domain": 1,
     "task": "1.2",
     "type": "single",
@@ -531,7 +586,7 @@
     ]
   },
   {
-    "id": "aif-0020",
+    "id": "aif-0022",
     "domain": 1,
     "task": "1.2",
     "type": "single",
@@ -559,7 +614,7 @@
     ]
   },
   {
-    "id": "aif-0021",
+    "id": "aif-0023",
     "domain": 1,
     "task": "1.2",
     "type": "multi",
@@ -590,7 +645,7 @@
     ]
   },
   {
-    "id": "aif-0022",
+    "id": "aif-0024",
     "domain": 1,
     "task": "1.2",
     "type": "single",
@@ -617,7 +672,7 @@
     ]
   },
   {
-    "id": "aif-0023",
+    "id": "aif-0025",
     "domain": 1,
     "task": "1.2",
     "type": "single",
@@ -645,7 +700,61 @@
     ]
   },
   {
-    "id": "aif-0024",
+    "id": "aif-0026",
+    "domain": 1,
+    "task": "1.2",
+    "type": "single",
+    "pick": 1,
+    "stem": "A company is creating a lead prioritization app so employees know which prospects to call. Employees must be able to see the weight given to each variable and change those weights using their domain expertise. Which ML model type meets these requirements?",
+    "options": {
+      "A": "Neural network",
+      "B": "Logistic regression model",
+      "C": "Deep learning model built on principal components",
+      "D": "K-nearest neighbors (k-NN) model"
+    },
+    "answer": [
+      "B"
+    ],
+    "clues": [
+      "see the weight given to each variable",
+      "change those weights"
+    ],
+    "explain": "Logistic regression has transparent coefficients for each variable, so users can inspect and adjust the weights directly.",
+    "trap": "Neural networks, deep models on principal components and k-NN do not expose simple per-variable weights that people can interpret and tune.",
+    "origin": "community",
+    "tags": [
+      "logistic-regression",
+      "interpretability"
+    ]
+  },
+  {
+    "id": "aif-0027",
+    "domain": 1,
+    "task": "1.2",
+    "type": "single",
+    "pick": 1,
+    "stem": "A manufacturer uses AI to examine its products and spot damage or defects. Which type of AI application is this?",
+    "options": {
+      "A": "Recommendation system",
+      "B": "Image processing",
+      "C": "Natural language processing (NLP)",
+      "D": "Computer vision"
+    },
+    "answer": [
+      "D"
+    ],
+    "clues": [
+      "examine its products and spot damage or defects"
+    ],
+    "explain": "Computer vision is the AI field that interprets visual input to detect, classify and understand what appears in images.",
+    "trap": "Image processing manipulates images without AI understanding, NLP handles text, and recommendation systems suggest items.",
+    "origin": "community",
+    "tags": [
+      "computer-vision"
+    ]
+  },
+  {
+    "id": "aif-0028",
     "domain": 1,
     "task": "1.2",
     "type": "single",
@@ -673,7 +782,7 @@
     ]
   },
   {
-    "id": "aif-0025",
+    "id": "aif-0029",
     "domain": 1,
     "task": "1.2",
     "type": "single",
@@ -701,7 +810,7 @@
     ]
   },
   {
-    "id": "aif-0026",
+    "id": "aif-0030",
     "domain": 1,
     "task": "1.2",
     "type": "single",
@@ -729,7 +838,7 @@
     ]
   },
   {
-    "id": "aif-0027",
+    "id": "aif-0031",
     "domain": 1,
     "task": "1.2",
     "type": "single",
@@ -758,7 +867,7 @@
     ]
   },
   {
-    "id": "aif-0028",
+    "id": "aif-0032",
     "domain": 1,
     "task": "1.2",
     "type": "single",
@@ -785,7 +894,7 @@
     ]
   },
   {
-    "id": "aif-0029",
+    "id": "aif-0033",
     "domain": 1,
     "task": "1.2",
     "type": "single",
@@ -814,7 +923,7 @@
     ]
   },
   {
-    "id": "aif-0030",
+    "id": "aif-0034",
     "domain": 1,
     "task": "1.2",
     "type": "single",
@@ -841,7 +950,7 @@
     ]
   },
   {
-    "id": "aif-0031",
+    "id": "aif-0035",
     "domain": 1,
     "task": "1.2",
     "type": "single",
@@ -870,7 +979,7 @@
     ]
   },
   {
-    "id": "aif-0032",
+    "id": "aif-0036",
     "domain": 1,
     "task": "1.2",
     "type": "single",
@@ -897,7 +1006,7 @@
     ]
   },
   {
-    "id": "aif-0033",
+    "id": "aif-0037",
     "domain": 1,
     "task": "1.2",
     "type": "single",
@@ -924,7 +1033,7 @@
     ]
   },
   {
-    "id": "aif-0034",
+    "id": "aif-0038",
     "domain": 1,
     "task": "1.2",
     "type": "single",
@@ -952,178 +1061,37 @@
     ]
   },
   {
-    "id": "aif-0035",
-    "domain": 1,
-    "task": "1.2",
-    "type": "single",
-    "pick": 1,
-    "stem": "An online store wants to segment its customers into groups by using their demographic details and purchasing behavior. No predefined group labels exist. Which algorithm should the store use?",
-    "options": {
-      "A": "Decision tree",
-      "B": "Support vector machine (SVM)",
-      "C": "K-means",
-      "D": "K-nearest neighbors (k-NN)"
-    },
-    "answer": [
-      "C"
-    ],
-    "clues": [
-      "segment its customers into groups",
-      "No predefined group labels exist"
-    ],
-    "explain": "K-means is an unsupervised clustering algorithm that partitions records into k groups of similar items, which is exactly what customer segmentation by attributes and behavior requires.",
-    "trap": "k-NN is easy to confuse with k-means, but it is a supervised method that classifies a point by its labeled neighbors. Decision trees and SVMs also need labeled data.",
-    "origin": "community",
-    "tags": [
-      "k-means",
-      "clustering",
-      "unsupervised-learning"
-    ]
-  },
-  {
-    "id": "aif-0036",
-    "domain": 1,
-    "task": "1.2",
-    "type": "single",
-    "pick": 1,
-    "stem": "A software company collects a large volume of free-form written feedback from its users. The company wants to determine the sentiment that is expressed in this feedback. Which solution meets these requirements?",
-    "options": {
-      "A": "Use a regression algorithm to sort the feedback into predefined categories, and then analyze sentiment.",
-      "B": "Use a time series algorithm to forecast user sentiment from historical feedback.",
-      "C": "Use a large language model (LLM) to perform natural language processing (NLP) for sentiment analysis.",
-      "D": "Use a recommendation engine algorithm to identify the sentiment of users."
-    },
-    "answer": [
-      "C"
-    ],
-    "clues": [
-      "free-form written feedback",
-      "determine the sentiment"
-    ],
-    "explain": "Detecting sentiment in unstructured text is an NLP task. An LLM can read free-form feedback and label it as positive, negative, or neutral without hand-built features.",
-    "trap": "Regression predicts continuous values rather than categories, recommendation engines suggest items, and time series models forecast numbers over time.",
-    "origin": "community",
-    "tags": [
-      "llm",
-      "nlp",
-      "sentiment-analysis"
-    ]
-  },
-  {
-    "id": "aif-0037",
-    "domain": 1,
-    "task": "1.2",
-    "type": "single",
-    "pick": 1,
-    "stem": "An e-learning provider has a huge library of course materials. The provider wants learners and staff to find information across this library by using an enterprise search solution. Which AWS service meets these requirements?",
-    "options": {
-      "A": "Amazon Personalize",
-      "B": "Amazon Kendra",
-      "C": "Amazon Textract",
-      "D": "Amazon Comprehend"
-    },
-    "answer": [
-      "B"
-    ],
-    "clues": [
-      "enterprise search solution"
-    ],
-    "explain": "Amazon Kendra is an ML-powered enterprise search service that indexes document repositories and answers natural language questions with the most relevant passages.",
-    "trap": "Amazon Textract extracts text from scanned documents and Amazon Comprehend finds insights in text, but neither provides a searchable enterprise index.",
-    "origin": "community",
-    "tags": [
-      "kendra",
-      "enterprise-search"
-    ]
-  },
-  {
-    "id": "aif-0038",
-    "domain": 1,
-    "task": "1.2",
-    "type": "single",
-    "pick": 1,
-    "stem": "A manufacturer wants an ML model that flags unusual patterns in readings from factory sensors. None of the historical sensor data is labeled. Which ML method meets these requirements?",
-    "options": {
-      "A": "Classification",
-      "B": "Autoencoders",
-      "C": "Decision tree",
-      "D": "Linear regression"
-    },
-    "answer": [
-      "B"
-    ],
-    "clues": [
-      "flags unusual patterns",
-      "None of the historical sensor data is labeled"
-    ],
-    "explain": "Autoencoders learn to reconstruct normal data without labels. Readings that the model reconstructs poorly produce a high error and are flagged as anomalies.",
-    "trap": "Classification and decision trees are supervised methods that need labeled examples of normal and abnormal readings. Linear regression predicts continuous values.",
-    "origin": "community",
-    "tags": [
-      "autoencoders",
-      "anomaly-detection",
-      "unsupervised-learning"
-    ]
-  },
-  {
     "id": "aif-0039",
     "domain": 1,
     "task": "1.2",
-    "type": "single",
-    "pick": 1,
-    "stem": "A video streaming platform wants to suggest movies to each subscriber based on what that subscriber has watched before. Which AWS service meets these requirements?",
+    "type": "multi",
+    "pick": 2,
+    "stem": "A documentary filmmaker wants more people to see their films and plans to automatically add subtitles and voice-overs in several languages. Which combination of steps meets these requirements? (Select TWO.)",
     "options": {
-      "A": "Amazon Personalize",
-      "B": "Amazon Transcribe",
-      "C": "Amazon Polly",
-      "D": "Amazon Comprehend"
+      "A": "Use Amazon Translate to create voice-overs in other languages.",
+      "B": "Use Amazon Transcribe and Amazon Translate to create subtitles in other languages.",
+      "C": "Use Amazon Polly to create voice-overs in other languages.",
+      "D": "Use Amazon Textract to create voice-overs in other languages.",
+      "E": "Use Amazon Textract and Amazon Translate to create subtitles in other languages."
     },
     "answer": [
-      "A"
+      "B",
+      "C"
     ],
     "clues": [
-      "suggest movies to each subscriber",
-      "what that subscriber has watched before"
+      "subtitles and voice-overs in several languages"
     ],
-    "explain": "Amazon Personalize is a managed recommendation service that uses each user's interaction history to generate individualized item recommendations.",
-    "trap": "Amazon Comprehend analyzes text such as reviews, and Polly and Transcribe convert between speech and text. None of them produces recommendations.",
+    "explain": "Transcribe converts the film's speech to text and Translate renders it in other languages for subtitles, while Polly turns text into spoken audio for voice-overs.",
+    "trap": "Textract extracts text from documents and images, not speech. Translate only converts text between languages and cannot produce audio.",
     "origin": "community",
     "tags": [
-      "personalize",
-      "recommendations"
+      "transcribe",
+      "translate",
+      "polly"
     ]
   },
   {
     "id": "aif-0040",
-    "domain": 1,
-    "task": "1.2",
-    "type": "single",
-    "pick": 1,
-    "stem": "A company must run numerical transformations on a set of images so that each image is transposed and rotated. Which solution meets these requirements in the MOST operationally efficient way?",
-    "options": {
-      "A": "Use an Amazon Bedrock large language model (LLM) with a high temperature.",
-      "B": "Write an AWS Lambda function that performs the transformations.",
-      "C": "Use AWS Glue Data Quality to correct each image.",
-      "D": "Build a deep neural network that takes the images as input."
-    },
-    "answer": [
-      "B"
-    ],
-    "clues": [
-      "numerical transformations",
-      "transposed and rotated",
-      "MOST operationally efficient"
-    ],
-    "explain": "Transposing and rotating are fixed mathematical operations that ordinary code handles exactly. A Lambda function runs that code serverlessly, so no AI model is needed.",
-    "trap": "A neural network or an LLM adds cost and unpredictability to a task with a deterministic answer. AWS Glue Data Quality checks rules on tabular data, not image geometry.",
-    "origin": "community",
-    "tags": [
-      "lambda",
-      "when-not-to-use-ml"
-    ]
-  },
-  {
-    "id": "aif-0041",
     "domain": 1,
     "task": "1.3",
     "type": "single",
@@ -1152,7 +1120,7 @@
     ]
   },
   {
-    "id": "aif-0042",
+    "id": "aif-0041",
     "domain": 1,
     "task": "1.3",
     "type": "single",
@@ -1182,7 +1150,7 @@
     ]
   },
   {
-    "id": "aif-0043",
+    "id": "aif-0042",
     "domain": 1,
     "task": "1.3",
     "type": "single",
@@ -1211,7 +1179,7 @@
     ]
   },
   {
-    "id": "aif-0044",
+    "id": "aif-0043",
     "domain": 1,
     "task": "1.3",
     "type": "single",
@@ -1239,7 +1207,7 @@
     ]
   },
   {
-    "id": "aif-0045",
+    "id": "aif-0044",
     "domain": 1,
     "task": "1.3",
     "type": "single",
@@ -1268,7 +1236,7 @@
     ]
   },
   {
-    "id": "aif-0046",
+    "id": "aif-0045",
     "domain": 1,
     "task": "1.3",
     "type": "single",
@@ -1297,7 +1265,7 @@
     ]
   },
   {
-    "id": "aif-0047",
+    "id": "aif-0046",
     "domain": 1,
     "task": "1.3",
     "type": "single",
@@ -1325,7 +1293,7 @@
     ]
   },
   {
-    "id": "aif-0048",
+    "id": "aif-0047",
     "domain": 1,
     "task": "1.3",
     "type": "single",
@@ -1354,7 +1322,7 @@
     ]
   },
   {
-    "id": "aif-0049",
+    "id": "aif-0048",
     "domain": 1,
     "task": "1.3",
     "type": "single",
@@ -1383,7 +1351,7 @@
     ]
   },
   {
-    "id": "aif-0050",
+    "id": "aif-0049",
     "domain": 1,
     "task": "1.3",
     "type": "single",
@@ -1412,7 +1380,143 @@
     ]
   },
   {
+    "id": "aif-0050",
+    "domain": 1,
+    "task": "1.3",
+    "type": "single",
+    "pick": 1,
+    "stem": "A company builds an ML model to predict customer churn. The model scores very well on training data but gives poor predictions on data it has not seen. Which solution will fix this problem?",
+    "options": {
+      "A": "Raise the regularization parameter so the model becomes less complex.",
+      "B": "Train the model for additional epochs.",
+      "C": "Add more input features to the data.",
+      "D": "Lower the regularization parameter so the model becomes more complex."
+    },
+    "answer": [
+      "A"
+    ],
+    "clues": [
+      "scores very well on training data",
+      "poor predictions on data it has not seen"
+    ],
+    "explain": "Strong training results with weak results on new data indicate overfitting. Increasing regularization reduces model complexity and improves generalization.",
+    "trap": "Making the model more complex, adding features, or training longer all tend to deepen overfitting rather than cure it.",
+    "origin": "community",
+    "tags": [
+      "overfitting",
+      "regularization"
+    ]
+  },
+  {
     "id": "aif-0051",
+    "domain": 1,
+    "task": "1.3",
+    "type": "single",
+    "pick": 1,
+    "stem": "Which phase of the ML lifecycle is where compliance and regulatory requirements are determined?",
+    "options": {
+      "A": "Feature engineering",
+      "B": "Model training",
+      "C": "Data collection",
+      "D": "Business goal identification"
+    },
+    "answer": [
+      "D"
+    ],
+    "clues": [
+      "compliance and regulatory requirements"
+    ],
+    "explain": "Compliance and regulatory needs are scoping constraints defined at the start, when the business goal and its requirements are identified.",
+    "trap": "Data collection, feature engineering and training must obey those requirements but do not set them.",
+    "origin": "community",
+    "tags": [
+      "ml-lifecycle",
+      "compliance"
+    ]
+  },
+  {
+    "id": "aif-0052",
+    "domain": 1,
+    "task": "1.3",
+    "type": "single",
+    "pick": 1,
+    "stem": "A catering company wants an ML model that helps cut daily food waste and raise sales. The model's accuracy must keep improving over time. Which solution meets these requirements?",
+    "options": {
+      "A": "Use Amazon SageMaker AI and retrain iteratively with newer data.",
+      "B": "Use Amazon CloudWatch to analyze customer orders.",
+      "C": "Use Amazon Personalize and iterate with historical data.",
+      "D": "Use Amazon Rekognition to optimize the model."
+    },
+    "answer": [
+      "A"
+    ],
+    "clues": [
+      "keep improving over time"
+    ],
+    "explain": "SageMaker AI lets the company build custom models and keep retraining them with fresh data to improve accuracy continuously.",
+    "trap": "Personalize targets recommendations, CloudWatch is for monitoring, and Rekognition analyzes images, so none supports building and iteratively improving this model.",
+    "origin": "community",
+    "tags": [
+      "sagemaker",
+      "retraining"
+    ]
+  },
+  {
+    "id": "aif-0053",
+    "domain": 1,
+    "task": "1.3",
+    "type": "single",
+    "pick": 1,
+    "stem": "A company has built an ML model that predicts home sale prices. It wants to serve predictions without managing servers or infrastructure. Which solution meets these requirements?",
+    "options": {
+      "A": "Host the model on an Amazon SageMaker AI endpoint.",
+      "B": "Serve the model through Amazon CloudFront with an Amazon S3 integration.",
+      "C": "Host the model on an Amazon EC2 instance.",
+      "D": "Host the model on an Amazon Elastic Kubernetes Service (Amazon EKS) cluster."
+    },
+    "answer": [
+      "A"
+    ],
+    "clues": [
+      "without managing servers or infrastructure"
+    ],
+    "explain": "A SageMaker AI endpoint is a managed hosting option that handles the underlying infrastructure for model inference.",
+    "trap": "EC2 and EKS require the company to manage servers or clusters, and CloudFront with S3 only delivers static content, not model inference.",
+    "origin": "community",
+    "tags": [
+      "sagemaker",
+      "model-deployment"
+    ]
+  },
+  {
+    "id": "aif-0054",
+    "domain": 1,
+    "task": "1.3",
+    "type": "single",
+    "pick": 1,
+    "stem": "A company wants to build an ML model that predicts customer satisfaction and needs the model tuning to be fully automated. Which AWS service meets these requirements?",
+    "options": {
+      "A": "Amazon SageMaker AI",
+      "B": "Amazon Athena",
+      "C": "Amazon Comprehend",
+      "D": "Amazon Personalize"
+    },
+    "answer": [
+      "A"
+    ],
+    "clues": [
+      "fully automated"
+    ],
+    "explain": "SageMaker AI provides automatic model tuning, which searches hyperparameters without manual effort for custom models.",
+    "trap": "Personalize and Comprehend are managed services with a narrow purpose, and Athena queries data in S3 without training models.",
+    "origin": "community",
+    "tags": [
+      "sagemaker",
+      "automatic-model-tuning"
+    ]
+  },
+  {
+    "id": "aif-0055",
     "domain": 1,
     "task": "1.3",
     "type": "single",
@@ -1440,7 +1544,7 @@
     ]
   },
   {
-    "id": "aif-0052",
+    "id": "aif-0056",
     "domain": 1,
     "task": "1.3",
     "type": "single",
@@ -1468,7 +1572,7 @@
     ]
   },
   {
-    "id": "aif-0053",
+    "id": "aif-0057",
     "domain": 1,
     "task": "1.3",
     "type": "single",
@@ -1497,7 +1601,7 @@
     ]
   },
   {
-    "id": "aif-0054",
+    "id": "aif-0058",
     "domain": 1,
     "task": "1.3",
     "type": "single",
@@ -1525,7 +1629,7 @@
     ]
   },
   {
-    "id": "aif-0055",
+    "id": "aif-0059",
     "domain": 1,
     "task": "1.3",
     "type": "single",
@@ -1554,7 +1658,7 @@
     ]
   },
   {
-    "id": "aif-0056",
+    "id": "aif-0060",
     "domain": 1,
     "task": "1.3",
     "type": "single",
@@ -1581,322 +1685,7 @@
     ]
   },
   {
-    "id": "aif-0057",
-    "domain": 1,
-    "task": "1.3",
-    "type": "single",
-    "pick": 1,
-    "stem": "A telecom provider is building an ML model that predicts which customers are likely to cancel their service. Each prediction is either churn or no churn, so the team needs a metric for a binary classification task. Which evaluation metric should the team use?",
-    "options": {
-      "A": "Time needed to train the model",
-      "B": "F1 score",
-      "C": "R-squared",
-      "D": "Mean squared error (MSE)"
-    },
-    "answer": [
-      "B"
-    ],
-    "clues": [
-      "binary classification task",
-      "churn or no churn"
-    ],
-    "explain": "The F1 score is the harmonic mean of precision and recall, so it measures how well a classifier identifies the positive class. It suits binary classification problems such as churn prediction, especially when classes are imbalanced.",
-    "trap": "MSE and R-squared measure error and fit for regression models that predict continuous values. Training time is an operational measure, not a measure of prediction quality.",
-    "origin": "community",
-    "tags": [
-      "f1-score",
-      "classification",
-      "model-metrics"
-    ]
-  },
-  {
-    "id": "aif-0058",
-    "domain": 1,
-    "task": "1.3",
-    "type": "single",
-    "pick": 1,
-    "stem": "An AI practitioner is assessing a model built with Amazon SageMaker AI and must pick a performance metric. The metric has to express the number of correctly classified items divided by the total number of items that were classified, whether correctly or incorrectly. Which metric meets these requirements?",
-    "options": {
-      "A": "Recall",
-      "B": "Precision",
-      "C": "Accuracy",
-      "D": "F1 score"
-    },
-    "answer": [
-      "C"
-    ],
-    "clues": [
-      "correctly classified items divided by the total"
-    ],
-    "explain": "Accuracy equals correct predictions divided by all predictions. That is exactly the ratio of correctly classified items to the total of correct and incorrect classifications.",
-    "trap": "Precision divides true positives by all predicted positives, and recall divides true positives by all actual positives. F1 combines precision and recall instead of counting all correct predictions.",
-    "origin": "community",
-    "tags": [
-      "accuracy",
-      "model-metrics",
-      "sagemaker"
-    ]
-  },
-  {
-    "id": "aif-0059",
-    "domain": 1,
-    "task": "1.3",
-    "type": "single",
-    "pick": 1,
-    "stem": "An ML model that segments customers has been running in a company's production environment for many months. Lately, the company has noticed that the model's responses are inconsistent. The company needs to evaluate the deployed model for bias and drift. Which AWS service or feature meets these requirements?",
-    "options": {
-      "A": "Amazon SageMaker Model Monitor",
-      "B": "Amazon SageMaker Feature Store",
-      "C": "Amazon SageMaker Clarify",
-      "D": "Amazon SageMaker Model Cards"
-    },
-    "answer": [
-      "A"
-    ],
-    "clues": [
-      "running in a company's production environment",
-      "bias and drift"
-    ],
-    "explain": "SageMaker Model Monitor continuously compares a model in production with a baseline and alerts on data quality, model quality, bias drift, and feature attribution drift. It is built to detect changes in a deployed model over time.",
-    "trap": "SageMaker Clarify detects bias and explains predictions, but Model Monitor is what tracks bias drift in production over time, using Clarify underneath. Model Cards document models, and Feature Store stores features.",
-    "origin": "community",
-    "tags": [
-      "model-monitor",
-      "drift",
-      "bias"
-    ]
-  },
-  {
-    "id": "aif-0060",
-    "domain": 1,
-    "task": "1.3",
-    "type": "single",
-    "pick": 1,
-    "stem": "A company has built its own computer vision models. To reduce model errors on new real-world data, the company needs an easy-to-use interface for labeling data. Which AWS service, feature, or tool meets these requirements?",
-    "options": {
-      "A": "Amazon SageMaker Ground Truth",
-      "B": "Amazon Bedrock Agents",
-      "C": "Amazon Bedrock playground",
-      "D": "Amazon SageMaker Canvas"
-    },
-    "answer": [
-      "A"
-    ],
-    "clues": [
-      "interface for labeling data",
-      "computer vision models"
-    ],
-    "explain": "SageMaker Ground Truth provides labeling workflows and a web interface for human labelers, with optional automated labeling. High-quality labels for new images help improve the computer vision models.",
-    "trap": "SageMaker Canvas is a no-code tool for building models, not a labeling interface. The Bedrock playground and Bedrock Agents are for experimenting with and orchestrating foundation models.",
-    "origin": "community",
-    "tags": [
-      "ground-truth",
-      "data-labeling"
-    ]
-  },
-  {
     "id": "aif-0061",
-    "domain": 1,
-    "task": "1.3",
-    "type": "single",
-    "pick": 1,
-    "stem": "A company has built several ML models and needs a way to store, manage, and track versions of them. Which AWS service or feature meets these requirements?",
-    "options": {
-      "A": "Amazon SageMaker Canvas",
-      "B": "AWS Audit Manager",
-      "C": "Amazon SageMaker Model Registry",
-      "D": "Amazon SageMaker Model Monitor"
-    },
-    "answer": [
-      "C"
-    ],
-    "clues": [
-      "store, manage, and track versions"
-    ],
-    "explain": "SageMaker Model Registry catalogs models in model groups, records each version with its metadata, and tracks approval status for deployment. It is the central place to store and version models.",
-    "trap": "SageMaker Model Monitor watches deployed models for drift but does not catalog versions. Audit Manager collects audit evidence, and Canvas is a no-code model builder.",
-    "origin": "community",
-    "tags": [
-      "model-registry",
-      "mlops"
-    ]
-  },
-  {
-    "id": "aif-0062",
-    "domain": 1,
-    "task": "1.3",
-    "type": "single",
-    "pick": 1,
-    "stem": "A company uses Amazon SageMaker Model Monitor to watch a deployed prediction model. Model Monitor reports data drift that exceeds the configured threshold. The company wants to reduce the risk that the drift will hurt the model's predictions. Which solution meets these requirements?",
-    "options": {
-      "A": "Turn on experiment tracking.",
-      "B": "Lower the sensitivity of the monitoring.",
-      "C": "Restart the SageMaker AI endpoint.",
-      "D": "Retrain the model by using recent data."
-    },
-    "answer": [
-      "D"
-    ],
-    "clues": [
-      "data drift that exceeds the configured threshold",
-      "hurt the model's predictions"
-    ],
-    "explain": "Data drift means that production inputs no longer match the training data. Retraining on recent data realigns the model with current patterns and restores prediction quality.",
-    "trap": "Lowering monitoring sensitivity only hides the alert, and restarting the endpoint serves the same stale model. Experiment tracking records runs but fixes nothing.",
-    "origin": "community",
-    "tags": [
-      "model-monitor",
-      "data-drift",
-      "retraining",
-      "mlops"
-    ]
-  },
-  {
-    "id": "aif-0063",
-    "domain": 1,
-    "task": "1.3",
-    "type": "single",
-    "pick": 1,
-    "stem": "Four months after a company deployed a model to production, the quality of the model's predictions dropped. The company wants an alert whenever prediction quality declines in the future. The company also wants to prevent the issue from recurring. Which solution meets these requirements?",
-    "options": {
-      "A": "Build a new model. Use Amazon SageMaker JumpStart to monitor for model drift.",
-      "B": "Retrain the model. Use Amazon SageMaker Model Monitor to monitor for model drift.",
-      "C": "Retrain the model. Use Amazon SageMaker Clarify to monitor for model drift.",
-      "D": "Build a new model. Use Amazon SageMaker Feature Store to monitor for model drift."
-    },
-    "answer": [
-      "B"
-    ],
-    "clues": [
-      "an alert whenever prediction quality declines",
-      "prevent the issue from recurring"
-    ],
-    "explain": "Retraining fixes the current degradation. SageMaker Model Monitor continuously checks the endpoint for data and model quality drift and can raise CloudWatch alarms so the team is notified early.",
-    "trap": "SageMaker Clarify focuses on bias and explainability analysis; continuous quality monitoring with alerts is the job of Model Monitor. Feature Store and JumpStart do not monitor drift.",
-    "origin": "community",
-    "tags": [
-      "model-monitor",
-      "model-drift",
-      "retraining",
-      "mlops"
-    ]
-  },
-  {
-    "id": "aif-0064",
-    "domain": 1,
-    "task": "1.3",
-    "type": "single",
-    "pick": 1,
-    "stem": "An ML team trains classification models on datasets in which certain classes appear much more often than others. The team needs a metric that shows how well a model balances detecting each class with labeling it correctly. Which metric should the team use?",
-    "options": {
-      "A": "Accuracy",
-      "B": "F1 score",
-      "C": "Precision",
-      "D": "Recall"
-    },
-    "answer": [
-      "B"
-    ],
-    "clues": [
-      "certain classes appear much more often",
-      "balances detecting each class with labeling it correctly"
-    ],
-    "explain": "The F1 score is the harmonic mean of precision and recall. It is high only when a model both finds positive cases and labels them correctly, which suits imbalanced data.",
-    "trap": "Accuracy is misleading on imbalanced data because always predicting the majority class scores well. Recall or precision alone measures only one side of the balance.",
-    "origin": "community",
-    "tags": [
-      "f1-score",
-      "class-imbalance",
-      "model-metrics"
-    ]
-  },
-  {
-    "id": "aif-0065",
-    "domain": 1,
-    "task": "1.3",
-    "type": "single",
-    "pick": 1,
-    "stem": "An accounting firm is preparing financial transaction records for ML. Staff mark each record as either a personal or a business transaction and add that category to the record. Which data preparation step is this?",
-    "options": {
-      "A": "Data normalization",
-      "B": "Data encoding",
-      "C": "Data balancing",
-      "D": "Data labeling"
-    },
-    "answer": [
-      "D"
-    ],
-    "clues": [
-      "mark each record as either a personal or a business",
-      "add that category to the record"
-    ],
-    "explain": "Data labeling attaches the target class, here personal or business, to each example so that a supervised model can learn from it.",
-    "trap": "Encoding converts categories into numbers for a model, normalization rescales numeric values, and balancing adjusts class proportions. None of them assigns the category itself.",
-    "origin": "community",
-    "tags": [
-      "data-labeling",
-      "data-preparation",
-      "supervised-learning"
-    ]
-  },
-  {
-    "id": "aif-0066",
-    "domain": 1,
-    "task": "1.3",
-    "type": "single",
-    "pick": 1,
-    "stem": "An AI practitioner trains a model that scores highly on its training dataset. When the practitioner tests it on evaluation data, the model performs poorly. What is the MOST likely cause?",
-    "options": {
-      "A": "The model is biased.",
-      "B": "The model is overfit.",
-      "C": "The model is underfit.",
-      "D": "The model needs prompt engineering."
-    },
-    "answer": [
-      "B"
-    ],
-    "clues": [
-      "scores highly on its training dataset",
-      "tests it on evaluation data"
-    ],
-    "explain": "Overfitting happens when a model memorizes the training data, including its noise. The model scores well in training but fails to generalize to new evaluation data.",
-    "trap": "An underfit model performs poorly on both training and evaluation data. Prompt engineering applies to foundation models, not to fixing generalization in a trained model.",
-    "origin": "community",
-    "tags": [
-      "overfitting",
-      "model-evaluation"
-    ]
-  },
-  {
-    "id": "aif-0067",
-    "domain": 1,
-    "task": "1.3",
-    "type": "single",
-    "pick": 1,
-    "stem": "A healthcare provider is building a model that analyzes the voices of patients to improve disease diagnosis. The provider has already recorded several hundred patient voice samples. Right now, the team is filtering the recordings by length and language. Which phase of the ML lifecycle is the project in?",
-    "options": {
-      "A": "Feature engineering",
-      "B": "Data preprocessing",
-      "C": "Data collection",
-      "D": "Model training"
-    },
-    "answer": [
-      "B"
-    ],
-    "clues": [
-      "already recorded several hundred",
-      "filtering the recordings by length and language"
-    ],
-    "explain": "The recordings are already collected, so filtering them by duration and language is cleaning and selecting the data, which is part of data preprocessing.",
-    "trap": "Data collection is finished because the samples already exist. Feature engineering creates new model inputs, such as audio features, instead of filtering records.",
-    "origin": "community",
-    "tags": [
-      "ml-lifecycle",
-      "data-preprocessing"
-    ]
-  },
-  {
-    "id": "aif-0068",
     "domain": 2,
     "task": "2.1",
     "type": "single",
@@ -1925,7 +1714,7 @@
     ]
   },
   {
-    "id": "aif-0069",
+    "id": "aif-0062",
     "domain": 2,
     "task": "2.1",
     "type": "single",
@@ -1954,7 +1743,7 @@
     ]
   },
   {
-    "id": "aif-0070",
+    "id": "aif-0063",
     "domain": 2,
     "task": "2.1",
     "type": "single",
@@ -1981,7 +1770,7 @@
     ]
   },
   {
-    "id": "aif-0071",
+    "id": "aif-0064",
     "domain": 2,
     "task": "2.1",
     "type": "single",
@@ -2010,7 +1799,7 @@
     ]
   },
   {
-    "id": "aif-0072",
+    "id": "aif-0065",
     "domain": 2,
     "task": "2.1",
     "type": "single",
@@ -2038,7 +1827,7 @@
     ]
   },
   {
-    "id": "aif-0073",
+    "id": "aif-0066",
     "domain": 2,
     "task": "2.1",
     "type": "single",
@@ -2067,7 +1856,7 @@
     ]
   },
   {
-    "id": "aif-0074",
+    "id": "aif-0067",
     "domain": 2,
     "task": "2.1",
     "type": "single",
@@ -2095,7 +1884,7 @@
     ]
   },
   {
-    "id": "aif-0075",
+    "id": "aif-0068",
     "domain": 2,
     "task": "2.1",
     "type": "single",
@@ -2122,7 +1911,7 @@
     ]
   },
   {
-    "id": "aif-0076",
+    "id": "aif-0069",
     "domain": 2,
     "task": "2.1",
     "type": "single",
@@ -2150,7 +1939,7 @@
     ]
   },
   {
-    "id": "aif-0077",
+    "id": "aif-0070",
     "domain": 2,
     "task": "2.1",
     "type": "single",
@@ -2178,7 +1967,34 @@
     ]
   },
   {
-    "id": "aif-0078",
+    "id": "aif-0071",
+    "domain": 2,
+    "task": "2.1",
+    "type": "single",
+    "pick": 1,
+    "stem": "A drug maker wants to analyze customer reviews of its new medications and produce a short overview for each one. Which solution meets these requirements?",
+    "options": {
+      "A": "Build a time-series forecasting model with Amazon Personalize to analyze the reviews.",
+      "B": "Generate review summaries with large language models (LLMs) on Amazon Bedrock.",
+      "C": "Generate review summaries with Amazon Rekognition.",
+      "D": "Build a classification model with Amazon SageMaker AI that sorts medications into groups."
+    },
+    "answer": [
+      "B"
+    ],
+    "clues": [
+      "short overview for each one"
+    ],
+    "explain": "Text summarization is a core generative AI task, and Amazon Bedrock LLMs can condense many reviews into a concise overview.",
+    "trap": "Personalize does recommendations, a classifier only labels items, and Rekognition analyzes images and video rather than text.",
+    "origin": "community",
+    "tags": [
+      "bedrock",
+      "summarization"
+    ]
+  },
+  {
+    "id": "aif-0072",
     "domain": 2,
     "task": "2.1",
     "type": "single",
@@ -2205,7 +2021,7 @@
     ]
   },
   {
-    "id": "aif-0079",
+    "id": "aif-0073",
     "domain": 2,
     "task": "2.1",
     "type": "single",
@@ -2232,7 +2048,7 @@
     ]
   },
   {
-    "id": "aif-0080",
+    "id": "aif-0074",
     "domain": 2,
     "task": "2.1",
     "type": "single",
@@ -2259,7 +2075,7 @@
     ]
   },
   {
-    "id": "aif-0081",
+    "id": "aif-0075",
     "domain": 2,
     "task": "2.1",
     "type": "single",
@@ -2287,7 +2103,7 @@
     ]
   },
   {
-    "id": "aif-0082",
+    "id": "aif-0076",
     "domain": 2,
     "task": "2.1",
     "type": "single",
@@ -2315,7 +2131,7 @@
     ]
   },
   {
-    "id": "aif-0083",
+    "id": "aif-0077",
     "domain": 2,
     "task": "2.1",
     "type": "single",
@@ -2343,7 +2159,7 @@
     ]
   },
   {
-    "id": "aif-0084",
+    "id": "aif-0078",
     "domain": 2,
     "task": "2.1",
     "type": "single",
@@ -2370,7 +2186,7 @@
     ]
   },
   {
-    "id": "aif-0085",
+    "id": "aif-0079",
     "domain": 2,
     "task": "2.1",
     "type": "single",
@@ -2397,7 +2213,7 @@
     ]
   },
   {
-    "id": "aif-0086",
+    "id": "aif-0080",
     "domain": 2,
     "task": "2.1",
     "type": "single",
@@ -2425,7 +2241,7 @@
     ]
   },
   {
-    "id": "aif-0087",
+    "id": "aif-0081",
     "domain": 2,
     "task": "2.1",
     "type": "single",
@@ -2453,64 +2269,146 @@
     ]
   },
   {
-    "id": "aif-0088",
+    "id": "aif-0082",
     "domain": 2,
     "task": "2.1",
     "type": "single",
     "pick": 1,
-    "stem": "Which scenario is a practical use of generative AI?",
+    "stem": "A design studio wants a model that creates original images from text descriptions. The team learns that the model starts from random noise and removes the noise step by step until a picture emerges. Which type of model works this way?",
     "options": {
-      "A": "Using an analytics dashboard to monitor website traffic and visitor behavior",
-      "B": "Using a chatbot that gives humanlike answers to customer questions in real time",
-      "C": "Using a rule-based engine to recommend products to shoppers",
-      "D": "Using an ML model to predict future demand for products"
+      "A": "An image classification convolutional network",
+      "B": "A diffusion model",
+      "C": "A large language model that predicts the next token",
+      "D": "A reinforcement learning agent"
     },
     "answer": [
       "B"
     ],
     "clues": [
-      "generative AI"
+      "starts from random noise",
+      "removes the noise step by step"
     ],
-    "explain": "Generative AI creates new content. A chatbot that composes natural, humanlike replies on the fly is a classic generative AI application.",
-    "trap": "Demand forecasting is predictive ML, not content generation. Dashboards and rule-based engines do not use a generative model at all.",
-    "origin": "community",
+    "explain": "Diffusion models generate images by learning to reverse a noising process, gradually denoising random noise into an image guided by the text prompt.",
+    "trap": "Next-token LLMs generate text sequences, classifiers only label existing images, and reinforcement learning agents learn from rewards.",
+    "origin": "original",
     "tags": [
-      "generative-ai",
-      "chatbot",
-      "use-cases"
+      "diffusion",
+      "image-generation"
     ]
   },
   {
-    "id": "aif-0089",
+    "id": "aif-0083",
     "domain": 2,
     "task": "2.1",
     "type": "single",
     "pick": 1,
-    "stem": "An online retailer is building a generative AI application that writes product descriptions automatically. Each description must be several paragraphs of text with a consistent style and tone. The application must produce thousands of distinct descriptions every day. Which type of generative model meets these requirements?",
+    "stem": "An online bookstore wants search that returns books with a similar meaning to a shopper's description, even when no keywords match. The team converts descriptions and book summaries into numeric vectors. What does the search system do with those vectors?",
     "options": {
-      "A": "A variational autoencoder (VAE) model",
-      "B": "A diffusion model",
-      "C": "A generative adversarial network (GAN) model",
-      "D": "A transformer-based model"
+      "A": "Counts how often each exact keyword appears in the summaries",
+      "B": "Finds the stored vectors nearest to the query vector using a similarity measure",
+      "C": "Encrypts the summaries before returning them",
+      "D": "Sorts the vectors alphabetically by title"
+    },
+    "answer": [
+      "B"
+    ],
+    "clues": [
+      "similar meaning",
+      "numeric vectors"
+    ],
+    "explain": "Vector (semantic) search compares the query embedding with stored embeddings and returns the closest ones by a measure such as cosine similarity, matching on meaning rather than exact words.",
+    "trap": "Keyword counting is lexical search and fails when wording differs. Alphabetical sorting and encryption do not find similar meaning.",
+    "origin": "original",
+    "tags": [
+      "embeddings",
+      "vector-search"
+    ]
+  },
+  {
+    "id": "aif-0084",
+    "domain": 2,
+    "task": "2.1",
+    "type": "single",
+    "pick": 1,
+    "stem": "A company has deployed an assistant built on a foundation model. It now collects user ratings and usage logs to decide what to improve in the next version. Which stage of the foundation model lifecycle is this?",
+    "options": {
+      "A": "Data selection",
+      "B": "Pre-training",
+      "C": "Evaluation against benchmarks",
+      "D": "Feedback"
     },
     "answer": [
       "D"
     ],
     "clues": [
-      "several paragraphs of text",
-      "consistent style and tone"
+      "collects user ratings and usage logs"
     ],
-    "explain": "Transformer-based models use self-attention to generate long, coherent text. Large language models that write consistent multi-paragraph content are built on transformers.",
-    "trap": "Diffusion models and GANs are mainly used to generate images, and VAEs are typically used for images and latent representations, not long-form text.",
-    "origin": "community",
+    "explain": "The lifecycle ends with a feedback stage in which production usage and user input guide further improvement and may trigger a new cycle of tuning or model selection.",
+    "trap": "Data selection and pre-training come before the model exists, and evaluation measures quality against tests rather than collecting real-world input after launch.",
+    "origin": "original",
     "tags": [
-      "transformers",
-      "llm",
-      "text-generation"
+      "fm-lifecycle",
+      "feedback"
     ]
   },
   {
-    "id": "aif-0090",
+    "id": "aif-0085",
+    "domain": 2,
+    "task": "2.1",
+    "type": "multi",
+    "pick": 2,
+    "stem": "Developers are learning how large language models handle text. Which TWO statements about tokens are correct? (Select TWO.)",
+    "options": {
+      "A": "Different models can split the same text into different numbers of tokens",
+      "B": "A token is always exactly one whole word",
+      "C": "Usage limits and pricing are commonly based on the number of tokens processed",
+      "D": "Tokens are used only by image generation models",
+      "E": "Tokens are encryption keys that protect prompts"
+    },
+    "answer": [
+      "A",
+      "C"
+    ],
+    "clues": [
+      "large language models handle text"
+    ],
+    "explain": "Tokens are the units of text a model reads and writes, often pieces of words. Providers meter and limit usage in tokens, and each model's tokenizer can produce a different token count for the same text.",
+    "trap": "A token is not always a whole word, and tokens are not limited to images or related to encryption.",
+    "origin": "original",
+    "tags": [
+      "tokens",
+      "llm"
+    ]
+  },
+  {
+    "id": "aif-0086",
+    "domain": 2,
+    "task": "2.1",
+    "type": "single",
+    "pick": 1,
+    "stem": "A CTO asks what makes a foundation model different from a traditional ML model built for one narrow task. Which description is correct?",
+    "options": {
+      "A": "A model pre-trained on broad, large-scale data that can be adapted to many tasks",
+      "B": "A model trained on one small labeled dataset to make a single prediction",
+      "C": "A hardware accelerator used to speed up training",
+      "D": "A rules engine that applies hand-written if-then logic"
+    },
+    "answer": [
+      "A"
+    ],
+    "clues": [
+      "different from a traditional ML model"
+    ],
+    "explain": "Foundation models are pre-trained on vast and varied data, which lets them be prompted or fine-tuned for many downstream tasks such as summarization, chat and code generation.",
+    "trap": "A single-purpose model trained on one dataset is the traditional approach. A rules engine and an accelerator are not models learned from data.",
+    "origin": "original",
+    "tags": [
+      "foundation-model",
+      "fundamentals"
+    ]
+  },
+  {
+    "id": "aif-0087",
     "domain": 2,
     "task": "2.2",
     "type": "single",
@@ -2538,7 +2436,7 @@
     ]
   },
   {
-    "id": "aif-0091",
+    "id": "aif-0088",
     "domain": 2,
     "task": "2.2",
     "type": "single",
@@ -2566,7 +2464,7 @@
     ]
   },
   {
-    "id": "aif-0092",
+    "id": "aif-0089",
     "domain": 2,
     "task": "2.2",
     "type": "single",
@@ -2594,7 +2492,7 @@
     ]
   },
   {
-    "id": "aif-0093",
+    "id": "aif-0090",
     "domain": 2,
     "task": "2.2",
     "type": "single",
@@ -2622,7 +2520,7 @@
     ]
   },
   {
-    "id": "aif-0094",
+    "id": "aif-0091",
     "domain": 2,
     "task": "2.2",
     "type": "single",
@@ -2650,7 +2548,7 @@
     ]
   },
   {
-    "id": "aif-0095",
+    "id": "aif-0092",
     "domain": 2,
     "task": "2.2",
     "type": "single",
@@ -2678,7 +2576,7 @@
     ]
   },
   {
-    "id": "aif-0096",
+    "id": "aif-0093",
     "domain": 2,
     "task": "2.2",
     "type": "single",
@@ -2706,7 +2604,390 @@
     ]
   },
   {
+    "id": "aif-0094",
+    "domain": 2,
+    "task": "2.2",
+    "type": "single",
+    "pick": 1,
+    "stem": "A law firm's research assistant, built on a foundation model, recently cited court cases that do not exist. The citations were formatted correctly and the wording sounded confident. Which limitation of generative AI does this behavior illustrate?",
+    "options": {
+      "A": "Data drift",
+      "B": "Overfitting to the training set",
+      "C": "Underfitting",
+      "D": "Hallucination"
+    },
+    "answer": [
+      "D"
+    ],
+    "clues": [
+      "court cases that do not exist",
+      "sounded confident"
+    ],
+    "explain": "Hallucination is when a model generates fluent, confident output that is factually wrong or invented, such as fabricated citations. It is an inherent limitation, so outputs in high-stakes domains need verification.",
+    "trap": "Overfitting and underfitting describe how well a model fits training data, not invented facts. Data drift is a change in input data over time and does not explain fabricated cases.",
+    "origin": "original",
+    "tags": [
+      "hallucination",
+      "limitations"
+    ]
+  },
+  {
+    "id": "aif-0095",
+    "domain": 2,
+    "task": "2.2",
+    "type": "single",
+    "pick": 1,
+    "stem": "A government tax agency must compute the exact amount of tax owed on each filing, and every result must be identical and reproducible for auditors. Which approach is MOST appropriate?",
+    "options": {
+      "A": "Implement the tax rules as deterministic logic in application code",
+      "B": "Generate several answers per filing and pick the most common one",
+      "C": "Fine-tune a foundation model on last year's filings and trust its arithmetic",
+      "D": "Ask a large language model to calculate each amount from a prompt"
+    },
+    "answer": [
+      "A"
+    ],
+    "clues": [
+      "exact amount of tax owed",
+      "identical and reproducible"
+    ],
+    "explain": "Exact, reproducible calculations are a poor fit for generative AI, whose outputs are probabilistic. Deterministic rules in code give the same result every time and are easy to audit.",
+    "trap": "An LLM, even fine-tuned or sampled several times, can still return different or incorrect numbers. Majority voting adds cost without guaranteeing exactness.",
+    "origin": "original",
+    "tags": [
+      "genai-fit",
+      "nondeterminism"
+    ]
+  },
+  {
+    "id": "aif-0096",
+    "domain": 2,
+    "task": "2.2",
+    "type": "single",
+    "pick": 1,
+    "stem": "A procurement team sends a 900-page contract to a foundation model in one request and receives an error saying the input exceeds the model's limit. Which model characteristic caused the error?",
+    "options": {
+      "A": "The number of Availability Zones used",
+      "B": "The temperature inference setting",
+      "C": "The model's knowledge cut-off date",
+      "D": "The size of the model's context window"
+    },
+    "answer": [
+      "D"
+    ],
+    "clues": [
+      "input exceeds the model's limit"
+    ],
+    "explain": "The context window is the maximum amount of input and output, measured in tokens, that a model can handle in one request. A very long document can exceed it.",
+    "trap": "Temperature only controls randomness. The knowledge cut-off concerns what the model learned in training, not how much text it accepts per request.",
+    "origin": "original",
+    "tags": [
+      "context-window",
+      "tokens"
+    ]
+  },
+  {
     "id": "aif-0097",
+    "domain": 2,
+    "task": "2.2",
+    "type": "single",
+    "pick": 1,
+    "stem": "An employee asks an LLM-based assistant about a pricing change the company announced last week, and the assistant replies with the old prices. The underlying model was trained before the announcement. Which limitation explains this answer?",
+    "options": {
+      "A": "Bias in the model's training data",
+      "B": "The model's knowledge cut-off",
+      "C": "An insufficient context window",
+      "D": "Hallucination caused by a high temperature value"
+    },
+    "answer": [
+      "B"
+    ],
+    "clues": [
+      "trained before the announcement"
+    ],
+    "explain": "A foundation model only knows what was in its training data up to a cut-off date. Newer information must be supplied at run time, for example through retrieval or the prompt.",
+    "trap": "A high temperature and bias do not explain stale facts, and the context window limits input size rather than what the model knows.",
+    "origin": "original",
+    "tags": [
+      "knowledge-cutoff",
+      "limitations"
+    ]
+  },
+  {
+    "id": "aif-0098",
+    "domain": 2,
+    "task": "2.2",
+    "type": "single",
+    "pick": 1,
+    "stem": "A bank's risk team wants a clear, step-by-step explanation of why a large foundation model produced a particular loan recommendation. The engineers say this is very hard to provide for a model of that size. Which limitation does this describe?",
+    "options": {
+      "A": "Latency under heavy load",
+      "B": "Nondeterministic output",
+      "C": "A small context window",
+      "D": "Limited interpretability of large models"
+    },
+    "answer": [
+      "D"
+    ],
+    "clues": [
+      "why a large foundation model produced"
+    ],
+    "explain": "Large foundation models contain billions of parameters, so tracing exactly why they produce a given output is difficult. This limited interpretability matters in regulated decisions.",
+    "trap": "Nondeterminism is about varying outputs for the same input, not about explaining one output. Latency and context window are performance and input-size issues.",
+    "origin": "original",
+    "tags": [
+      "interpretability",
+      "explainability"
+    ]
+  },
+  {
+    "id": "aif-0099",
+    "domain": 2,
+    "task": "2.2",
+    "type": "single",
+    "pick": 1,
+    "stem": "A media company uses a text-to-image model to create stock photos. When prompted for \"a surgeon\" or \"a nurse\", the images mostly show people of one gender for each role. What is the MOST likely cause?",
+    "options": {
+      "A": "A maximum output token limit set too low",
+      "B": "The model's knowledge cut-off date",
+      "C": "Patterns in the training data that reflect societal bias",
+      "D": "Too little GPU memory during image generation"
+    },
+    "answer": [
+      "C"
+    ],
+    "clues": [
+      "mostly show people of one gender"
+    ],
+    "explain": "Generative models learn from large datasets that can contain stereotypes, and they can reproduce those biases in their outputs. Reviewing outputs and using diverse data and guardrails helps mitigate this.",
+    "trap": "Memory limits, token limits and cut-off dates affect speed, length and recency, not the demographic patterns in generated images.",
+    "origin": "original",
+    "tags": [
+      "bias",
+      "responsible-ai"
+    ]
+  },
+  {
+    "id": "aif-0100",
+    "domain": 2,
+    "task": "2.2",
+    "type": "single",
+    "pick": 1,
+    "stem": "A software vendor wants to speed up the work of its customer support agents. Which task is the BEST fit for a generative AI model?",
+    "options": {
+      "A": "Drafting a first-pass reply to a free-text complaint for an agent to review",
+      "B": "Detecting duplicate ticket IDs by exact match",
+      "C": "Blocking any refund above a fixed dollar limit",
+      "D": "Computing exact refund totals for each order"
+    },
+    "answer": [
+      "A"
+    ],
+    "clues": [
+      "BEST fit for a generative AI model"
+    ],
+    "explain": "Generative AI excels at producing natural language from open-ended input. A human-reviewed draft reply saves time while keeping an agent in control.",
+    "trap": "Exact totals, hard threshold rules and exact-match lookups are deterministic tasks that conventional code handles more reliably and cheaply.",
+    "origin": "original",
+    "tags": [
+      "genai-fit",
+      "use-cases"
+    ]
+  },
+  {
+    "id": "aif-0101",
+    "domain": 2,
+    "task": "2.2",
+    "type": "single",
+    "pick": 1,
+    "stem": "A travel website uses a generative AI model to write personalized offer emails. The marketing lead wants one business metric that shows whether the emails turn recipients into paying customers. Which metric should the lead track?",
+    "options": {
+      "A": "Average tokens per email",
+      "B": "Email rendering latency",
+      "C": "Conversion rate",
+      "D": "Model parameter count"
+    },
+    "answer": [
+      "C"
+    ],
+    "clues": [
+      "turn recipients into paying customers"
+    ],
+    "explain": "Conversion rate measures the share of recipients who complete a desired action, such as a purchase, so it ties the AI feature directly to business value.",
+    "trap": "Token counts, latency and parameter count are technical measures that say nothing about whether customers buy.",
+    "origin": "original",
+    "tags": [
+      "business-metrics",
+      "conversion-rate"
+    ]
+  },
+  {
+    "id": "aif-0102",
+    "domain": 2,
+    "task": "2.2",
+    "type": "single",
+    "pick": 1,
+    "stem": "An insurer deploys a generative AI chatbot to handle routine policy questions that used to go to phone agents. Executives want to know whether the chatbot reduces the cost of serving customers. Which metric is MOST relevant?",
+    "options": {
+      "A": "Size of the training dataset",
+      "B": "Cost per customer interaction",
+      "C": "Average length of each prompt",
+      "D": "Number of models evaluated"
+    },
+    "answer": [
+      "B"
+    ],
+    "clues": [
+      "reduces the cost of serving customers"
+    ],
+    "explain": "Cost per interaction compares what it costs to resolve a customer contact before and after the chatbot, which directly shows efficiency gains.",
+    "trap": "Dataset size, prompt length and number of models evaluated are technical or process figures and do not show cost of service.",
+    "origin": "original",
+    "tags": [
+      "business-metrics",
+      "cost-per-interaction"
+    ]
+  },
+  {
+    "id": "aif-0103",
+    "domain": 2,
+    "task": "2.2",
+    "type": "single",
+    "pick": 1,
+    "stem": "A hotel chain adds an AI concierge to its mobile app. After launch, the chain wants to learn whether guests are happier with the service they receive. Which metric directly reflects this goal?",
+    "options": {
+      "A": "Context window size",
+      "B": "Tokens generated per second",
+      "C": "Customer satisfaction score (CSAT)",
+      "D": "Inference cost per 1,000 tokens"
+    },
+    "answer": [
+      "C"
+    ],
+    "clues": [
+      "whether guests are happier"
+    ],
+    "explain": "CSAT collects guest ratings of their experience, so it measures the customer-experience benefit of the AI concierge.",
+    "trap": "Throughput, context window and token cost describe system performance and spending, not how guests feel.",
+    "origin": "original",
+    "tags": [
+      "business-metrics",
+      "csat"
+    ]
+  },
+  {
+    "id": "aif-0104",
+    "domain": 2,
+    "task": "2.2",
+    "type": "single",
+    "pick": 1,
+    "stem": "A quick-service restaurant chain is building a voice ordering assistant for drive-through lanes. Customers expect a spoken reply almost immediately. When choosing a foundation model, which factor should the team weigh MOST?",
+    "options": {
+      "A": "Response latency",
+      "B": "Model release date",
+      "C": "Number of supported languages",
+      "D": "Maximum context window"
+    },
+    "answer": [
+      "A"
+    ],
+    "clues": [
+      "spoken reply almost immediately"
+    ],
+    "explain": "An interactive voice experience depends on fast responses, so low latency is the deciding selection criterion. Smaller or latency-optimized models are usually faster.",
+    "trap": "A large context window and many languages are useful in other cases but do not make replies faster. Release date has no direct bearing on responsiveness.",
+    "origin": "original",
+    "tags": [
+      "model-selection",
+      "latency"
+    ]
+  },
+  {
+    "id": "aif-0105",
+    "domain": 2,
+    "task": "2.2",
+    "type": "single",
+    "pick": 1,
+    "stem": "A retailer must label 5 million short product reviews each night as positive, neutral or negative. The task is simple and the budget is limited. Which approach is the MOST cost-effective?",
+    "options": {
+      "A": "Pre-train a new model from scratch on review data",
+      "B": "Use the largest available model to get the best quality",
+      "C": "Use a smaller, lower-priced foundation model that handles the classification well",
+      "D": "Route each review through a multi-step agent workflow"
+    },
+    "answer": [
+      "C"
+    ],
+    "clues": [
+      "simple and the budget is limited"
+    ],
+    "explain": "Simple, high-volume tasks rarely need the biggest model. A smaller model costs less per token and runs faster while still meeting accuracy needs, which can be confirmed with evaluation.",
+    "trap": "The largest model and agent workflows add cost without need, and pre-training from scratch is far more expensive than using an existing model.",
+    "origin": "original",
+    "tags": [
+      "model-selection",
+      "cost"
+    ]
+  },
+  {
+    "id": "aif-0106",
+    "domain": 2,
+    "task": "2.2",
+    "type": "single",
+    "pick": 1,
+    "stem": "An auto insurer wants an application that looks at a photo of a damaged car and writes a short damage description for claims adjusters. Which kind of model fits this requirement?",
+    "options": {
+      "A": "A multimodal foundation model that accepts image input",
+      "B": "A speech-to-text model",
+      "C": "A text embeddings model",
+      "D": "A text-only large language model"
+    },
+    "answer": [
+      "A"
+    ],
+    "clues": [
+      "looks at a photo of a damaged car"
+    ],
+    "explain": "The application must interpret an image and produce text, so the model has to support image input and text output, which is what a multimodal foundation model does.",
+    "trap": "A text-only model cannot read the photo, an embeddings model returns vectors rather than descriptions, and speech-to-text handles audio.",
+    "origin": "original",
+    "tags": [
+      "model-selection",
+      "multimodal"
+    ]
+  },
+  {
+    "id": "aif-0107",
+    "domain": 2,
+    "task": "2.2",
+    "type": "multi",
+    "pick": 2,
+    "stem": "A product team is briefing executives on the limitations of foundation models before an assistant launches. Which TWO statements accurately describe limitations? (Select TWO.)",
+    "options": {
+      "A": "A model's knowledge is limited to its training data, up to a cut-off date",
+      "B": "A model can produce plausible-sounding statements that are incorrect",
+      "C": "Outputs are guaranteed to be identical for every run of the same prompt",
+      "D": "A model automatically learns about world events as they happen",
+      "E": "A model always cites an accurate source for every claim it makes"
+    },
+    "answer": [
+      "A",
+      "B"
+    ],
+    "clues": [
+      "limitations of foundation models"
+    ],
+    "explain": "Foundation models can hallucinate, producing fluent but wrong content, and they only know what was in training data up to a cut-off date. Both should be planned for with verification and fresh data sources.",
+    "trap": "Models are probabilistic, so identical outputs are not guaranteed. They do not learn live events on their own and cannot be trusted to cite accurately.",
+    "origin": "original",
+    "tags": [
+      "limitations",
+      "hallucination",
+      "knowledge-cutoff"
+    ]
+  },
+  {
+    "id": "aif-0108",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -2733,7 +3014,7 @@
     ]
   },
   {
-    "id": "aif-0098",
+    "id": "aif-0109",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -2762,7 +3043,7 @@
     ]
   },
   {
-    "id": "aif-0099",
+    "id": "aif-0110",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -2791,7 +3072,7 @@
     ]
   },
   {
-    "id": "aif-0100",
+    "id": "aif-0111",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -2820,7 +3101,7 @@
     ]
   },
   {
-    "id": "aif-0101",
+    "id": "aif-0112",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -2849,7 +3130,7 @@
     ]
   },
   {
-    "id": "aif-0102",
+    "id": "aif-0113",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -2879,7 +3160,7 @@
     ]
   },
   {
-    "id": "aif-0103",
+    "id": "aif-0114",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -2907,7 +3188,7 @@
     ]
   },
   {
-    "id": "aif-0104",
+    "id": "aif-0115",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -2934,7 +3215,7 @@
     ]
   },
   {
-    "id": "aif-0105",
+    "id": "aif-0116",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -2962,7 +3243,7 @@
     ]
   },
   {
-    "id": "aif-0106",
+    "id": "aif-0117",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -2990,7 +3271,7 @@
     ]
   },
   {
-    "id": "aif-0107",
+    "id": "aif-0118",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -3019,7 +3300,7 @@
     ]
   },
   {
-    "id": "aif-0108",
+    "id": "aif-0119",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -3049,7 +3330,61 @@
     ]
   },
   {
-    "id": "aif-0109",
+    "id": "aif-0120",
+    "domain": 2,
+    "task": "2.3",
+    "type": "single",
+    "pick": 1,
+    "stem": "A company wants to build an AI assistant that employees can use to ask questions about internal company data. Which AWS service meets this requirement?",
+    "options": {
+      "A": "Amazon Q Business",
+      "B": "Amazon Rekognition",
+      "C": "Amazon Textract",
+      "D": "Amazon Lex"
+    },
+    "answer": [
+      "A"
+    ],
+    "clues": [
+      "questions about internal company data"
+    ],
+    "explain": "Amazon Q Business is a generative AI assistant that connects to enterprise data sources and answers employee questions about them.",
+    "trap": "Rekognition analyzes images, Textract extracts text from documents, and Lex builds conversational bots but does not index internal data out of the box.",
+    "origin": "community",
+    "tags": [
+      "amazon-q-business"
+    ]
+  },
+  {
+    "id": "aif-0121",
+    "domain": 2,
+    "task": "2.3",
+    "type": "single",
+    "pick": 1,
+    "stem": "A company wants to explore generative AI applications in an experimental setting. Which solution meets this requirement MOST cost-effectively?",
+    "options": {
+      "A": "Amazon SageMaker JumpStart",
+      "B": "Amazon Q Business",
+      "C": "Amazon Q Developer",
+      "D": "Amazon Bedrock PartyRock"
+    },
+    "answer": [
+      "D"
+    ],
+    "clues": [
+      "experimental setting",
+      "MOST cost-effectively"
+    ],
+    "explain": "PartyRock is a no-cost playground for building and experimenting with generative AI apps without writing code or provisioning resources.",
+    "trap": "JumpStart deploys models onto billed infrastructure, and Amazon Q Developer and Q Business are paid subscriptions aimed at production use.",
+    "origin": "community",
+    "tags": [
+      "partyrock",
+      "bedrock"
+    ]
+  },
+  {
+    "id": "aif-0122",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -3077,7 +3412,7 @@
     ]
   },
   {
-    "id": "aif-0110",
+    "id": "aif-0123",
     "domain": 2,
     "task": "2.3",
     "type": "single",
@@ -3106,36 +3441,252 @@
     ]
   },
   {
-    "id": "aif-0111",
+    "id": "aif-0124",
     "domain": 2,
     "task": "2.3",
     "type": "single",
     "pick": 1,
-    "stem": "A travel booking website wants to use AI to keep hotel branding consistent across its listings. The solution must write hotel descriptions for the site in a uniform writing style. Which AWS service meets these requirements?",
+    "stem": "A telecom company's customer assistant on Amazon Bedrock now serves a large, steady stream of requests all day. The company needs guaranteed throughput and consistent response times, and it accepts a time commitment. Which pricing option fits?",
     "options": {
-      "A": "Amazon Rekognition",
-      "B": "Amazon Bedrock",
-      "C": "Amazon Comprehend",
-      "D": "Amazon Personalize"
+      "A": "Provisioned Throughput",
+      "B": "On-demand",
+      "C": "Batch inference",
+      "D": "Purchasing Reserved Instances for Amazon EC2"
+    },
+    "answer": [
+      "A"
+    ],
+    "clues": [
+      "guaranteed throughput and consistent response times"
+    ],
+    "explain": "Provisioned Throughput reserves model units for a committed period, giving dedicated capacity and predictable performance for steady, high-volume workloads.",
+    "trap": "On-demand has no capacity guarantee and batch inference is asynchronous. EC2 Reserved Instances do not apply to Bedrock model capacity.",
+    "origin": "original",
+    "tags": [
+      "bedrock",
+      "provisioned-throughput"
+    ]
+  },
+  {
+    "id": "aif-0125",
+    "domain": 2,
+    "task": "2.3",
+    "type": "single",
+    "pick": 1,
+    "stem": "A media archive wants to summarize 2 million stored interview transcripts with a foundation model. Results are needed by tomorrow morning, and no user is waiting for answers. Which Amazon Bedrock option is the MOST cost-effective?",
+    "options": {
+      "A": "On-demand invocations sent one at a time in real time",
+      "B": "Provisioned Throughput with a 6-month commitment",
+      "C": "Agents for Amazon Bedrock",
+      "D": "Batch inference"
+    },
+    "answer": [
+      "D"
+    ],
+    "clues": [
+      "no user is waiting for answers"
+    ],
+    "explain": "Batch inference processes large sets of prompts asynchronously at a lower price than on-demand, which suits offline jobs with relaxed deadlines.",
+    "trap": "On-demand costs more per token for the same work. Provisioned Throughput adds a commitment for idle capacity, and agents orchestrate tasks rather than reduce price.",
+    "origin": "original",
+    "tags": [
+      "bedrock",
+      "batch-inference",
+      "pricing"
+    ]
+  },
+  {
+    "id": "aif-0126",
+    "domain": 2,
+    "task": "2.3",
+    "type": "single",
+    "pick": 1,
+    "stem": "A startup pays for Amazon Bedrock on-demand usage and wants to lower its bill. Every request includes a long, repetitive block of instructions that the model does not need. Which change directly reduces cost?",
+    "options": {
+      "A": "Trim the prompt to reduce input tokens processed",
+      "B": "Raise the maximum output token limit",
+      "C": "Add more examples to every prompt",
+      "D": "Move to a larger model"
+    },
+    "answer": [
+      "A"
+    ],
+    "clues": [
+      "long, repetitive block of instructions"
+    ],
+    "explain": "On-demand pricing is based on input and output tokens, so removing unnecessary text from each prompt lowers the tokens billed on every call.",
+    "trap": "More examples and a larger model increase tokens or per-token price. Raising the output limit does not cut spend and can raise it.",
+    "origin": "original",
+    "tags": [
+      "bedrock",
+      "token-pricing"
+    ]
+  },
+  {
+    "id": "aif-0127",
+    "domain": 2,
+    "task": "2.3",
+    "type": "multi",
+    "pick": 2,
+    "stem": "A team compares a very large foundation model with a smaller one for a chatbot on Amazon Bedrock. Which TWO statements describe typical trade-offs? (Select TWO.)",
+    "options": {
+      "A": "Smaller models can never be customized",
+      "B": "Larger models often have higher per-token prices",
+      "C": "Both sizes always return answers of identical quality",
+      "D": "Larger models always cost less per token",
+      "E": "Larger models often have higher response latency"
+    },
+    "answer": [
+      "B",
+      "E"
+    ],
+    "clues": [
+      "typical trade-offs"
+    ],
+    "explain": "Larger models usually offer more capability on complex tasks but cost more per token and respond more slowly. Smaller models are cheaper and faster, so the choice depends on task needs.",
+    "trap": "Larger models are not cheaper, smaller models can be tuned, and quality varies by task and model rather than being identical.",
+    "origin": "original",
+    "tags": [
+      "model-size",
+      "cost",
+      "latency"
+    ]
+  },
+  {
+    "id": "aif-0128",
+    "domain": 2,
+    "task": "2.3",
+    "type": "single",
+    "pick": 1,
+    "stem": "A high school teacher with no coding experience and no AWS account wants to describe a small app that turns a topic into a quiz and then share it with students by link. Which option fits?",
+    "options": {
+      "A": "Amazon SageMaker JumpStart",
+      "B": "PartyRock",
+      "C": "Amazon Q Developer",
+      "D": "Amazon EC2"
     },
     "answer": [
       "B"
     ],
     "clues": [
-      "write hotel descriptions",
-      "uniform writing style"
+      "no coding experience and no AWS account"
     ],
-    "explain": "Amazon Bedrock provides foundation models that generate text, and prompts or templates can enforce a consistent tone for every hotel description.",
-    "trap": "Amazon Comprehend analyzes existing text instead of writing new text. Personalize recommends items, and Rekognition analyzes images.",
-    "origin": "community",
+    "explain": "PartyRock is an Amazon Bedrock Playground where people build and share generative AI apps by describing them in plain language, without writing code.",
+    "trap": "JumpStart and EC2 require an AWS account and technical setup. Q Developer helps developers write code rather than letting non-coders build shareable apps.",
+    "origin": "original",
     "tags": [
-      "bedrock",
-      "text-generation",
-      "generative-ai"
+      "partyrock",
+      "bedrock"
     ]
   },
   {
-    "id": "aif-0112",
+    "id": "aif-0129",
+    "domain": 2,
+    "task": "2.3",
+    "type": "single",
+    "pick": 1,
+    "stem": "A cloud engineer wants to ask natural-language questions about AWS services and get help diagnosing an error shown in the AWS Management Console. Which service provides this?",
+    "options": {
+      "A": "Amazon Lex",
+      "B": "PartyRock",
+      "C": "Amazon Q Developer",
+      "D": "Amazon Q Business"
+    },
+    "answer": [
+      "C"
+    ],
+    "clues": [
+      "diagnosing an error"
+    ],
+    "explain": "Amazon Q Developer is a generative AI assistant for builders that answers questions about AWS and helps troubleshoot issues in the console, as well as assisting with code.",
+    "trap": "Amazon Q Business answers questions from a company's own business data. PartyRock is for building simple apps, and Lex builds conversational bots.",
+    "origin": "original",
+    "tags": [
+      "amazon-q-developer"
+    ]
+  },
+  {
+    "id": "aif-0130",
+    "domain": 2,
+    "task": "2.3",
+    "type": "single",
+    "pick": 1,
+    "stem": "A data science team wants to browse a catalog of pretrained models, fine-tune one on its own data, and deploy it to an endpoint in its own AWS account while working inside SageMaker AI. Which offering supports this?",
+    "options": {
+      "A": "Guardrails for Amazon Bedrock",
+      "B": "Amazon SageMaker JumpStart",
+      "C": "PartyRock",
+      "D": "Amazon Q Business"
+    },
+    "answer": [
+      "B"
+    ],
+    "clues": [
+      "browse a catalog of pretrained models"
+    ],
+    "explain": "SageMaker JumpStart is a hub of pretrained models and solution templates that can be fine-tuned and deployed to SageMaker AI endpoints that the team controls.",
+    "trap": "Q Business is an employee assistant, PartyRock is a no-code playground, and Guardrails applies safety filters rather than hosting models.",
+    "origin": "original",
+    "tags": [
+      "sagemaker-jumpstart"
+    ]
+  },
+  {
+    "id": "aif-0131",
+    "domain": 2,
+    "task": "2.3",
+    "type": "single",
+    "pick": 1,
+    "stem": "A CIO is explaining Amazon Q to department managers. Which statement correctly distinguishes Amazon Q Business from Amazon Q Developer?",
+    "options": {
+      "A": "Q Developer trains custom foundation models, and Q Business hosts them",
+      "B": "Q Business answers employee questions from connected company data, while Q Developer assists with building software",
+      "C": "The two services are identical and differ only in price",
+      "D": "Q Business is the coding assistant, and Q Developer connects to HR data"
+    },
+    "answer": [
+      "B"
+    ],
+    "clues": [
+      "correctly distinguishes Amazon Q Business"
+    ],
+    "explain": "Amazon Q Business is an assistant for employees that draws on connected enterprise data sources, while Amazon Q Developer helps developers with code and AWS tasks.",
+    "trap": "The roles are not reversed or identical. Neither service is used to train or host custom foundation models.",
+    "origin": "original",
+    "tags": [
+      "amazon-q-business",
+      "amazon-q-developer"
+    ]
+  },
+  {
+    "id": "aif-0132",
+    "domain": 2,
+    "task": "2.3",
+    "type": "single",
+    "pick": 1,
+    "stem": "A team deploys an open model from SageMaker JumpStart to a real-time endpoint for an internal tool used only a few times a day. The monthly bill is higher than expected even though few requests arrive. What is the MOST likely reason?",
+    "options": {
+      "A": "The endpoint's instances are billed for each hour they run, regardless of request volume",
+      "B": "Every JumpStart model adds a per-request license fee",
+      "C": "Real-time endpoints bill only during peak hours",
+      "D": "SageMaker AI charges a per-token fee that is higher than other services"
+    },
+    "answer": [
+      "A"
+    ],
+    "clues": [
+      "used only a few times a day"
+    ],
+    "explain": "Real-time SageMaker AI endpoints run on provisioned instances that accrue charges while they are up, so a lightly used endpoint can still be costly. Bedrock on-demand, by contrast, bills per token.",
+    "trap": "Per-request license fees and peak-hour-only billing are not how endpoints are priced. Token-based billing is the Bedrock on-demand model.",
+    "origin": "original",
+    "tags": [
+      "sagemaker-jumpstart",
+      "endpoint-pricing"
+    ]
+  },
+  {
+    "id": "aif-0133",
     "domain": 3,
     "task": "3.1",
     "type": "single",
@@ -3164,7 +3715,7 @@
     ]
   },
   {
-    "id": "aif-0113",
+    "id": "aif-0134",
     "domain": 3,
     "task": "3.1",
     "type": "single",
@@ -3192,7 +3743,7 @@
     ]
   },
   {
-    "id": "aif-0114",
+    "id": "aif-0135",
     "domain": 3,
     "task": "3.1",
     "type": "single",
@@ -3220,7 +3771,7 @@
     ]
   },
   {
-    "id": "aif-0115",
+    "id": "aif-0136",
     "domain": 3,
     "task": "3.1",
     "type": "single",
@@ -3249,7 +3800,7 @@
     ]
   },
   {
-    "id": "aif-0116",
+    "id": "aif-0137",
     "domain": 3,
     "task": "3.1",
     "type": "single",
@@ -3279,7 +3830,7 @@
     ]
   },
   {
-    "id": "aif-0117",
+    "id": "aif-0138",
     "domain": 3,
     "task": "3.1",
     "type": "single",
@@ -3308,7 +3859,7 @@
     ]
   },
   {
-    "id": "aif-0118",
+    "id": "aif-0139",
     "domain": 3,
     "task": "3.1",
     "type": "single",
@@ -3336,7 +3887,7 @@
     ]
   },
   {
-    "id": "aif-0119",
+    "id": "aif-0140",
     "domain": 3,
     "task": "3.1",
     "type": "single",
@@ -3365,7 +3916,7 @@
     ]
   },
   {
-    "id": "aif-0120",
+    "id": "aif-0141",
     "domain": 3,
     "task": "3.1",
     "type": "single",
@@ -3394,7 +3945,64 @@
     ]
   },
   {
-    "id": "aif-0121",
+    "id": "aif-0142",
+    "domain": 3,
+    "task": "3.1",
+    "type": "single",
+    "pick": 1,
+    "stem": "A company is building intelligent agents that offer conversational search to customers. It needs a database service that can store embeddings produced by a generative AI model as vectors and query them. Which AWS service meets these requirements?",
+    "options": {
+      "A": "Amazon Redshift",
+      "B": "Amazon Athena",
+      "C": "Amazon EMR",
+      "D": "Amazon Aurora PostgreSQL"
+    },
+    "answer": [
+      "D"
+    ],
+    "clues": [
+      "store embeddings",
+      "as vectors"
+    ],
+    "explain": "Amazon Aurora PostgreSQL supports the pgvector extension, so it can store embeddings as vectors and run similarity queries on them.",
+    "trap": "Athena, Redshift and EMR are analytics and processing services and are not the database choice for vector storage and similarity search here.",
+    "origin": "community",
+    "tags": [
+      "aurora",
+      "vector-database",
+      "embeddings"
+    ]
+  },
+  {
+    "id": "aif-0143",
+    "domain": 3,
+    "task": "3.1",
+    "type": "single",
+    "pick": 1,
+    "stem": "A company is building an AI application that lets employees list open customer claims, look up details of a given claim, and retrieve the documents for it. Which solution meets these requirements?",
+    "options": {
+      "A": "Agents for Amazon Bedrock together with Amazon Bedrock Knowledge Bases",
+      "B": "Amazon Personalize together with Amazon Bedrock Knowledge Bases",
+      "C": "Agents for Amazon Bedrock together with Amazon Fraud Detector",
+      "D": "Amazon SageMaker AI, training a new ML model for the task"
+    },
+    "answer": [
+      "A"
+    ],
+    "clues": [
+      "retrieve the documents for it"
+    ],
+    "explain": "Agents orchestrate multi-step tasks such as looking up claims, and Knowledge Bases supply the claim details and documents through retrieval.",
+    "trap": "Fraud Detection or Personalize do not retrieve claim documents, and training a new model from scratch is unnecessary for this lookup task.",
+    "origin": "community",
+    "tags": [
+      "bedrock-agents",
+      "knowledge-bases",
+      "rag"
+    ]
+  },
+  {
+    "id": "aif-0144",
     "domain": 3,
     "task": "3.1",
     "type": "single",
@@ -3422,7 +4030,7 @@
     ]
   },
   {
-    "id": "aif-0122",
+    "id": "aif-0145",
     "domain": 3,
     "task": "3.1",
     "type": "single",
@@ -3451,7 +4059,7 @@
     ]
   },
   {
-    "id": "aif-0123",
+    "id": "aif-0146",
     "domain": 3,
     "task": "3.1",
     "type": "single",
@@ -3480,7 +4088,7 @@
     ]
   },
   {
-    "id": "aif-0124",
+    "id": "aif-0147",
     "domain": 3,
     "task": "3.1",
     "type": "single",
@@ -3509,7 +4117,7 @@
     ]
   },
   {
-    "id": "aif-0125",
+    "id": "aif-0148",
     "domain": 3,
     "task": "3.1",
     "type": "single",
@@ -3539,7 +4147,7 @@
     ]
   },
   {
-    "id": "aif-0126",
+    "id": "aif-0149",
     "domain": 3,
     "task": "3.1",
     "type": "multi",
@@ -3570,7 +4178,7 @@
     ]
   },
   {
-    "id": "aif-0127",
+    "id": "aif-0150",
     "domain": 3,
     "task": "3.1",
     "type": "single",
@@ -3598,7 +4206,7 @@
     ]
   },
   {
-    "id": "aif-0128",
+    "id": "aif-0151",
     "domain": 3,
     "task": "3.1",
     "type": "single",
@@ -3626,7 +4234,7 @@
     ]
   },
   {
-    "id": "aif-0129",
+    "id": "aif-0152",
     "domain": 3,
     "task": "3.1",
     "type": "single",
@@ -3653,7 +4261,7 @@
     ]
   },
   {
-    "id": "aif-0130",
+    "id": "aif-0153",
     "domain": 3,
     "task": "3.1",
     "type": "single",
@@ -3680,7 +4288,7 @@
     ]
   },
   {
-    "id": "aif-0131",
+    "id": "aif-0154",
     "domain": 3,
     "task": "3.1",
     "type": "single",
@@ -3707,7 +4315,7 @@
     ]
   },
   {
-    "id": "aif-0132",
+    "id": "aif-0155",
     "domain": 3,
     "task": "3.1",
     "type": "single",
@@ -3734,7 +4342,7 @@
     ]
   },
   {
-    "id": "aif-0133",
+    "id": "aif-0156",
     "domain": 3,
     "task": "3.1",
     "type": "single",
@@ -3761,7 +4369,7 @@
     ]
   },
   {
-    "id": "aif-0134",
+    "id": "aif-0157",
     "domain": 3,
     "task": "3.1",
     "type": "single",
@@ -3789,7 +4397,7 @@
     ]
   },
   {
-    "id": "aif-0135",
+    "id": "aif-0158",
     "domain": 3,
     "task": "3.1",
     "type": "single",
@@ -3817,212 +4425,64 @@
     ]
   },
   {
-    "id": "aif-0136",
+    "id": "aif-0159",
     "domain": 3,
     "task": "3.1",
     "type": "single",
     "pick": 1,
-    "stem": "A team is building an application on a large language model (LLM). During testing, the team finds that the generated text is too repetitive and lacks variety. Which parameter should the team change?",
+    "stem": "A company is creating a chatbot that answers employee questions about company policies. The policies change often and the chatbot must reflect updates in near real time. The company also has to pick a large language model (LLM). Which solution meets these requirements?",
     "options": {
-      "A": "Optimizer type",
-      "B": "Temperature",
-      "C": "Batch size",
-      "D": "Learning rate"
-    },
-    "answer": [
-      "B"
-    ],
-    "clues": [
-      "too repetitive and lacks variety"
-    ],
-    "explain": "Temperature is an inference parameter that controls randomness in token selection. Raising it makes the LLM pick less likely tokens more often, which produces more varied output.",
-    "trap": "Batch size, learning rate, and optimizer type are training hyperparameters. Changing them does not alter how varied the responses are at inference time.",
-    "origin": "community",
-    "tags": [
-      "temperature",
-      "inference-parameters",
-      "llm"
-    ]
-  },
-  {
-    "id": "aif-0137",
-    "domain": 3,
-    "task": "3.1",
-    "type": "single",
-    "pick": 1,
-    "stem": "A video streaming service wants its customers to search and filter images by typing natural language descriptions. To do this, the service needs a vector database that supports similarity search and nearest neighbor queries. Which AWS service meets these requirements?",
-    "options": {
-      "A": "Amazon Comprehend",
-      "B": "Amazon Personalize",
-      "C": "Amazon Polly",
-      "D": "Amazon OpenSearch Service"
-    },
-    "answer": [
-      "D"
-    ],
-    "clues": [
-      "vector database",
-      "similarity search and nearest neighbor queries"
-    ],
-    "explain": "Amazon OpenSearch Service includes a vector engine with k-NN search. It can store image embeddings and return the closest matches to an embedded text query.",
-    "trap": "Amazon Personalize makes recommendations and Amazon Comprehend analyzes text, but neither one is a vector database for similarity search.",
-    "origin": "community",
-    "tags": [
-      "opensearch",
-      "vector-database",
-      "k-nn",
-      "semantic-search"
-    ]
-  },
-  {
-    "id": "aif-0138",
-    "domain": 3,
-    "task": "3.1",
-    "type": "single",
-    "pick": 1,
-    "stem": "A retailer is designing an AI solution that produces both images and written descriptions for its product catalog. The retailer must choose a foundation model (FM) and has to compare the kinds of output that each FM can produce. Which FM characteristic is the retailer evaluating?",
-    "options": {
-      "A": "Model customization",
-      "B": "Latency",
-      "C": "Model size",
-      "D": "Modality"
-    },
-    "answer": [
-      "D"
-    ],
-    "clues": [
-      "both images and written descriptions",
-      "the kinds of output that each FM can produce"
-    ],
-    "explain": "Modality refers to the data types that a model accepts and generates, such as text, images, audio, or video. Needing both image and text output is a modality requirement.",
-    "trap": "Model size and latency affect cost and speed, and customization refers to fine-tuning options. None of them describes which output types the FM supports.",
-    "origin": "community",
-    "tags": [
-      "modality",
-      "model-selection",
-      "foundation-models"
-    ]
-  },
-  {
-    "id": "aif-0139",
-    "domain": 3,
-    "task": "3.1",
-    "type": "single",
-    "pick": 1,
-    "stem": "A studio produces video content. The studio wants to use generative AI to create original material and to shorten the time it takes to produce videos. Which solution meets these requirements in the MOST operationally efficient way?",
-    "options": {
-      "A": "Generate the videos directly with the Amazon Nova Reel model on Amazon Bedrock.",
-      "B": "Generate intermediate images with the Amazon Nova Canvas model on Amazon Bedrock. Assemble the videos in editing software.",
-      "C": "Generate intermediate images with the Amazon Titan Image Generator model on Amazon Bedrock. Assemble the videos in editing software.",
-      "D": "Generate the videos directly with the Amazon Nova Pro model on Amazon Bedrock."
-    },
-    "answer": [
-      "A"
-    ],
-    "clues": [
-      "shorten the time it takes to produce videos",
-      "MOST operationally efficient"
-    ],
-    "explain": "Amazon Nova Reel is a video generation model that creates short video clips from text or image prompts, which removes the manual image-to-video editing step.",
-    "trap": "Nova Pro can understand video as input but cannot generate video. Image models such as Nova Canvas still require manual editing work to produce a finished video.",
-    "origin": "community",
-    "tags": [
-      "nova-reel",
-      "bedrock",
-      "video-generation"
-    ]
-  },
-  {
-    "id": "aif-0140",
-    "domain": 3,
-    "task": "3.1",
-    "type": "single",
-    "pick": 1,
-    "stem": "A team is building a Retrieval Augmented Generation (RAG) application with foundation models (FMs). The team needs an AWS service that can store embeddings in a vector database. Which AWS service or feature meets this need?",
-    "options": {
-      "A": "Amazon Textract",
-      "B": "Amazon OpenSearch Service",
-      "C": "Amazon Transcribe",
-      "D": "Amazon SageMaker Ground Truth"
-    },
-    "answer": [
-      "B"
-    ],
-    "clues": [
-      "store embeddings in a vector database"
-    ],
-    "explain": "Amazon OpenSearch Service has a vector engine that stores embeddings and runs k-NN similarity search. It can serve as the vector store for Amazon Bedrock Knowledge Bases.",
-    "trap": "Textract and Transcribe extract text from documents and audio, which can feed a RAG pipeline, but they do not store or search embeddings.",
-    "origin": "community",
-    "tags": [
-      "opensearch",
-      "vector-database",
-      "rag",
-      "embeddings"
-    ]
-  },
-  {
-    "id": "aif-0141",
-    "domain": 3,
-    "task": "3.1",
-    "type": "single",
-    "pick": 1,
-    "stem": "A company is evaluating the Amazon Nova family of models in Amazon Bedrock. The company needs a model that accepts multimodal input and works in many languages. Which Nova model meets these requirements MOST cost-effectively?",
-    "options": {
-      "A": "Nova Canvas",
-      "B": "Nova Pro",
-      "C": "Nova Lite",
-      "D": "Nova Reel"
+      "A": "Choose a foundation model (FM) in Amazon Bedrock and build an application around it.",
+      "B": "Fine-tune an LLM on the policy text by using Amazon SageMaker AI.",
+      "C": "Build a Retrieval Augmented Generation (RAG) workflow with Amazon Bedrock Knowledge Bases.",
+      "D": "Build a custom Q App with Amazon Q Business."
     },
     "answer": [
       "C"
     ],
     "clues": [
-      "accepts multimodal input",
-      "many languages",
-      "MOST cost-effectively"
+      "change often",
+      "near real time"
     ],
-    "explain": "Nova Lite is a low-cost multimodal understanding model that processes text, images, and video and supports many languages, at a lower price than Nova Pro.",
-    "trap": "Nova Pro also meets the functional need but costs more. Nova Canvas and Nova Reel are image and video generation models, not multilingual understanding models.",
+    "explain": "RAG retrieves the latest policy documents at query time, so updating the knowledge base is enough for answers to reflect changes quickly.",
+    "trap": "Fine-tuning must be repeated for every change, and a bare FM has no access to the policies. A Q App does not address the model-grounding requirement.",
     "origin": "community",
     "tags": [
-      "nova",
-      "bedrock",
-      "model-selection",
-      "multimodal"
-    ]
-  },
-  {
-    "id": "aif-0142",
-    "domain": 3,
-    "task": "3.1",
-    "type": "single",
-    "pick": 1,
-    "stem": "A company wants an AI assistant that answers user questions. To respond, the assistant must consult specific data sources, call external APIs, draft several candidate answers, and then compare and rank those candidates. Which Amazon Bedrock feature or resource meets these requirements?",
-    "options": {
-      "A": "Prompt Management",
-      "B": "Agents",
-      "C": "Knowledge Bases",
-      "D": "Response streaming"
-    },
-    "answer": [
-      "B"
-    ],
-    "clues": [
-      "call external APIs",
-      "compare and rank those candidates"
-    ],
-    "explain": "Amazon Bedrock Agents break a request into steps, invoke APIs through action groups, query knowledge bases, and reason over intermediate results to choose the best response.",
-    "trap": "Knowledge Bases supply retrieved context but cannot call external APIs or orchestrate multistep reasoning. Prompt Management stores prompts, and streaming only changes how output is delivered.",
-    "origin": "community",
-    "tags": [
-      "bedrock-agents",
-      "agents",
+      "rag",
+      "knowledge-bases",
       "bedrock"
     ]
   },
   {
-    "id": "aif-0143",
+    "id": "aif-0160",
+    "domain": 3,
+    "task": "3.1",
+    "type": "single",
+    "pick": 1,
+    "stem": "A design firm uses a foundation model (FM) on Amazon Bedrock to generate images for client projects. The firm wants to control how detailed or abstract each image looks. Which model parameter should the firm change?",
+    "options": {
+      "A": "Generation step",
+      "B": "Token length",
+      "C": "Model checkpoint",
+      "D": "Batch size"
+    },
+    "answer": [
+      "A"
+    ],
+    "clues": [
+      "how detailed or abstract each image looks"
+    ],
+    "explain": "In diffusion image models, the number of generation steps controls how much the image is refined, affecting its level of detail.",
+    "trap": "Checkpoints and batch size are training concepts, and token length applies to text models rather than image detail.",
+    "origin": "community",
+    "tags": [
+      "bedrock",
+      "image-generation",
+      "inference-parameters"
+    ]
+  },
+  {
+    "id": "aif-0161",
     "domain": 3,
     "task": "3.2",
     "type": "single",
@@ -4051,7 +4511,7 @@
     ]
   },
   {
-    "id": "aif-0144",
+    "id": "aif-0162",
     "domain": 3,
     "task": "3.2",
     "type": "single",
@@ -4079,7 +4539,7 @@
     ]
   },
   {
-    "id": "aif-0145",
+    "id": "aif-0163",
     "domain": 3,
     "task": "3.2",
     "type": "single",
@@ -4108,7 +4568,7 @@
     ]
   },
   {
-    "id": "aif-0146",
+    "id": "aif-0164",
     "domain": 3,
     "task": "3.2",
     "type": "single",
@@ -4137,7 +4597,7 @@
     ]
   },
   {
-    "id": "aif-0147",
+    "id": "aif-0165",
     "domain": 3,
     "task": "3.2",
     "type": "single",
@@ -4165,7 +4625,7 @@
     ]
   },
   {
-    "id": "aif-0148",
+    "id": "aif-0166",
     "domain": 3,
     "task": "3.2",
     "type": "single",
@@ -4193,7 +4653,7 @@
     ]
   },
   {
-    "id": "aif-0149",
+    "id": "aif-0167",
     "domain": 3,
     "task": "3.2",
     "type": "single",
@@ -4222,7 +4682,7 @@
     ]
   },
   {
-    "id": "aif-0150",
+    "id": "aif-0168",
     "domain": 3,
     "task": "3.2",
     "type": "single",
@@ -4250,7 +4710,7 @@
     ]
   },
   {
-    "id": "aif-0151",
+    "id": "aif-0169",
     "domain": 3,
     "task": "3.2",
     "type": "single",
@@ -4278,7 +4738,7 @@
     ]
   },
   {
-    "id": "aif-0152",
+    "id": "aif-0170",
     "domain": 3,
     "task": "3.2",
     "type": "single",
@@ -4305,7 +4765,62 @@
     ]
   },
   {
-    "id": "aif-0153",
+    "id": "aif-0171",
+    "domain": 3,
+    "task": "3.2",
+    "type": "single",
+    "pick": 1,
+    "stem": "A company finds that its image-generating foundation model (FM) keeps producing pictures that have nothing to do with the prompts. The company wants to adjust its prompting approach to reduce these unrelated images. Which solution meets this requirement?",
+    "options": {
+      "A": "Write deliberately vague prompts.",
+      "B": "Write only positive prompts.",
+      "C": "Write zero-shot prompts.",
+      "D": "Write negative prompts."
+    },
+    "answer": [
+      "D"
+    ],
+    "clues": [
+      "reduce these unrelated images"
+    ],
+    "explain": "Negative prompts tell an image model what to exclude, which steers output away from unwanted or unrelated content.",
+    "trap": "Positive prompts only describe what to include, and vague prompts make drift worse. Zero-shot prompting concerns examples, not excluding content.",
+    "origin": "community",
+    "tags": [
+      "prompt-engineering",
+      "negative-prompts"
+    ]
+  },
+  {
+    "id": "aif-0172",
+    "domain": 3,
+    "task": "3.2",
+    "type": "single",
+    "pick": 1,
+    "stem": "A retailer plans to use a large language model (LLM) to produce short descriptions that focus on specific features of each product. Which prompt engineering technique meets this requirement?",
+    "options": {
+      "A": "Write long, product-specific prompts so each description is exact and customized.",
+      "B": "Write a prompt per product category that stresses the key features and states the required output format and length.",
+      "C": "Write a single general prompt for every product and manually edit each response to make it shorter and more specific.",
+      "D": "Pack many varied product features into every prompt so the descriptions come out creative and distinct."
+    },
+    "answer": [
+      "B"
+    ],
+    "clues": [
+      "short descriptions",
+      "specific features of each product"
+    ],
+    "explain": "Category-level prompts that name the key features and specify the format and length steer the model toward concise, feature-focused text without per-item manual work.",
+    "trap": "A single generic prompt needs manual editing, and cramming varied features invites unfocused output. Option D gives no length or format control.",
+    "origin": "community",
+    "tags": [
+      "prompt-engineering",
+      "llm"
+    ]
+  },
+  {
+    "id": "aif-0173",
     "domain": 3,
     "task": "3.2",
     "type": "single",
@@ -4334,7 +4849,7 @@
     ]
   },
   {
-    "id": "aif-0154",
+    "id": "aif-0174",
     "domain": 3,
     "task": "3.2",
     "type": "single",
@@ -4362,7 +4877,7 @@
     ]
   },
   {
-    "id": "aif-0155",
+    "id": "aif-0175",
     "domain": 3,
     "task": "3.2",
     "type": "single",
@@ -4391,7 +4906,7 @@
     ]
   },
   {
-    "id": "aif-0156",
+    "id": "aif-0176",
     "domain": 3,
     "task": "3.2",
     "type": "single",
@@ -4419,7 +4934,7 @@
     ]
   },
   {
-    "id": "aif-0157",
+    "id": "aif-0177",
     "domain": 3,
     "task": "3.2",
     "type": "single",
@@ -4447,7 +4962,7 @@
     ]
   },
   {
-    "id": "aif-0158",
+    "id": "aif-0178",
     "domain": 3,
     "task": "3.2",
     "type": "single",
@@ -4476,7 +4991,7 @@
     ]
   },
   {
-    "id": "aif-0159",
+    "id": "aif-0179",
     "domain": 3,
     "task": "3.2",
     "type": "single",
@@ -4503,7 +5018,7 @@
     ]
   },
   {
-    "id": "aif-0160",
+    "id": "aif-0180",
     "domain": 3,
     "task": "3.2",
     "type": "single",
@@ -4529,7 +5044,7 @@
     ]
   },
   {
-    "id": "aif-0161",
+    "id": "aif-0181",
     "domain": 3,
     "task": "3.2",
     "type": "single",
@@ -4557,7 +5072,7 @@
     ]
   },
   {
-    "id": "aif-0162",
+    "id": "aif-0182",
     "domain": 3,
     "task": "3.2",
     "type": "single",
@@ -4585,7 +5100,34 @@
     ]
   },
   {
-    "id": "aif-0163",
+    "id": "aif-0183",
+    "domain": 3,
+    "task": "3.2",
+    "type": "single",
+    "pick": 1,
+    "stem": "A bank is building a chatbot that answers customer questions about opening an account, using public bank documents to form its responses. The bank uses Amazon Bedrock and wants prompt engineering to improve the answers by supplying guiding hints or keywords inside the prompt that steer the model's output. Which prompt engineering technique meets these requirements?",
+    "options": {
+      "A": "Few-shot prompting",
+      "B": "Zero-shot prompting",
+      "C": "Directional stimulus prompting",
+      "D": "Complexity-based prompting"
+    },
+    "answer": [
+      "C"
+    ],
+    "clues": [
+      "guiding hints or keywords inside the prompt"
+    ],
+    "explain": "Directional stimulus prompting adds cues or keywords to the prompt that nudge the model toward the desired content and tone.",
+    "trap": "Few-shot prompting supplies worked examples rather than hints, zero-shot gives none, and complexity-based prompting selects complex reasoning chains.",
+    "origin": "community",
+    "tags": [
+      "prompt-engineering",
+      "bedrock"
+    ]
+  },
+  {
+    "id": "aif-0184",
     "domain": 3,
     "task": "3.2",
     "type": "single",
@@ -4614,7 +5156,7 @@
     ]
   },
   {
-    "id": "aif-0164",
+    "id": "aif-0185",
     "domain": 3,
     "task": "3.2",
     "type": "single",
@@ -4643,7 +5185,7 @@
     ]
   },
   {
-    "id": "aif-0165",
+    "id": "aif-0186",
     "domain": 3,
     "task": "3.3",
     "type": "single",
@@ -4672,7 +5214,7 @@
     ]
   },
   {
-    "id": "aif-0166",
+    "id": "aif-0187",
     "domain": 3,
     "task": "3.3",
     "type": "single",
@@ -4700,7 +5242,7 @@
     ]
   },
   {
-    "id": "aif-0167",
+    "id": "aif-0188",
     "domain": 3,
     "task": "3.3",
     "type": "single",
@@ -4729,7 +5271,7 @@
     ]
   },
   {
-    "id": "aif-0168",
+    "id": "aif-0189",
     "domain": 3,
     "task": "3.3",
     "type": "single",
@@ -4758,7 +5300,7 @@
     ]
   },
   {
-    "id": "aif-0169",
+    "id": "aif-0190",
     "domain": 3,
     "task": "3.3",
     "type": "single",
@@ -4785,7 +5327,7 @@
     ]
   },
   {
-    "id": "aif-0170",
+    "id": "aif-0191",
     "domain": 3,
     "task": "3.3",
     "type": "single",
@@ -4814,7 +5356,7 @@
     ]
   },
   {
-    "id": "aif-0171",
+    "id": "aif-0192",
     "domain": 3,
     "task": "3.3",
     "type": "single",
@@ -4842,7 +5384,7 @@
     ]
   },
   {
-    "id": "aif-0172",
+    "id": "aif-0193",
     "domain": 3,
     "task": "3.3",
     "type": "single",
@@ -4870,7 +5412,7 @@
     ]
   },
   {
-    "id": "aif-0173",
+    "id": "aif-0194",
     "domain": 3,
     "task": "3.3",
     "type": "single",
@@ -4899,7 +5441,7 @@
     ]
   },
   {
-    "id": "aif-0174",
+    "id": "aif-0195",
     "domain": 3,
     "task": "3.3",
     "type": "single",
@@ -4927,7 +5469,7 @@
     ]
   },
   {
-    "id": "aif-0175",
+    "id": "aif-0196",
     "domain": 3,
     "task": "3.3",
     "type": "single",
@@ -4955,7 +5497,89 @@
     ]
   },
   {
-    "id": "aif-0176",
+    "id": "aif-0197",
+    "domain": 3,
+    "task": "3.3",
+    "type": "single",
+    "pick": 1,
+    "stem": "A company trains an AI model by using supervised learning on a small labeled dataset tailored to one target task. Which step of the foundation model (FM) lifecycle does this describe?",
+    "options": {
+      "A": "Data selection",
+      "B": "Fine-tuning",
+      "C": "Evaluation",
+      "D": "Pre-training"
+    },
+    "answer": [
+      "B"
+    ],
+    "clues": [
+      "small labeled dataset"
+    ],
+    "explain": "Fine-tuning adapts an already pre-trained FM to a specific task using a small labeled dataset.",
+    "trap": "Pre-training uses huge unlabeled datasets, data selection precedes training, and evaluation measures results rather than training the model.",
+    "origin": "community",
+    "tags": [
+      "fine-tuning",
+      "fm-lifecycle"
+    ]
+  },
+  {
+    "id": "aif-0198",
+    "domain": 3,
+    "task": "3.3",
+    "type": "single",
+    "pick": 1,
+    "stem": "A company is adding a feature to its application that will polish the style of output messages. The company plans to fine-tune a large language model (LLM) on Amazon Bedrock to deliver it. What type of data does the company need?",
+    "options": {
+      "A": "Samples that pair each input message with its output message",
+      "B": "Only samples of input messages",
+      "C": "Only samples of output messages",
+      "D": "Input samples and output samples kept in unrelated, separate sets"
+    },
+    "answer": [
+      "A"
+    ],
+    "clues": [
+      "fine-tune a large language model"
+    ],
+    "explain": "Fine-tuning on Bedrock uses labeled prompt and completion pairs so the model learns how to transform an input into the desired output style.",
+    "trap": "Inputs alone or outputs alone give no mapping to learn, and unpaired sets lose the link between each input and its target output.",
+    "origin": "community",
+    "tags": [
+      "bedrock",
+      "fine-tuning",
+      "training-data"
+    ]
+  },
+  {
+    "id": "aif-0199",
+    "domain": 3,
+    "task": "3.3",
+    "type": "single",
+    "pick": 1,
+    "stem": "A company must collect a large dataset to train an AI assistant for one particular subject area. Which dataset meets this requirement?",
+    "options": {
+      "A": "Varied conversations that use the relevant terminology",
+      "B": "Sentiment scores of news articles",
+      "C": "General-purpose historical sales time series",
+      "D": "Unique product IDs paired with user IDs"
+    },
+    "answer": [
+      "A"
+    ],
+    "clues": [
+      "particular subject area"
+    ],
+    "explain": "A conversational assistant needs diverse dialogue samples containing the domain's vocabulary so it learns how to respond in that subject area.",
+    "trap": "Sales time series, news sentiment and ID pairs contain no dialogue or domain language, so they cannot teach an assistant to converse on the topic.",
+    "origin": "community",
+    "tags": [
+      "training-data",
+      "chatbots"
+    ]
+  },
+  {
+    "id": "aif-0200",
     "domain": 3,
     "task": "3.3",
     "type": "single",
@@ -4986,7 +5610,7 @@
     ]
   },
   {
-    "id": "aif-0177",
+    "id": "aif-0201",
     "domain": 3,
     "task": "3.3",
     "type": "single",
@@ -5015,7 +5639,7 @@
     ]
   },
   {
-    "id": "aif-0178",
+    "id": "aif-0202",
     "domain": 3,
     "task": "3.3",
     "type": "single",
@@ -5044,7 +5668,7 @@
     ]
   },
   {
-    "id": "aif-0179",
+    "id": "aif-0203",
     "domain": 3,
     "task": "3.4",
     "type": "single",
@@ -5072,7 +5696,7 @@
     ]
   },
   {
-    "id": "aif-0180",
+    "id": "aif-0204",
     "domain": 3,
     "task": "3.4",
     "type": "single",
@@ -5100,7 +5724,7 @@
     ]
   },
   {
-    "id": "aif-0181",
+    "id": "aif-0205",
     "domain": 3,
     "task": "3.4",
     "type": "single",
@@ -5129,7 +5753,7 @@
     ]
   },
   {
-    "id": "aif-0182",
+    "id": "aif-0206",
     "domain": 3,
     "task": "3.4",
     "type": "single",
@@ -5158,7 +5782,7 @@
     ]
   },
   {
-    "id": "aif-0183",
+    "id": "aif-0207",
     "domain": 3,
     "task": "3.4",
     "type": "single",
@@ -5186,7 +5810,7 @@
     ]
   },
   {
-    "id": "aif-0184",
+    "id": "aif-0208",
     "domain": 3,
     "task": "3.4",
     "type": "single",
@@ -5215,7 +5839,7 @@
     ]
   },
   {
-    "id": "aif-0185",
+    "id": "aif-0209",
     "domain": 3,
     "task": "3.4",
     "type": "single",
@@ -5243,7 +5867,34 @@
     ]
   },
   {
-    "id": "aif-0186",
+    "id": "aif-0210",
+    "domain": 3,
+    "task": "3.4",
+    "type": "single",
+    "pick": 1,
+    "stem": "Which strategy will show whether a foundation model (FM) actually meets the organization's business objectives?",
+    "options": {
+      "A": "Measure the compute resources needed to deploy the model.",
+      "B": "Check how well the model fits the specific use cases.",
+      "C": "Inspect the model's architecture and hyperparameters.",
+      "D": "Test the model on benchmark datasets."
+    },
+    "answer": [
+      "B"
+    ],
+    "clues": [
+      "meets the organization's business objectives"
+    ],
+    "explain": "Business fit is judged by how well the model performs on the organization's own use cases, not by generic scores or technical internals.",
+    "trap": "Benchmark results are general and may not reflect the business task, and architecture or compute cost say little about meeting objectives.",
+    "origin": "community",
+    "tags": [
+      "fm-evaluation",
+      "business-metrics"
+    ]
+  },
+  {
+    "id": "aif-0211",
     "domain": 3,
     "task": "3.4",
     "type": "single",
@@ -5272,7 +5923,7 @@
     ]
   },
   {
-    "id": "aif-0187",
+    "id": "aif-0212",
     "domain": 3,
     "task": "3.4",
     "type": "single",
@@ -5301,7 +5952,7 @@
     ]
   },
   {
-    "id": "aif-0188",
+    "id": "aif-0213",
     "domain": 3,
     "task": "3.4",
     "type": "single",
@@ -5328,7 +5979,7 @@
     ]
   },
   {
-    "id": "aif-0189",
+    "id": "aif-0214",
     "domain": 3,
     "task": "3.4",
     "type": "single",
@@ -5358,7 +6009,7 @@
     ]
   },
   {
-    "id": "aif-0190",
+    "id": "aif-0215",
     "domain": 3,
     "task": "3.4",
     "type": "single",
@@ -5387,7 +6038,7 @@
     ]
   },
   {
-    "id": "aif-0191",
+    "id": "aif-0216",
     "domain": 3,
     "task": "3.4",
     "type": "single",
@@ -5415,7 +6066,7 @@
     ]
   },
   {
-    "id": "aif-0192",
+    "id": "aif-0217",
     "domain": 4,
     "task": "4.1",
     "type": "single",
@@ -5444,7 +6095,7 @@
     ]
   },
   {
-    "id": "aif-0193",
+    "id": "aif-0218",
     "domain": 4,
     "task": "4.1",
     "type": "single",
@@ -5471,7 +6122,7 @@
     ]
   },
   {
-    "id": "aif-0194",
+    "id": "aif-0219",
     "domain": 4,
     "task": "4.1",
     "type": "single",
@@ -5500,7 +6151,7 @@
     ]
   },
   {
-    "id": "aif-0195",
+    "id": "aif-0220",
     "domain": 4,
     "task": "4.1",
     "type": "multi",
@@ -5531,7 +6182,7 @@
     ]
   },
   {
-    "id": "aif-0196",
+    "id": "aif-0221",
     "domain": 4,
     "task": "4.1",
     "type": "single",
@@ -5559,7 +6210,7 @@
     ]
   },
   {
-    "id": "aif-0197",
+    "id": "aif-0222",
     "domain": 4,
     "task": "4.1",
     "type": "single",
@@ -5588,7 +6239,7 @@
     ]
   },
   {
-    "id": "aif-0198",
+    "id": "aif-0223",
     "domain": 4,
     "task": "4.1",
     "type": "single",
@@ -5615,7 +6266,7 @@
     ]
   },
   {
-    "id": "aif-0199",
+    "id": "aif-0224",
     "domain": 4,
     "task": "4.1",
     "type": "single",
@@ -5642,7 +6293,7 @@
     ]
   },
   {
-    "id": "aif-0200",
+    "id": "aif-0225",
     "domain": 4,
     "task": "4.1",
     "type": "single",
@@ -5669,7 +6320,7 @@
     ]
   },
   {
-    "id": "aif-0201",
+    "id": "aif-0226",
     "domain": 4,
     "task": "4.1",
     "type": "single",
@@ -5699,7 +6350,7 @@
     ]
   },
   {
-    "id": "aif-0202",
+    "id": "aif-0227",
     "domain": 4,
     "task": "4.1",
     "type": "multi",
@@ -5730,7 +6381,7 @@
     ]
   },
   {
-    "id": "aif-0203",
+    "id": "aif-0228",
     "domain": 4,
     "task": "4.1",
     "type": "single",
@@ -5759,7 +6410,7 @@
     ]
   },
   {
-    "id": "aif-0204",
+    "id": "aif-0229",
     "domain": 4,
     "task": "4.1",
     "type": "single",
@@ -5788,7 +6439,7 @@
     ]
   },
   {
-    "id": "aif-0205",
+    "id": "aif-0230",
     "domain": 4,
     "task": "4.1",
     "type": "single",
@@ -5817,7 +6468,34 @@
     ]
   },
   {
-    "id": "aif-0206",
+    "id": "aif-0231",
+    "domain": 4,
+    "task": "4.1",
+    "type": "single",
+    "pick": 1,
+    "stem": "Which technique can a company use during the post-processing stage of the ML lifecycle to reduce bias and toxicity in generative AI applications?",
+    "options": {
+      "A": "Feature engineering",
+      "B": "Data augmentation",
+      "C": "Adversarial training",
+      "D": "Human-in-the-loop"
+    },
+    "answer": [
+      "D"
+    ],
+    "clues": [
+      "post-processing stage"
+    ],
+    "explain": "Human reviewers can check and correct model outputs after generation, catching biased or toxic content before it reaches users.",
+    "trap": "Data augmentation, feature engineering and adversarial training all act earlier, on data or training, rather than on outputs after generation.",
+    "origin": "community",
+    "tags": [
+      "human-in-the-loop",
+      "responsible-ai"
+    ]
+  },
+  {
+    "id": "aif-0232",
     "domain": 4,
     "task": "4.1",
     "type": "single",
@@ -5846,7 +6524,7 @@
     ]
   },
   {
-    "id": "aif-0207",
+    "id": "aif-0233",
     "domain": 4,
     "task": "4.1",
     "type": "single",
@@ -5874,7 +6552,7 @@
     ]
   },
   {
-    "id": "aif-0208",
+    "id": "aif-0234",
     "domain": 4,
     "task": "4.1",
     "type": "multi",
@@ -5904,7 +6582,7 @@
     ]
   },
   {
-    "id": "aif-0209",
+    "id": "aif-0235",
     "domain": 4,
     "task": "4.1",
     "type": "single",
@@ -5931,7 +6609,7 @@
     ]
   },
   {
-    "id": "aif-0210",
+    "id": "aif-0236",
     "domain": 4,
     "task": "4.1",
     "type": "single",
@@ -5959,7 +6637,7 @@
     ]
   },
   {
-    "id": "aif-0211",
+    "id": "aif-0237",
     "domain": 4,
     "task": "4.1",
     "type": "single",
@@ -5986,7 +6664,7 @@
     ]
   },
   {
-    "id": "aif-0212",
+    "id": "aif-0238",
     "domain": 4,
     "task": "4.1",
     "type": "single",
@@ -6015,7 +6693,7 @@
     ]
   },
   {
-    "id": "aif-0213",
+    "id": "aif-0239",
     "domain": 4,
     "task": "4.1",
     "type": "multi",
@@ -6046,7 +6724,7 @@
     ]
   },
   {
-    "id": "aif-0214",
+    "id": "aif-0240",
     "domain": 4,
     "task": "4.1",
     "type": "single",
@@ -6073,95 +6751,7 @@
     ]
   },
   {
-    "id": "aif-0215",
-    "domain": 4,
-    "task": "4.1",
-    "type": "single",
-    "pick": 1,
-    "stem": "A financial services company uses a generative AI chatbot and must make sure that the chatbot gives factual answers to meet regulatory compliance requirements. Which solution helps prevent the underlying foundation model (FM) from returning hallucinated responses?",
-    "options": {
-      "A": "Use AWS Config to query compliance metadata with natural language.",
-      "B": "Configure Amazon Bedrock Guardrails to evaluate user inputs and model responses.",
-      "C": "Use Amazon GuardDuty to detect potentially malicious activity in AWS accounts.",
-      "D": "Use AWS Audit Manager to prepare IT audit and compliance reports."
-    },
-    "answer": [
-      "B"
-    ],
-    "clues": [
-      "gives factual answers",
-      "hallucinated responses"
-    ],
-    "explain": "Amazon Bedrock Guardrails can run contextual grounding checks that compare model responses with the source material and the user query. Responses that are not grounded or relevant are blocked, which reduces hallucinations.",
-    "trap": "AWS Config and AWS Audit Manager support infrastructure compliance and audit evidence but do not check model output. GuardDuty detects threats in AWS accounts, not inaccurate answers.",
-    "origin": "community",
-    "tags": [
-      "bedrock-guardrails",
-      "hallucination",
-      "grounding"
-    ]
-  },
-  {
-    "id": "aif-0216",
-    "domain": 4,
-    "task": "4.1",
-    "type": "single",
-    "pick": 1,
-    "stem": "An organization is adding AI capabilities to its customer services. It must make sure that the AI system is fair and that its outputs can be explained. The organization plans to make training mandatory for the people who build the system. Which training topic meets these requirements?",
-    "options": {
-      "A": "Training on data privacy and encryption standards",
-      "B": "Training on advanced ML algorithm design",
-      "C": "Training on advanced programming techniques",
-      "D": "Training on bias awareness and responsible AI practices"
-    },
-    "answer": [
-      "D"
-    ],
-    "clues": [
-      "the AI system is fair",
-      "its outputs can be explained"
-    ],
-    "explain": "Fairness and explainability are core responsible AI dimensions. Training the developers to recognize bias and to apply responsible AI practices addresses both goals directly.",
-    "trap": "Data privacy and encryption training protects data but does nothing for fairness or explainability. Programming or algorithm skills do not teach how to detect and reduce bias.",
-    "origin": "community",
-    "tags": [
-      "responsible-ai",
-      "bias",
-      "fairness"
-    ]
-  },
-  {
-    "id": "aif-0217",
-    "domain": 4,
-    "task": "4.1",
-    "type": "single",
-    "pick": 1,
-    "stem": "An education company is building online tutoring applications on large language models (LLMs). The company must add configurable safeguards so that the LLMs adhere to standard safety policies. Which solution meets these requirements with the LEAST effort?",
-    "options": {
-      "A": "Amazon Bedrock playgrounds",
-      "B": "Amazon SageMaker JumpStart",
-      "C": "Amazon SageMaker Clarify",
-      "D": "Amazon Bedrock Guardrails"
-    },
-    "answer": [
-      "D"
-    ],
-    "clues": [
-      "configurable safeguards",
-      "LEAST effort"
-    ],
-    "explain": "Amazon Bedrock Guardrails lets you configure content filters, denied topics, word filters, and PII redaction for model inputs and outputs, which enforces safety policies without custom code.",
-    "trap": "SageMaker Clarify detects bias and explains predictions but does not filter LLM responses. Playgrounds are for experimenting with prompts, and JumpStart is a model hub.",
-    "origin": "community",
-    "tags": [
-      "guardrails",
-      "bedrock",
-      "responsible-ai",
-      "safety"
-    ]
-  },
-  {
-    "id": "aif-0218",
+    "id": "aif-0241",
     "domain": 4,
     "task": "4.2",
     "type": "single",
@@ -6190,7 +6780,7 @@
     ]
   },
   {
-    "id": "aif-0219",
+    "id": "aif-0242",
     "domain": 4,
     "task": "4.2",
     "type": "single",
@@ -6219,7 +6809,7 @@
     ]
   },
   {
-    "id": "aif-0220",
+    "id": "aif-0243",
     "domain": 4,
     "task": "4.2",
     "type": "single",
@@ -6246,7 +6836,7 @@
     ]
   },
   {
-    "id": "aif-0221",
+    "id": "aif-0244",
     "domain": 4,
     "task": "4.2",
     "type": "single",
@@ -6275,7 +6865,34 @@
     ]
   },
   {
-    "id": "aif-0222",
+    "id": "aif-0245",
+    "domain": 4,
+    "task": "4.2",
+    "type": "single",
+    "pick": 1,
+    "stem": "A bank is using a foundation model (FM) to make loan approval decisions. For security and audit reasons, the bank must be able to explain the AI solution's decisions. Which factor affects how explainable those decisions are?",
+    "options": {
+      "A": "Model complexity",
+      "B": "Training time",
+      "C": "Deployment time",
+      "D": "Number of hyperparameters"
+    },
+    "answer": [
+      "A"
+    ],
+    "clues": [
+      "must be able to explain"
+    ],
+    "explain": "Simpler models are easier to interpret, while highly complex models behave like black boxes, so complexity directly determines explainability.",
+    "trap": "Training time, deployment time and hyperparameter count describe effort or configuration, not how understandable a decision is.",
+    "origin": "community",
+    "tags": [
+      "explainability",
+      "responsible-ai"
+    ]
+  },
+  {
+    "id": "aif-0246",
     "domain": 4,
     "task": "4.2",
     "type": "single",
@@ -6303,7 +6920,7 @@
     ]
   },
   {
-    "id": "aif-0223",
+    "id": "aif-0247",
     "domain": 4,
     "task": "4.2",
     "type": "single",
@@ -6332,7 +6949,7 @@
     ]
   },
   {
-    "id": "aif-0224",
+    "id": "aif-0248",
     "domain": 4,
     "task": "4.2",
     "type": "single",
@@ -6360,7 +6977,7 @@
     ]
   },
   {
-    "id": "aif-0225",
+    "id": "aif-0249",
     "domain": 4,
     "task": "4.2",
     "type": "single",
@@ -6389,7 +7006,7 @@
     ]
   },
   {
-    "id": "aif-0226",
+    "id": "aif-0250",
     "domain": 4,
     "task": "4.2",
     "type": "single",
@@ -6418,7 +7035,7 @@
     ]
   },
   {
-    "id": "aif-0227",
+    "id": "aif-0251",
     "domain": 4,
     "task": "4.2",
     "type": "single",
@@ -6446,7 +7063,7 @@
     ]
   },
   {
-    "id": "aif-0228",
+    "id": "aif-0252",
     "domain": 4,
     "task": "4.2",
     "type": "single",
@@ -6475,7 +7092,34 @@
     ]
   },
   {
-    "id": "aif-0229",
+    "id": "aif-0253",
+    "domain": 4,
+    "task": "4.2",
+    "type": "single",
+    "pick": 1,
+    "stem": "A financial company wants workflows that route ML predictions to human reviewers. It needs to set confidence thresholds for its use case and change them over time. Which AWS service meets these requirements?",
+    "options": {
+      "A": "Amazon Inspector",
+      "B": "Amazon Augmented AI (Amazon A2I)",
+      "C": "AWS Audit Manager",
+      "D": "Amazon Personalize"
+    },
+    "answer": [
+      "B"
+    ],
+    "clues": [
+      "route ML predictions to human reviewers"
+    ],
+    "explain": "Amazon A2I builds human review workflows and triggers them when predictions fall below configurable confidence thresholds.",
+    "trap": "Personalize makes recommendations, Inspector scans for vulnerabilities, and Audit Manager gathers compliance evidence; none provide human review of predictions.",
+    "origin": "community",
+    "tags": [
+      "a2i",
+      "human-in-the-loop"
+    ]
+  },
+  {
+    "id": "aif-0254",
     "domain": 4,
     "task": "4.2",
     "type": "single",
@@ -6503,7 +7147,7 @@
     ]
   },
   {
-    "id": "aif-0230",
+    "id": "aif-0255",
     "domain": 4,
     "task": "4.2",
     "type": "single",
@@ -6531,7 +7175,7 @@
     ]
   },
   {
-    "id": "aif-0231",
+    "id": "aif-0256",
     "domain": 4,
     "task": "4.2",
     "type": "single",
@@ -6560,7 +7204,7 @@
     ]
   },
   {
-    "id": "aif-0232",
+    "id": "aif-0257",
     "domain": 4,
     "task": "4.2",
     "type": "single",
@@ -6590,7 +7234,7 @@
     ]
   },
   {
-    "id": "aif-0233",
+    "id": "aif-0258",
     "domain": 4,
     "task": "4.2",
     "type": "single",
@@ -6619,7 +7263,7 @@
     ]
   },
   {
-    "id": "aif-0234",
+    "id": "aif-0259",
     "domain": 5,
     "task": "5.1",
     "type": "single",
@@ -6649,7 +7293,7 @@
     ]
   },
   {
-    "id": "aif-0235",
+    "id": "aif-0260",
     "domain": 5,
     "task": "5.1",
     "type": "single",
@@ -6678,7 +7322,7 @@
     ]
   },
   {
-    "id": "aif-0236",
+    "id": "aif-0261",
     "domain": 5,
     "task": "5.1",
     "type": "single",
@@ -6706,7 +7350,7 @@
     ]
   },
   {
-    "id": "aif-0237",
+    "id": "aif-0262",
     "domain": 5,
     "task": "5.1",
     "type": "single",
@@ -6734,7 +7378,7 @@
     ]
   },
   {
-    "id": "aif-0238",
+    "id": "aif-0263",
     "domain": 5,
     "task": "5.1",
     "type": "single",
@@ -6764,7 +7408,7 @@
     ]
   },
   {
-    "id": "aif-0239",
+    "id": "aif-0264",
     "domain": 5,
     "task": "5.1",
     "type": "single",
@@ -6793,7 +7437,7 @@
     ]
   },
   {
-    "id": "aif-0240",
+    "id": "aif-0265",
     "domain": 5,
     "task": "5.1",
     "type": "single",
@@ -6821,7 +7465,7 @@
     ]
   },
   {
-    "id": "aif-0241",
+    "id": "aif-0266",
     "domain": 5,
     "task": "5.1",
     "type": "single",
@@ -6849,7 +7493,7 @@
     ]
   },
   {
-    "id": "aif-0242",
+    "id": "aif-0267",
     "domain": 5,
     "task": "5.1",
     "type": "single",
@@ -6877,7 +7521,7 @@
     ]
   },
   {
-    "id": "aif-0243",
+    "id": "aif-0268",
     "domain": 5,
     "task": "5.1",
     "type": "single",
@@ -6905,7 +7549,7 @@
     ]
   },
   {
-    "id": "aif-0244",
+    "id": "aif-0269",
     "domain": 5,
     "task": "5.1",
     "type": "single",
@@ -6935,7 +7579,7 @@
     ]
   },
   {
-    "id": "aif-0245",
+    "id": "aif-0270",
     "domain": 5,
     "task": "5.1",
     "type": "single",
@@ -6962,7 +7606,7 @@
     ]
   },
   {
-    "id": "aif-0246",
+    "id": "aif-0271",
     "domain": 5,
     "task": "5.1",
     "type": "single",
@@ -6991,7 +7635,7 @@
     ]
   },
   {
-    "id": "aif-0247",
+    "id": "aif-0272",
     "domain": 5,
     "task": "5.1",
     "type": "single",
@@ -7019,7 +7663,7 @@
     ]
   },
   {
-    "id": "aif-0248",
+    "id": "aif-0273",
     "domain": 5,
     "task": "5.1",
     "type": "single",
@@ -7048,7 +7692,7 @@
     ]
   },
   {
-    "id": "aif-0249",
+    "id": "aif-0274",
     "domain": 5,
     "task": "5.1",
     "type": "single",
@@ -7076,7 +7720,35 @@
     ]
   },
   {
-    "id": "aif-0250",
+    "id": "aif-0275",
+    "domain": 5,
+    "task": "5.1",
+    "type": "single",
+    "pick": 1,
+    "stem": "A multinational financial company requires that all API calls between its generative AI applications and foundation models (FMs) stay off the public internet. Which AWS service should the company use?",
+    "options": {
+      "A": "AWS PrivateLink",
+      "B": "AWS CloudTrail",
+      "C": "Amazon CloudFront",
+      "D": "Amazon Q"
+    },
+    "answer": [
+      "A"
+    ],
+    "clues": [
+      "stay off the public internet"
+    ],
+    "explain": "AWS PrivateLink provides private connectivity to services such as Amazon Bedrock through VPC interface endpoints, so traffic stays on the AWS network.",
+    "trap": "CloudFront is a content delivery network, CloudTrail only logs API activity, and Amazon Q is an assistant, not a network connectivity service.",
+    "origin": "community",
+    "tags": [
+      "privatelink",
+      "network-security",
+      "bedrock"
+    ]
+  },
+  {
+    "id": "aif-0276",
     "domain": 5,
     "task": "5.1",
     "type": "single",
@@ -7106,68 +7778,91 @@
     ]
   },
   {
-    "id": "aif-0251",
+    "id": "aif-0277",
     "domain": 5,
     "task": "5.1",
     "type": "single",
     "pick": 1,
-    "stem": "A company is testing a new generative AI chatbot that creates answers with an Amazon Bedrock foundation model (FM). The tests show that the chatbot is vulnerable to prompt injection attacks. What should the company do to protect the chatbot with the LEAST implementation effort?",
+    "stem": "A company's Amazon Bedrock agent can call internal functions that read and update customer records. A security reviewer worries that a prompt injection attack could trick the agent into misusing those functions. Which design choice BEST limits the damage?",
     "options": {
-      "A": "Apply Amazon Bedrock Guardrails content filters and denied topics.",
-      "B": "Use chain-of-thought prompting to generate secure responses.",
-      "C": "Replace the FM with a more secure FM.",
-      "D": "Fine-tune the FM so that it avoids harmful responses."
+      "A": "Raise the maximum token limit for the agent",
+      "B": "Grant the agent's role AdministratorAccess so actions never fail",
+      "C": "Apply least privilege so the agent's role and actions have only the permissions they need",
+      "D": "Ask users to avoid suspicious words in prompts"
     },
     "answer": [
-      "A"
+      "C"
     ],
     "clues": [
-      "prompt injection attacks",
-      "LEAST implementation effort"
+      "prompt injection attack could trick the agent"
     ],
-    "explain": "Amazon Bedrock Guardrails content filters include a prompt attack filter that detects injection and jailbreak attempts, and denied topics block unwanted subjects. Both are configured without retraining.",
-    "trap": "Fine-tuning or switching models takes far more effort and still does not guarantee resistance to injection. Chain-of-thought prompting improves reasoning, not security.",
-    "origin": "community",
+    "explain": "Prompt injection cannot be fully prevented, so limiting what the agent is allowed to do contains the impact. Least-privilege IAM permissions for the agent and its actions restrict what a hijacked request can reach.",
+    "trap": "Admin access increases the blast radius, user guidance cannot be enforced, and token limits have no bearing on what actions the agent may perform.",
+    "origin": "original",
     "tags": [
-      "guardrails",
       "prompt-injection",
-      "bedrock",
-      "security"
+      "least-privilege",
+      "bedrock-agents"
     ]
   },
   {
-    "id": "aif-0252",
+    "id": "aif-0278",
     "domain": 5,
     "task": "5.1",
-    "type": "multi",
-    "pick": 2,
-    "stem": "A company plans to use Amazon Q Business with its internal data. The company must protect the security and privacy of that data. Which combination of steps meets these requirements? (Select TWO.)",
+    "type": "single",
+    "pick": 1,
+    "stem": "An AWS Lambda function in a retail company's account calls Amazon Bedrock to generate product copy. A developer proposes storing an IAM user's long-term access keys in the function code. What is the recommended approach?",
     "options": {
-      "A": "Enable public access to the Amazon Q index.",
-      "B": "Use AWS Key Management Service (AWS KMS) keys to encrypt the Amazon Q Business Enterprise index.",
-      "C": "Configure Amazon Inspector to handle authentication.",
-      "D": "Configure AWS Identity and Access Management (IAM) for authentication.",
-      "E": "Configure cross-account access to the Amazon Q index."
+      "A": "Store the access keys in an environment variable of the function",
+      "B": "Use the AWS account root user's access keys",
+      "C": "Attach an IAM execution role that grants only the needed Bedrock permissions",
+      "D": "Keep the keys in a text file in a public Amazon S3 bucket"
     },
     "answer": [
-      "B",
-      "D"
+      "C"
     ],
     "clues": [
-      "security and privacy of that data"
+      "long-term access keys in the function code"
     ],
-    "explain": "Encrypting the Amazon Q Business index with AWS KMS keys protects the data at rest. Using IAM for authentication and access control ensures that only authorized users and roles can reach the application and its data.",
-    "trap": "Public or cross-account access widens exposure instead of protecting data. Amazon Inspector scans for vulnerabilities and does not authenticate users.",
-    "origin": "community",
+    "explain": "An IAM role gives the function temporary credentials automatically and lets you scope permissions to the Bedrock actions required, avoiding long-term secrets in code.",
+    "trap": "Environment variables, root keys and public files all keep long-term credentials exposed. Root keys also grant full account access.",
+    "origin": "original",
     "tags": [
-      "amazon-q-business",
-      "kms",
       "iam",
-      "encryption"
+      "bedrock",
+      "least-privilege"
     ]
   },
   {
-    "id": "aif-0253",
+    "id": "aif-0279",
+    "domain": 5,
+    "task": "5.1",
+    "type": "single",
+    "pick": 1,
+    "stem": "A healthcare startup stores fine-tuning data in Amazon S3. It must control the encryption key's policy and rotation, be able to disable access to the data, and keep an audit trail of key use. Which approach meets these needs?",
+    "options": {
+      "A": "Use Amazon S3 managed keys (SSE-S3)",
+      "B": "Leave the bucket unencrypted and restrict access with ACLs",
+      "C": "Encrypt the data with a customer managed AWS KMS key",
+      "D": "Base64-encode the files before uploading them"
+    },
+    "answer": [
+      "C"
+    ],
+    "clues": [
+      "control the encryption key's policy and rotation"
+    ],
+    "explain": "A customer managed AWS KMS key lets the company define the key policy, enable rotation, disable the key, and log every use in AWS CloudTrail.",
+    "trap": "SSE-S3 encrypts data but gives no customer control over the key. Base64 is encoding, not encryption, and ACLs do not encrypt anything.",
+    "origin": "original",
+    "tags": [
+      "kms",
+      "encryption",
+      "s3"
+    ]
+  },
+  {
+    "id": "aif-0280",
     "domain": 5,
     "task": "5.2",
     "type": "single",
@@ -7197,7 +7892,7 @@
     ]
   },
   {
-    "id": "aif-0254",
+    "id": "aif-0281",
     "domain": 5,
     "task": "5.2",
     "type": "single",
@@ -7225,7 +7920,7 @@
     ]
   },
   {
-    "id": "aif-0255",
+    "id": "aif-0282",
     "domain": 5,
     "task": "5.2",
     "type": "multi",
@@ -7256,7 +7951,7 @@
     ]
   },
   {
-    "id": "aif-0256",
+    "id": "aif-0283",
     "domain": 5,
     "task": "5.2",
     "type": "single",
@@ -7285,7 +7980,7 @@
     ]
   },
   {
-    "id": "aif-0257",
+    "id": "aif-0284",
     "domain": 5,
     "task": "5.2",
     "type": "multi",
@@ -7318,7 +8013,7 @@
     ]
   },
   {
-    "id": "aif-0258",
+    "id": "aif-0285",
     "domain": 5,
     "task": "5.2",
     "type": "single",
@@ -7346,7 +8041,7 @@
     ]
   },
   {
-    "id": "aif-0259",
+    "id": "aif-0286",
     "domain": 5,
     "task": "5.2",
     "type": "single",
@@ -7374,7 +8069,7 @@
     ]
   },
   {
-    "id": "aif-0260",
+    "id": "aif-0287",
     "domain": 5,
     "task": "5.2",
     "type": "multi",
@@ -7405,7 +8100,7 @@
     ]
   },
   {
-    "id": "aif-0261",
+    "id": "aif-0288",
     "domain": 5,
     "task": "5.2",
     "type": "single",
@@ -7434,7 +8129,7 @@
     ]
   },
   {
-    "id": "aif-0262",
+    "id": "aif-0289",
     "domain": 5,
     "task": "5.2",
     "type": "single",
@@ -7462,7 +8157,7 @@
     ]
   },
   {
-    "id": "aif-0263",
+    "id": "aif-0290",
     "domain": 5,
     "task": "5.2",
     "type": "single",
@@ -7490,7 +8185,7 @@
     ]
   },
   {
-    "id": "aif-0264",
+    "id": "aif-0291",
     "domain": 5,
     "task": "5.2",
     "type": "single",
@@ -7518,7 +8213,7 @@
     ]
   },
   {
-    "id": "aif-0265",
+    "id": "aif-0292",
     "domain": 5,
     "task": "5.2",
     "type": "single",
@@ -7546,7 +8241,7 @@
     ]
   },
   {
-    "id": "aif-0266",
+    "id": "aif-0293",
     "domain": 5,
     "task": "5.2",
     "type": "single",
@@ -7574,32 +8269,197 @@
     ]
   },
   {
-    "id": "aif-0267",
+    "id": "aif-0294",
     "domain": 5,
     "task": "5.2",
     "type": "single",
     "pick": 1,
-    "stem": "A company analyzes customer feedback with Amazon Comprehend. The company has trained several custom models and has created a Comprehend endpoint for each one. The company wants an automated report from a built-in AWS check that identifies any endpoint that has not been used for more than 15 days. Which AWS service meets these requirements?",
+    "stem": "A US health insurer will process protected health information with AWS services for a generative AI project. The compliance team must review and accept a Business Associate Addendum (BAA) with AWS online. Which service provides this?",
     "options": {
-      "A": "AWS Trusted Advisor",
-      "B": "Amazon CloudWatch",
-      "C": "AWS Config",
-      "D": "AWS CloudTrail"
+      "A": "AWS Config",
+      "B": "AWS Artifact",
+      "C": "AWS Trusted Advisor",
+      "D": "AWS Audit Manager"
     },
     "answer": [
-      "A"
+      "B"
     ],
     "clues": [
-      "built-in AWS check",
-      "not been used for more than 15 days"
+      "Business Associate Addendum (BAA)"
     ],
-    "explain": "AWS Trusted Advisor includes a cost optimization check for Amazon Comprehend underutilized endpoints. It flags endpoints that receive no real-time requests for more than 15 days and can send automated weekly reports.",
-    "trap": "CloudWatch collects endpoint metrics, but finding idle endpoints would require custom alarms or dashboards. CloudTrail records API calls, and Config tracks configuration changes, not usage.",
-    "origin": "community",
+    "explain": "AWS Artifact offers self-service access to compliance reports and lets customers review and accept agreements such as the BAA.",
+    "trap": "Config tracks resource configuration, Trusted Advisor gives best-practice checks, and Audit Manager collects audit evidence. None hosts AWS agreements.",
+    "origin": "original",
     "tags": [
-      "trusted-advisor",
-      "comprehend",
-      "cost-optimization"
+      "artifact",
+      "hipaa",
+      "compliance"
+    ]
+  },
+  {
+    "id": "aif-0295",
+    "domain": 5,
+    "task": "5.2",
+    "type": "single",
+    "pick": 1,
+    "stem": "A fintech firm wants to continuously collect evidence of its generative AI controls and produce audit-ready reports, using a prebuilt framework for generative AI best practices. Which service should it use?",
+    "options": {
+      "A": "Amazon Macie",
+      "B": "AWS Audit Manager",
+      "C": "Amazon Inspector",
+      "D": "AWS Artifact"
+    },
+    "answer": [
+      "B"
+    ],
+    "clues": [
+      "continuously collect evidence"
+    ],
+    "explain": "AWS Audit Manager automates evidence collection against prebuilt frameworks, including one for generative AI best practices, and assembles it into audit reports.",
+    "trap": "Inspector scans for vulnerabilities, Artifact provides AWS's own reports, and Macie discovers sensitive data. None gathers control evidence for audits.",
+    "origin": "original",
+    "tags": [
+      "audit-manager",
+      "governance"
+    ]
+  },
+  {
+    "id": "aif-0296",
+    "domain": 5,
+    "task": "5.2",
+    "type": "single",
+    "pick": 1,
+    "stem": "A company wants to detect automatically when an Amazon S3 bucket holding model training data becomes unencrypted or publicly accessible, and to review the history of configuration changes. Which service should it use?",
+    "options": {
+      "A": "Amazon Comprehend",
+      "B": "Guardrails for Amazon Bedrock",
+      "C": "AWS Config",
+      "D": "Amazon Detective"
+    },
+    "answer": [
+      "C"
+    ],
+    "clues": [
+      "history of configuration changes"
+    ],
+    "explain": "AWS Config records resource configurations over time and evaluates them against rules, flagging non-compliant settings such as missing encryption or public access.",
+    "trap": "Comprehend analyzes text, Detective investigates security findings, and Guardrails filters model content. None tracks resource configuration compliance.",
+    "origin": "original",
+    "tags": [
+      "aws-config",
+      "compliance"
+    ]
+  },
+  {
+    "id": "aif-0297",
+    "domain": 5,
+    "task": "5.2",
+    "type": "single",
+    "pick": 1,
+    "stem": "A bank is legally required to keep customer data within a specific country when it uses a foundation model. Which action BEST supports this requirement?",
+    "options": {
+      "A": "Serve all traffic through Amazon CloudFront edge locations worldwide",
+      "B": "Store data in any Region and encrypt it with AWS KMS",
+      "C": "Enable inference across Regions in every geography",
+      "D": "Deploy only in an AWS Region located in that country and avoid features that route data to other Regions"
+    },
+    "answer": [
+      "D"
+    ],
+    "clues": [
+      "keep customer data within a specific country"
+    ],
+    "explain": "Data residency is controlled by choosing the AWS Region where data is stored and processed. Using an in-country Region and avoiding cross-Region routing keeps data within borders.",
+    "trap": "Encryption protects data but does not change where it resides. Global edge locations and cross-Region inference can move data outside the country.",
+    "origin": "original",
+    "tags": [
+      "data-residency",
+      "regions"
+    ]
+  },
+  {
+    "id": "aif-0298",
+    "domain": 5,
+    "task": "5.2",
+    "type": "single",
+    "pick": 1,
+    "stem": "A retailer's policy says chat transcripts used for model evaluation must be deleted automatically three years after creation, with the LEAST operational effort. The transcripts are stored in Amazon S3. Which solution meets this requirement?",
+    "options": {
+      "A": "Run Amazon Macie on the bucket",
+      "B": "Enable S3 Versioning on the bucket",
+      "C": "Turn on S3 Transfer Acceleration",
+      "D": "Configure an S3 Lifecycle expiration rule"
+    },
+    "answer": [
+      "D"
+    ],
+    "clues": [
+      "deleted automatically three years after creation"
+    ],
+    "explain": "An S3 Lifecycle expiration rule deletes objects automatically after a set age, enforcing the retention policy without manual work.",
+    "trap": "Versioning keeps old object versions, Macie finds sensitive data, and Transfer Acceleration speeds uploads. None deletes data on a schedule.",
+    "origin": "original",
+    "tags": [
+      "data-retention",
+      "s3-lifecycle"
+    ]
+  },
+  {
+    "id": "aif-0299",
+    "domain": 5,
+    "task": "5.2",
+    "type": "single",
+    "pick": 1,
+    "stem": "An ML lead wants one document that records a model's intended use, training data details, evaluation results and known limitations so governance reviewers can find them easily. Which AWS feature should the lead use?",
+    "options": {
+      "A": "Amazon SageMaker Clarify",
+      "B": "Amazon SageMaker Model Monitor",
+      "C": "Amazon SageMaker Model Cards",
+      "D": "Amazon SageMaker Ground Truth"
+    },
+    "answer": [
+      "C"
+    ],
+    "clues": [
+      "intended use"
+    ],
+    "explain": "SageMaker Model Cards provide a standard place to document a model's purpose, data, performance and risks, supporting governance and audits.",
+    "trap": "Model Monitor tracks drift in production, Ground Truth labels data, and Clarify detects bias and explains predictions. None serves as model documentation.",
+    "origin": "original",
+    "tags": [
+      "model-cards",
+      "documentation",
+      "governance"
+    ]
+  },
+  {
+    "id": "aif-0300",
+    "domain": 5,
+    "task": "5.2",
+    "type": "multi",
+    "pick": 2,
+    "stem": "A company is creating an AI governance process before teams may release generative AI features. Which TWO practices support this process? (Select TWO.)",
+    "options": {
+      "A": "Keep records of model versions, approvals and evaluation results for audits",
+      "B": "Skip reviews for tools that are only used internally",
+      "C": "Require a documented, cross-functional review and approval before a model reaches production",
+      "D": "Let each team decide privately whether any review is needed",
+      "E": "Rely only on the model provider's marketing claims"
+    },
+    "answer": [
+      "A",
+      "C"
+    ],
+    "clues": [
+      "AI governance process"
+    ],
+    "explain": "Effective governance needs a defined review and approval step before release and retained records of versions, decisions and test results so the organization can show accountability.",
+    "trap": "Ad hoc, skipped or provider-claim-only reviews leave no consistent control or evidence, so they do not satisfy governance requirements.",
+    "origin": "original",
+    "tags": [
+      "governance",
+      "review-process",
+      "audit"
     ]
   }
 ]
