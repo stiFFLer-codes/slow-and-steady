@@ -5,9 +5,9 @@ export default async function progress({ reg, main, setTitle }) {
   setTitle('Your progress');
   const render = () => {
     main.innerHTML = `<div class="narrow">
-      <p class="eyebrow reveal" style="--i:0">Stored only in this browser</p>
-      <h1 class="reveal" style="--i:1">Your progress</h1>
-      <p class="lede reveal" style="--i:2">Nothing leaves your device. Export a backup to move your progress to another browser, or to keep it safe before clearing site data.</p>
+      <span class="kicker reveal" style="--i:0">Stored only in this browser</span>
+      <h1 class="reveal" style="--i:1;margin-top:var(--s-3)">Your progress</h1>
+      <p class="lede reveal" style="--i:2;margin-top:var(--s-3)">Nothing leaves your device. Export a backup to move your progress to another browser, or to keep it safe before clearing site data.</p>
       ${store.persistent ? '' : '<p class="tip">This browser is blocking storage (private mode or strict settings), so progress will reset when you close the tab.</p>'}
       <div class="exam-progress reveal" style="--i:3;margin-top:var(--s-6)">
         ${reg.order.map((k) => {
@@ -17,9 +17,10 @@ export default async function progress({ reg, main, setTitle }) {
           const right = ans.filter((a) => a.ok).length;
           const tasks = e.domains.reduce((a, d) => a + d.tasks.length, 0);
           const best = st.mocks.length ? Math.max(...st.mocks.map((m) => m.score)) : null;
-          return `<section class="ep" style="--accent:var(--${e.ink})">
-            <div class="spread"><div><span class="eyebrow" style="color:var(--${e.ink})">${esc(e.code)}</span><h2 style="font-size:var(--fs-xl)">${esc(e.name)}</h2></div>
-              <div class="row"><a class="btn small ghost" href="#/${k}">Open</a>${ans.length || Object.keys(st.read).length ? `<button class="btn small quiet" data-reset="${k}">Reset</button>` : ''}</div></div>
+          const ink = e.ink;
+          return `<section class="ep" style="--accent:var(--${ink});--accent-ink:var(--${ink}-ink);--accent-soft:var(--${ink}-soft)">
+            <div class="spread"><div><span class="kicker">${esc(e.code)}</span><h2 style="font-size:var(--fs-xl)">${esc(e.name)}</h2></div>
+              <div class="row"><a class="btn small" href="#/${k}">Open</a>${ans.length || Object.keys(st.read).length ? `<button class="btn small quiet" data-reset="${k}">Reset</button>` : ''}</div></div>
             <div class="ep-stats">
               <div><b>${ans.length}</b><span>of ${e.count || 300} questions tried</span></div>
               <div><b>${ans.length ? pct(right, ans.length) + '%' : '–'}</b><span>accuracy (last attempt)</span></div>
@@ -32,8 +33,8 @@ export default async function progress({ reg, main, setTitle }) {
       <section class="section reveal" style="--i:4;margin-top:var(--s-7)">
         <h2 style="font-size:var(--fs-xl)">Backup</h2>
         <div class="row" style="margin-top:var(--s-4)">
-          <button class="btn" id="exportBtn">Download backup</button>
-          <label class="btn ghost" style="cursor:pointer">Restore from file<input type="file" accept="application/json,.json" id="importInp" class="sr-only"></label>
+          <button class="btn primary" id="exportBtn">Download backup</button>
+          <label class="btn" style="cursor:pointer">Restore from file<input type="file" accept="application/json,.json" id="importInp" class="sr-only"></label>
           <button class="btn quiet" id="resetAll">Reset everything</button>
         </div>
       </section>

@@ -2,6 +2,8 @@ import { esc, icon, pct, shuffle, fmtTime, relDay, plural, announce } from '../l
 import { store } from '../store.js';
 import { loadExam } from '../data.js';
 import { renderQuestion, bindOptions, keyToOption, isCorrect } from '../ui/question.js';
+import { cameo } from '../ui/sensei.js';
+import { mockLine } from '../ui/sensei-lines.js';
 
 function sample(ex, size) {
   const doms = ex.meta.domains;
@@ -34,22 +36,22 @@ function introView(ctx, ex) {
   const left = live ? live.start + live.limit * 1000 - Date.now() : 0;
 
   main.innerHTML = `<div class="narrow">
-    <p class="eyebrow accent reveal" style="--i:0">${esc(ex.meta.code)} · Mock exam</p>
-    <h1 class="reveal" style="--i:1">Mock exam</h1>
-    <p class="lede reveal" style="--i:2">Questions are drawn across domains using the official weights. No feedback until you submit, just like the real thing. You can flag questions and jump around.</p>
+    <span class="kicker reveal" style="--i:0">${esc(ex.meta.code)} · The summit</span>
+    <h1 class="reveal" style="--i:1;margin-top:var(--s-3)">Mock exam</h1>
+    <p class="lede reveal" style="--i:2;margin-top:var(--s-3)">Questions are drawn across domains using the official weights. No feedback until you submit, just like the real thing. You can flag questions and jump around.</p>
     ${live ? `<div class="quickstart reveal" style="--i:3;margin-top:var(--s-6)">
       <div><h2>Resume your exam</h2><p class="muted">${Object.keys(live.answers).length} of ${live.ids.length} answered · ${left > 0 ? `${fmtTime(left / 1000)} left` : 'time is up'}</p></div>
       <div class="row"><button class="btn primary" id="resume">${left > 0 ? 'Resume' : 'See results'}</button><button class="btn quiet" id="discard">Discard</button></div>
     </div>` : ''}
-    <div class="notebooks reveal" style="--i:4;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:var(--s-6)">
-      <button class="card card-link" data-size="${half}" data-min="${halfMin}" style="text-align:left;padding:var(--s-5)">
-        <span class="eyebrow">Quick check</span>
+    <div class="mock-options reveal" style="--i:4">
+      <button data-size="${half}" data-min="${halfMin}">
+        <span class="pill accent">Quick check</span>
         <h2 style="font-size:var(--fs-2xl);margin:6px 0">Half mock</h2>
         <p class="muted">${half} questions · ${halfMin} minutes</p>
         <p style="margin-top:var(--s-3)">A calm first attempt, or a check-in on a busy day.</p>
       </button>
-      <button class="card card-link" data-size="${f.questions}" data-min="${f.minutes}" style="text-align:left;padding:var(--s-5)">
-        <span class="eyebrow">Exam conditions</span>
+      <button data-size="${f.questions}" data-min="${f.minutes}">
+        <span class="pill accent">Exam conditions</span>
         <h2 style="font-size:var(--fs-2xl);margin:6px 0">Full mock</h2>
         <p class="muted">${f.questions} questions · ${f.minutes} minutes</p>
         <p style="margin-top:var(--s-3)">Same length and time as the real exam. Pass mark ${f.pass}.</p>
@@ -231,16 +233,17 @@ function resultsView(ctx, ex, attempt, results) {
 
   main.innerHTML = `<div class="narrow">
     <div class="summary-hero reveal" style="--i:0">
-      <p class="eyebrow accent">${esc(ex.meta.code)} · Mock result</p>
+      <span class="kicker">${esc(ex.meta.code)} · Mock result</span>
       <h1 class="big-score">${attempt.score}<small> est.</small></h1>
       <p><span class="pill ${pass ? 'ok' : 'bad'}">${pass ? 'Above' : 'Below'} the ${f.pass} pass mark</span></p>
+      ${cameo(mockLine(pass), { center: true })}
       <p class="lede" style="margin:0 auto">${attempt.correct} of ${attempt.total} correct in ${fmtTime(attempt.secs)}. ${pass ? 'Strong result. Look at the weakest domain below, then book with confidence when you are consistently above the line.' : 'Not there yet, and that is exactly what a mock is for. The domain bars show where to spend your next few sessions.'}</p>
       <div class="row" style="justify-content:center">
         <a class="btn primary" href="#/${k}/practice?mode=mistakes">Practise what you missed</a>
         <a class="btn quiet" href="#/${k}">Back to overview</a>
       </div>
     </div>
-    <section class="reveal" style="--i:1;margin-top:var(--s-5)"><h2 style="font-size:var(--fs-xl);margin-bottom:var(--s-4)">By domain</h2><div class="domain-results">${domRows}</div></section>
+    <section class="reveal" style="--i:1;margin-top:var(--s-6)"><h2 style="font-size:var(--fs-xl);margin-bottom:var(--s-4)">By domain</h2><div class="domain-results">${domRows}</div></section>
     <section class="reveal" style="--i:2;margin-top:var(--s-7)">
       <div class="spread" style="margin-bottom:var(--s-3)"><h2 style="font-size:var(--fs-xl)">Every question</h2>
         <div class="seg" role="group" aria-label="Filter"><button data-f="all" aria-pressed="true">All</button><button data-f="wrong" aria-pressed="false">Missed only</button></div></div>

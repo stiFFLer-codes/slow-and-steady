@@ -1,4 +1,4 @@
-# Contributing to Field Notes
+# Contributing to Slow & Steady
 
 Thank you for helping the next person pass. You do not need to be an expert, and you do not need any build tools. Everything is plain JSON, HTML, CSS and JavaScript.
 

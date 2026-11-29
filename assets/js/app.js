@@ -1,8 +1,10 @@
-// Field Notes — app shell: hash router, header, exam nav, theme, global shortcuts.
+// Slow & Steady — app shell: hash router, header, exam nav, theme, global shortcuts.
 import { $, esc, icon, brandMark, REPO } from './lib.js';
 import { store } from './store.js';
 import { registry } from './data.js';
 import { openSearch } from './search.js';
+import { cameo } from './ui/sensei.js';
+import { LOST_LINE } from './ui/sensei-lines.js';
 
 const EXAM = '(clf|aif|mla)';
 const ROUTES = [
@@ -18,7 +20,7 @@ const ROUTES = [
 ];
 
 const TABS = [
-  ['', 'Overview', 'home'],
+  ['', 'Path', 'path'],
   ['notes', 'Notes', 'book'],
   ['practice', 'Practice', 'pencil'],
   ['mock', 'Mock exam', 'clock'],
@@ -52,7 +54,7 @@ function cycleTheme() {
 function renderChrome(reg) {
   const header = $('#topbar');
   header.innerHTML = `<div class="topbar-in">
-    <a class="brand" href="#/" aria-label="Field Notes home">${brandMark()}<span class="brand-word">Field <em>Notes</em></span><span class="brand-sub">AWS certs</span></a>
+    <a class="brand" href="#/" aria-label="Slow and Steady home">${brandMark()}<span class="brand-word">Slow <span>&amp;</span> Steady</span></a>
     <div class="switcher" id="switcher" hidden>
       <button class="switcher-btn" id="switcherBtn" aria-haspopup="true" aria-expanded="false"><span class="dot"></span><span id="switcherLabel"></span>${icon('chevron')}</button>
       <div class="switcher-menu" role="menu">
@@ -65,7 +67,7 @@ function renderChrome(reg) {
 
   $('#footer').innerHTML = `<div class="footer-in">
     <div>
-      <p><strong>Field Notes</strong> is a free, community-made study companion. It is not affiliated with or endorsed by Amazon Web Services. AWS and related marks are trademarks of Amazon.com, Inc. or its affiliates.</p>
+      <p><strong>Slow &amp; Steady</strong> is a free, community-made study companion for AWS certifications. It is not affiliated with or endorsed by Amazon Web Services. AWS and related marks are trademarks of Amazon.com, Inc. or its affiliates.</p>
       <p style="margin-top:8px">Practice questions are community-collected items paraphrased for study, plus originals written for this project. They are not official exam content. Your progress is stored only in this browser.</p>
     </div>
     <div class="links">
@@ -97,7 +99,7 @@ function updateChrome(reg, examKey, sub) {
   nav.hidden = false;
   document.body.classList.add('has-examnav');
   const active = sub === 'sheet' ? '' : sub || '';
-  nav.innerHTML = `<div class="examnav-in">${TABS.map(([seg, label, ic]) => `<a href="#/${examKey}${seg ? '/' + seg : ''}" ${active === seg ? 'aria-current="page"' : ''}>${icon(ic)}<span>${label}</span></a>`).join('')}</div>`;
+  nav.innerHTML = `<div class="examnav-in"><div class="examnav-tabs">${TABS.map(([seg, label, ic]) => `<a href="#/${examKey}${seg ? '/' + seg : ''}" ${active === seg ? 'aria-current="page"' : ''}>${icon(ic)}<span>${label}</span></a>`).join('')}</div></div>`;
 }
 
 /* ---------- router */
@@ -124,7 +126,7 @@ async function route() {
 
   if (!match) {
     updateChrome(reg, null);
-    main.innerHTML = `<div class="empty reveal"><h1 style="font-size:var(--fs-xl);margin-bottom:var(--s-2)">That page is not in the notebook</h1><p>The link may be old. Head back home and pick an exam.</p><a class="btn" href="#/">Go home</a></div>`;
+    main.innerHTML = `<div class="narrow" style="display:grid;gap:var(--s-5);justify-items:center;text-align:center;padding-top:var(--s-6)"><h1 class="reveal">This path does not exist</h1>${cameo(LOST_LINE, { center: true })}<a class="btn primary reveal" style="--i:2" href="#/">Back to the start</a></div>`;
     return;
   }
   const [m, load] = match;
@@ -132,7 +134,7 @@ async function route() {
   const sub = examKey ? path.split('/')[1] || '' : null;
   updateChrome(reg, examKey, sub);
 
-  main.innerHTML = `<div class="loading" aria-label="Loading"><div class="pen"></div></div>`;
+  main.innerHTML = `<div class="loading" aria-label="Loading"><div class="steps-anim"><i></i><i></i><i></i></div></div>`;
   main.setAttribute('aria-busy', 'true');
   try {
     const mod = await load();
@@ -140,7 +142,7 @@ async function route() {
       reg, examKey, params: m.slice(2), query, main,
       onLeave: (fn) => current.cleanup.push(fn),
       setGuard: (fn) => (current.guard = fn),
-      setTitle: (t) => (document.title = t ? `${t} · Field Notes` : 'Field Notes · AWS certification study notes'),
+      setTitle: (t) => (document.title = t ? `${t} · Slow & Steady` : 'Slow & Steady · AWS certification prep, one calm step at a time'),
     };
     await mod.default(ctx);
     main.removeAttribute('aria-busy');
@@ -158,7 +160,8 @@ function renderError(main, e) {
   main.removeAttribute('aria-busy');
   main.innerHTML = `<div class="empty"><h3>Something did not load</h3>
     <p>${fileProto ? 'Browsers block data files when a page is opened straight from disk. Run a tiny local server instead, for example <code>python3 -m http.server</code> in the project folder, then open <code>http://localhost:8000</code>.' : esc(e.message || 'Please refresh the page.')}</p>
-    <a class="btn ghost" href="#/" onclick="location.reload()">Reload</a></div>`;
+    <button class="btn" id="reloadBtn">Reload</button></div>`;
+  main.querySelector('#reloadBtn')?.addEventListener('click', () => location.reload());
 }
 
 /* ---------- global keys */
@@ -171,6 +174,7 @@ function onKey(e) {
 /* ---------- boot */
 export async function boot() {
   applyTheme(store.theme);
+  $('#skipLink')?.addEventListener('click', (e) => { e.preventDefault(); $('#main').focus(); });
   try {
     const reg = await registry();
     renderChrome(reg);

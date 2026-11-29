@@ -1,6 +1,6 @@
 # Code of conduct
 
-Field Notes is a place for people who are learning, often under pressure and often in a second language. We want everyone to feel welcome asking “basic” questions.
+Slow & Steady is a place for people who are learning, often under pressure and often in a second language. We want everyone to feel welcome asking “basic” questions.
 
 **We expect you to:**
 

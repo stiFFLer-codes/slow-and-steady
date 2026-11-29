@@ -1,7 +1,7 @@
 // Progress lives only in this browser (localStorage). Every access is guarded so the
 // site still works in private windows or when storage is blocked.
 
-const KEY = 'fieldnotes:v1';
+const KEY = 'slowsteady:v1';
 const DAY = 86400000;
 // Leitner intervals by box (box 1 = due now). Correct answers move a card up a box;
 // after box 4 it counts as mastered and leaves the deck.
@@ -90,7 +90,7 @@ export const store = {
   exportJSON() { return JSON.stringify({ ...S, exportedAt: new Date().toISOString(), app: 'field-notes' }, null, 2); },
   importJSON(text) {
     const s = JSON.parse(text);
-    if (!s || s.v !== 1 || typeof s.exams !== 'object') throw new Error('This file is not a Field Notes progress export.');
+    if (!s || s.v !== 1 || typeof s.exams !== 'object') throw new Error('This file is not a Slow & Steady progress export.');
     delete s.exportedAt; delete s.app;
     S = { ...blank(), ...s };
     save();

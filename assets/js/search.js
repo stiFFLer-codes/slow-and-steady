@@ -60,7 +60,7 @@ function render(results, q) {
     html += `<div class="grp">${label}</div>`;
     html += list.map((r) => {
       const ex = index.reg.exams[r.k];
-      return `<a href="${r.href}" data-i="${i++}" style="--accent:var(--${ex.ink})"><span class="k" style="color:var(--${ex.ink})">${esc(r.kind === 'q' ? ex.code.split('-')[0] : r.code)}</span><span class="t">${esc(r.title.length > 140 ? r.title.slice(0, 140) + '…' : r.title)}</span><span class="s">${esc(r.sub)}</span></a>`;
+      return `<a href="${r.href}" data-i="${i++}"><span class="k" style="color:var(--${ex.ink}-ink)">${esc(r.kind === 'q' ? ex.code.split('-')[0] : r.code)}</span><span class="t">${esc(r.title.length > 140 ? r.title.slice(0, 140) + '…' : r.title)}</span><span class="s">${esc(r.sub)}</span></a>`;
     }).join('');
   }
   box.innerHTML = html;
@@ -107,7 +107,7 @@ export async function openSearch() {
   const input = d.querySelector('input');
   input.select();
   if (!index) {
-    d.querySelector('.search-results').innerHTML = `<div class="search-empty">Opening the notebooks…</div>`;
+    d.querySelector('.search-results').innerHTML = `<div class="search-empty">Gathering every page…</div>`;
     indexP ||= buildIndex();
     try { index = await indexP; } catch (e) { indexP = null; d.querySelector('.search-results').innerHTML = `<div class="search-empty">Search could not load: ${esc(e.message)}</div>`; return; }
   }

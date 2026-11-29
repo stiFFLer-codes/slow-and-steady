@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Field Notes data validator. Zero dependencies: `node scripts/validate.mjs [--strict]`
+// Slow & Steady data validator. Zero dependencies: `node scripts/validate.mjs [--strict]`
 // Checks data/exams.json, data/<exam>/questions.json and data/<exam>/notes.json.
 // --strict also enforces the per-domain question targets (used before releases).
 

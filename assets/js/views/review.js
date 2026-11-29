@@ -21,7 +21,7 @@ function mistakesTab(ex, body) {
   body.innerHTML = `<div class="quickstart"><div><h2>${due ? `${plural(due, 'question')} due` : 'All caught up'}</h2><p class="muted">${due ? 'Ten at a time. Each correct answer moves a card to a longer gap.' : 'Nothing is due right now. Come back tomorrow, or practise something new.'}</p></div>
       ${due ? `<a class="btn primary" href="#/${k}/practice?mode=review">Review now ${icon('arrow')}</a>` : `<a class="btn ghost" href="#/${k}/practice">Practise instead</a>`}</div>
     <section style="margin-top:var(--s-6)"><h2 style="font-size:var(--fs-lg);margin-bottom:var(--s-3)">Your deck</h2>
-      <div class="boxes">${['Due now', 'In 1 day', 'In 3 days', 'In 7 days'].map((l, i) => `<div><b>${boxes[i]}</b><span>${l}</span></div>`).join('')}<div style="background:var(--ok-bg)"><b style="color:var(--ok)">✓</b><span>Then mastered</span></div></div>
+      <div class="boxes">${['Due now', 'In 1 day', 'In 3 days', 'In 7 days'].map((l, i) => `<div><b>${boxes[i]}</b><span>${l}</span></div>`).join('')}<div style="background:var(--ok-soft)"><b style="color:var(--ok)">✓</b><span>Then mastered</span></div></div>
       <p class="muted small" style="margin-top:var(--s-3)">${plural(inDeck, 'question')} in the deck · ${missed} currently marked as missed · <a class="link" href="#/${k}/practice?mode=mistakes">practise all missed</a></p>
     </section>`;
 }
@@ -31,10 +31,10 @@ function cardsTab(ex, body, state) {
   if (!state.deck || state.deckDom !== state.dom) { state.deck = shuffle(all); state.deckDom = state.dom; state.known = 0; }
   const render = () => {
     const c = state.deck[0];
-    body.innerHTML = `<div class="spread" style="margin-bottom:var(--s-4)">${domainSeg(ex, state.dom)}<span class="muted small mono">${state.deck.length} left · ${state.known} known</span></div>
+    body.innerHTML = `<div class="spread" style="margin-bottom:var(--s-4)">${domainSeg(ex, state.dom)}<span class="pill">${state.deck.length} left · ${state.known} known</span></div>
       ${c ? `<div class="flash"><div class="flash-card" id="fc" role="button" tabindex="0" aria-label="Flashcard. Press space to flip.">
-          <div class="flash-face front"><span class="eyebrow">When a question says…</span><p class="big">“${md(c.k)}”</p><p class="hint">Tap or press Space to flip</p></div>
-          <div class="flash-face back"><span class="eyebrow accent">Think</span><p class="big">${md(c.a)}</p><p class="hint">Domain ${c.d}</p></div>
+          <div class="flash-face front"><span class="pill">When a question says…</span><p class="big">“${md(c.k)}”</p><p class="hint">Tap or press Space to flip</p></div>
+          <div class="flash-face back"><span class="pill accent">Think</span><p class="big">${md(c.a)}</p><p class="hint">Domain ${c.d}</p></div>
         </div></div>
         <div class="row" style="justify-content:center;margin-top:var(--s-5)"><button class="btn ghost" id="again">Show again <kbd>1</kbd></button><button class="btn primary" id="known">I knew it <kbd>2</kbd></button></div>`
       : `<div class="empty"><h3>Deck finished</h3><p>You went through ${plural(all.length, 'card')}. Shuffle and go again, or switch domain.</p><button class="btn primary" id="restart">${icon('refresh')} Shuffle again</button></div>`}`;
@@ -71,9 +71,9 @@ export default async function review({ examKey, query, main, setTitle, onLeave }
   const state = { dom: 0 };
 
   main.innerHTML = `<div class="narrow">
-    <p class="eyebrow accent reveal" style="--i:0">${esc(ex.meta.code)} · Review</p>
-    <h1 class="reveal" style="--i:1">Review</h1>
-    <p class="lede reveal" style="--i:2">Small, repeatable drills for spare minutes: missed questions on a schedule, clue flashcards, and the pairs the exam loves to swap.</p>
+    <span class="kicker reveal" style="--i:0">${esc(ex.meta.code)} · Review</span>
+    <h1 class="reveal" style="--i:1;margin-top:var(--s-3)">Review</h1>
+    <p class="lede reveal" style="--i:2;margin-top:var(--s-3)">Small, repeatable drills for spare minutes: missed questions on a schedule, clue flashcards, and the pairs the exam loves to swap.</p>
     <div class="seg reveal" style="--i:3;margin-top:var(--s-5)" role="tablist" aria-label="Review mode">${TABS.map(([t, l]) => `<button role="tab" data-tab="${t}" aria-selected="${t === tab}">${l}</button>`).join('')}</div>
     <div id="rbody" class="reveal" style="--i:4;margin-top:var(--s-5)" role="tabpanel"></div>
   </div>`;

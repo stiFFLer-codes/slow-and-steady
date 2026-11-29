@@ -2,6 +2,8 @@ import { esc, icon, pct, plural, shuffle, announce, toast } from '../lib.js';
 import { store } from '../store.js';
 import { loadExam, stats } from '../data.js';
 import { renderQuestion, bindOptions, keyToOption, reveal, isCorrect } from '../ui/question.js';
+import { cameo } from '../ui/sensei.js';
+import { sessionLine } from '../ui/sensei-lines.js';
 
 const SIZES = [10, 20, 30];
 
@@ -64,12 +66,12 @@ function setupView(ex, main) {
 
   main.innerHTML = `<div class="narrow setup">
     <header>
-      <p class="eyebrow accent reveal" style="--i:0">${esc(ex.meta.code)} · Practice</p>
-      <h1 class="reveal" style="--i:1">Practice</h1>
-      <p class="lede reveal" style="--i:2">Short sessions beat marathons. Pick a focus, or just start and let the notebook choose: new questions first, then ones you missed.</p>
+      <span class="kicker reveal" style="--i:0">${esc(ex.meta.code)} · Practice</span>
+      <h1 class="reveal" style="--i:1;margin-top:var(--s-3)">Practice</h1>
+      <p class="lede reveal" style="--i:2;margin-top:var(--s-3)">Short sessions beat marathons. Pick a focus, or just start: new questions come first, then ones you missed.</p>
     </header>
     <div class="quickstart reveal" style="--i:3">
-      <div><h2>${size} mixed questions</h2><p class="muted">From every domain · about ${Math.round(size * 1.2)} minutes</p></div>
+      <div><h2>${size} mixed questions</h2><p class="muted">From every domain, new ones first · about ${Math.round(size * 1.2)} minutes</p></div>
       <a class="btn primary" href="#/${k}/practice?mode=mixed">Start ${icon('arrow')}</a>
     </div>
     <section class="setup-block reveal" style="--i:4">
@@ -79,7 +81,7 @@ function setupView(ex, main) {
     <section class="setup-block reveal" style="--i:5">
       <h2>Focus on a domain</h2>
       <p>Accuracy shows once you have practised a domain.</p>
-      <div class="chips">${ex.meta.domains.map((d) => { const s = stats(k, ex.byDomain[d.n] || []); return `<a class="chip" href="#/${k}/practice?d=${d.n}" style="text-decoration:none"><span class="taskcode">D${d.n}</span>${esc(d.name)}<span class="count">${s.seen ? `${s.acc}%` : `${(ex.byDomain[d.n] || []).length} Qs`}</span></a>`; }).join('')}</div>
+      <div class="chips">${ex.meta.domains.map((d) => { const s = stats(k, ex.byDomain[d.n] || []); return `<a class="chip" href="#/${k}/practice?d=${d.n}"><span class="taskcode">D${d.n}</span>${esc(d.name)}<span class="count">${s.seen ? `${s.acc}%` : `${(ex.byDomain[d.n] || []).length} Qs`}</span></a>`; }).join('')}</div>
     </section>
     <section class="setup-block reveal" style="--i:6">
       <h2>Focus on one task</h2>
@@ -91,10 +93,10 @@ function setupView(ex, main) {
     <section class="setup-block reveal" style="--i:7">
       <h2>Your piles</h2>
       <div class="chips">
-        <a class="chip" href="#/${k}/practice?mode=unseen" style="text-decoration:none">Not tried yet <span class="count">${unseen}</span></a>
-        <a class="chip" href="#/${k}/practice?mode=mistakes" style="text-decoration:none">Missed last time <span class="count">${mistakes}</span></a>
-        <a class="chip" href="#/${k}/practice?mode=marked" style="text-decoration:none">${icon('bookmark').replace('<svg', '<svg style="width:15px;height:15px"')} Saved <span class="count">${marked}</span></a>
-        <a class="chip" href="#/${k}/review" style="text-decoration:none">Due for review <span class="count">${due}</span></a>
+        <a class="chip plain" href="#/${k}/practice?mode=unseen">Not tried yet <span class="count">${unseen}</span></a>
+        <a class="chip plain" href="#/${k}/practice?mode=mistakes">Missed last time <span class="count">${mistakes}</span></a>
+        <a class="chip plain" href="#/${k}/practice?mode=marked">${icon('bookmark').replace('<svg', '<svg style="width:15px;height:15px"')} Saved <span class="count">${marked}</span></a>
+        <a class="chip plain" href="#/${k}/review">Due for review <span class="count">${due}</span></a>
       </div>
     </section>
   </div>`;
@@ -117,9 +119,10 @@ function summaryView(ex, main, session, results) {
 
   main.innerHTML = `<div class="narrow">
     <div class="summary-hero reveal" style="--i:0">
-      <p class="eyebrow accent">${esc(session.title)}</p>
+      <span class="kicker">${esc(session.title)}</span>
       <h1 class="big-score">${right}<small> / ${n}</small></h1>
       <p class="lede" style="margin:0 auto">${msg}</p>
+      ${n ? cameo(sessionLine(p), { center: true }) : ''}
       <div class="row" style="justify-content:center">
         ${session.again ? `<a class="btn primary" href="#/${k}/practice?${session.again}&r=${Date.now()}">${icon('refresh')} Another round</a>` : ''}
         ${results.some((r) => !r.ok) ? `<a class="btn ghost" href="#/${k}/review">Review mistakes later</a>` : ''}
@@ -154,7 +157,7 @@ export default async function practice({ examKey, query, main, setTitle, onLeave
   main.innerHTML = `<div class="narrow">
     <h1 class="sr-only">Practice: ${esc(session.title)}</h1>
     <div class="session-top">
-      <div class="spread"><span class="title" aria-hidden="true">${esc(session.title)}</span><span class="mono" id="counter"></span></div>
+      <div class="spread"><span class="title" aria-hidden="true">${esc(session.title)}</span><span class="count" id="counter"></span></div>
       <div class="dots" aria-hidden="true">${list.map(() => '<i></i>').join('')}</div>
     </div>
     <div id="qslot"></div>

@@ -1,5 +1,5 @@
 name: Idea or new exam
-description: Suggest a feature, an improvement, or a new certification notebook.
+description: Suggest a feature, an improvement, or a new certification path.
 title: "[idea] "
 labels: ["idea"]
 body:

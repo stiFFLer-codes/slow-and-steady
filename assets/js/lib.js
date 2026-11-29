@@ -11,7 +11,7 @@ export const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ESC[c]);
 /** Inline markup used in notes: **bold** and `code`. Everything else is escaped. */
 export const md = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/`(.+?)`/g, '<code>$1</code>');
 
-/** Wrap the first occurrence of each clue in a highlighter mark. */
+/** Wrap the first occurrence of each clue in a glowing clue pill. */
 export function highlight(stem, clues = [], sweep = true) {
   const spans = [];
   for (const c of clues) {
@@ -25,7 +25,7 @@ export function highlight(stem, clues = [], sweep = true) {
   let out = '';
   let pos = 0;
   spans.forEach(([s, e], i) => {
-    out += esc(stem.slice(pos, s)) + `<mark class="hl${sweep ? ' sweep' : ''}" style="--i:${i}">${esc(stem.slice(s, e))}</mark>`;
+    out += esc(stem.slice(pos, s)) + `<mark class="clue${sweep ? ' pop' : ''}" style="--i:${i}">${esc(stem.slice(s, e))}</mark>`;
     pos = e;
   });
   return out + esc(stem.slice(pos));
@@ -102,15 +102,20 @@ const ICONS = {
   menu: '<path d="M4 7h16M4 12h16M4 17h10"/>',
   spark: '<path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/>',
   refresh: '<path d="M20 11a8 8 0 1 0-2.3 5.7M20 4.5V11h-6.5"/>',
+  path: '<circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="6" r="2.2"/><path d="M8 17.5c4-1 2-6.5 6-7.5M15.8 7.2c-.5.3-1 .6-1.5.9" stroke-dasharray="2 2.6"/>',
+  bulb: '<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.8 10.6c.6.5 1 1.2 1 2V16h5.6v-.4c0-.8.4-1.5 1-2A6 6 0 0 0 12 3Z"/>',
+  alert: '<path d="M12 4 2.8 19.5h18.4Z"/><path d="M12 10v4.5M12 17.2v.3"/>',
+  mountain: '<path d="m3 19 6.5-11 4 6.5 2.5-3.5L21 19Z"/>',
 };
 export const icon = (name, label) =>
   `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" ${label ? `role="img" aria-label="${esc(label)}"` : 'aria-hidden="true"'}>${ICONS[name] || ''}</svg>`;
 
-/** The brand mark: a notebook with a highlighter stroke. */
-export const brandMark = () => `<svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
-  <rect x="5" y="3" width="22" height="26" rx="3" fill="var(--card)" stroke="var(--ink)" stroke-width="1.8"/>
-  <path d="M10 3v26" stroke="var(--ink)" stroke-width="1.8"/>
-  <path d="M14 12.5h9" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M13.5 18.5h10.5" stroke="#f2b51d" stroke-width="5" stroke-linecap="round" opacity=".85"/>
-  <path d="M14 18.5h8" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round"/>
+/** The brand mark: a little tortoise taking a step, on a night-blue tile. */
+export const brandMark = () => `<svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+  <rect width="40" height="40" rx="12" fill="var(--ink)"/>
+  <ellipse cx="31.5" cy="22.5" rx="3.6" ry="3.2" fill="var(--bg)"/>
+  <rect x="11" y="24" width="4.4" height="6" rx="2.2" fill="var(--bg)"/>
+  <rect x="23" y="24" width="4.4" height="6" rx="2.2" fill="var(--bg)" transform="rotate(-14 25 27)"/>
+  <path d="M6.5 26.5C6.5 17 12.5 10.5 19 10.5S31 17 31 26.5Z" fill="var(--accent)"/>
+  <path d="M11.5 26.5l2.6-7.3h9.8l2.6 7.3M14.1 19.2 19 13.6l4.9 5.6" fill="none" stroke="var(--ink)" stroke-opacity=".35" stroke-width="1.5" stroke-linejoin="round"/>
 </svg>`;

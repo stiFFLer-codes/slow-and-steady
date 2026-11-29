@@ -32,7 +32,7 @@ export function renderQuestion(q, ex, { selected = new Set(), revealed = false, 
 
   return `<article class="qcard" data-qid="${esc(q.id)}">
     <div class="q-meta">
-      ${label ? `<span class="eyebrow">${esc(label)}</span>` : ''}
+      ${label ? `<span class="pill">${esc(label)}</span>` : ''}
       ${showTask && task ? `<span class="taskcode">${esc(q.task)}</span><span class="muted small">${esc(task.name)}</span>` : ''}
     </div>
     <p class="q-stem">${revealed ? highlight(stem, q.clues, false) : esc(stem)}</p>
@@ -52,7 +52,7 @@ export function feedbackHTML(q, ex, chosen) {
     ${verdict}
     <p class="why"><span class="why-label">Answer: ${andList(q.answer)}</span>${esc(q.explain)}</p>
     ${q.trap ? `<div class="trapnote"><span class="why-label">The trap</span>${esc(q.trap)}</div>` : ''}
-    ${q.clues?.length ? `<p class="cluenote"><mark class="hl">Highlighted</mark> words are the clues that point to the answer.</p>` : ''}
+    ${q.clues?.length ? `<p class="cluenote"><span class="why-label" style="margin:0">Clues spotted</span>${q.clues.map((c) => `<mark class="clue">${esc(c)}</mark>`).join('')}</p>` : ''}
     <div class="q-links">
       ${q.learn ? `<a class="link ext" href="${esc(q.learn)}" target="_blank" rel="noopener">AWS documentation</a>` : ''}
       <a class="link ext" href="${esc(issueUrl(q, ex.meta.code))}" target="_blank" rel="noopener">Report a problem with this question</a>

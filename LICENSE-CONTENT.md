@@ -8,7 +8,7 @@ Full legal text: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
 
 In short, you may share and adapt the content as long as you:
 
-- **give credit** to “Field Notes contributors” with a link to this repository;
+- **give credit** to “Slow & Steady contributors” with a link to this repository;
 - **do not use it commercially** (for example, you may not sell it or put it behind a paywall);
 - **share your adaptations under the same licence**.
 

@@ -12,7 +12,7 @@
       "name": "Cloud Practitioner",
       "fullName": "AWS Certified Cloud Practitioner",
       "level": "Foundational",
-      "ink": "ochre",
+      "ink": "ember",
       "tagline": "The map of AWS: what the cloud is, how it is secured, what the core services do and how billing works.",
       "audience": "Anyone new to AWS. No hands-on experience needed.",
       "format": {
@@ -139,7 +139,7 @@
       "name": "AI Practitioner",
       "fullName": "AWS Certified AI Practitioner",
       "level": "Foundational",
-      "ink": "teal",
+      "ink": "jade",
       "tagline": "What AI, ML and generative AI are, when to use which AWS service, and how to use them responsibly and securely.",
       "audience": "Anyone who works with AI on AWS. No coding or model-building required.",
       "format": {
@@ -253,7 +253,7 @@
       "name": "Machine Learning Engineer",
       "fullName": "AWS Certified Machine Learning Engineer – Associate",
       "level": "Associate",
-      "ink": "ultramarine",
+      "ink": "indigo",
       "tagline": "Build, ship and run ML and generative AI on AWS: data prep, training, deployment, MLOps, monitoring and security.",
       "audience": "People who build ML systems. About a year of hands-on SageMaker AI experience helps.",
       "format": {

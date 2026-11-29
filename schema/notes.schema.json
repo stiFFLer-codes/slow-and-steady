@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/stiffler-codes/aws-ai-practitioner-cheatsheet/schema/notes.schema.json",
-  "title": "Field Notes revision notes",
+  "title": "Slow & Steady revision notes",
   "description": "data/<exam>/notes.json — notes organised Domain → Task statement, plus exam-wide collections. Strings may use **bold** and `code`. No URLs.",
   "type": "object",
   "required": ["exam", "intro", "domains", "keywords", "pairs", "traps", "examday"],
