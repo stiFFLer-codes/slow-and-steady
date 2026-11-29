@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/stiffler-codes/aws-ai-practitioner-cheatsheet/schema/notes.schema.json",
+  "title": "Field Notes revision notes",
+  "description": "data/<exam>/notes.json — notes organised Domain → Task statement, plus exam-wide collections. Strings may use **bold** and `code`. No URLs.",
+  "type": "object",
+  "required": ["exam", "intro", "domains", "keywords", "pairs", "traps", "examday"],
+  "properties": {
+    "exam": { "enum": ["clf", "aif", "mla"] },
+    "intro": { "type": "string" },
+    "examday": { "type": "array", "items": { "type": "string" } },
+    "plans": {
+      "type": "object",
+      "properties": {
+        "2w": { "$ref": "#/$defs/plan" },
+        "4w": { "$ref": "#/$defs/plan" }
+      }
+    },
+    "keywords": { "type": "array", "items": { "type": "object", "required": ["k", "a", "d"], "properties": { "k": { "type": "string" }, "a": { "type": "string" }, "d": { "type": "integer" } } } },
+    "pairs": { "type": "array", "items": { "type": "object", "required": ["a", "b", "rule"], "properties": { "a": { "type": "string" }, "b": { "type": "string" }, "rule": { "type": "string" }, "ta": { "type": "string" }, "tb": { "type": "string" }, "d": { "type": "integer" } } } },
+    "traps": { "type": "array", "items": { "type": "object", "required": ["t", "x"], "properties": { "t": { "type": "string" }, "x": { "type": "string" }, "d": { "type": "integer" } } } },
+    "domains": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["n", "tasks"],
+        "properties": {
+          "n": { "type": "integer" },
+          "intro": { "type": "string" },
+          "tasks": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["id", "blocks"],
+              "properties": {
+                "id": { "type": "string" },
+                "summary": { "type": "string" },
+                "minutes": { "type": "integer" },
+                "blocks": { "type": "array", "items": { "$ref": "#/$defs/block" } }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "plan": { "type": "array", "items": { "type": "object", "required": ["when", "do"], "properties": { "when": { "type": "string" }, "do": { "type": "string" } } } },
+    "block": {
+      "type": "object",
+      "required": ["type"],
+      "oneOf": [
+        { "properties": { "type": { "const": "clues" }, "title": { "type": "string" }, "items": { "type": "array", "items": { "type": "array", "minItems": 2, "maxItems": 2, "items": { "type": "string" } } } }, "required": ["items"] },
+        { "properties": { "type": { "const": "table" }, "title": { "type": "string" }, "head": { "type": "array", "items": { "type": "string" } }, "rows": { "type": "array", "items": { "type": "array", "items": { "type": "string" } } } }, "required": ["head", "rows"] },
+        { "properties": { "type": { "const": "pair" }, "a": { "type": "string" }, "b": { "type": "string" }, "rule": { "type": "string" }, "ta": { "type": "string" }, "tb": { "type": "string" } }, "required": ["a", "b", "rule"] },
+        { "properties": { "type": { "const": "list" }, "title": { "type": "string" }, "items": { "type": "array", "items": { "type": "string" } } }, "required": ["items"] },
+        { "properties": { "type": { "const": "remember" }, "text": { "type": "string" } }, "required": ["text"] },
+        { "properties": { "type": { "const": "trap" }, "text": { "type": "string" } }, "required": ["text"] }
+      ]
+    }
+  }
+}
