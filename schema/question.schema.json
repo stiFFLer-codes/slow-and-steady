@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/stiffler-codes/aws-ai-practitioner-cheatsheet/schema/question.schema.json",
+  "title": "Slow & Steady question bank",
+  "description": "data/<exam>/questions.json — an array of practice questions. Run `node scripts/validate.mjs` for the full checks (task ids, clue substrings, banned text).",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["id", "domain", "task", "type", "pick", "stem", "options", "answer", "explain", "clues", "origin"],
+    "additionalProperties": false,
+    "properties": {
+      "id": { "type": "string", "pattern": "^(clf|aif|mla)-\\d{4}$", "description": "Exam key + 4 digits. New questions take the next free number." },
+      "domain": { "type": "integer", "minimum": 1, "maximum": 5 },
+      "task": { "type": "string", "pattern": "^\\d\\.\\d$", "description": "Task statement id from data/exams.json, e.g. \"2.3\"." },
+      "type": { "enum": ["single", "multi"] },
+      "pick": { "type": "integer", "minimum": 1, "maximum": 3, "description": "How many options to select. Equals answer.length." },
+      "stem": { "type": "string", "minLength": 20, "description": "The scenario and question. Multi-answer stems end with \"(Select TWO.)\"." },
+      "options": {
+        "type": "object",
+        "minProperties": 3,
+        "maxProperties": 6,
+        "propertyNames": { "pattern": "^[A-F]$" },
+        "additionalProperties": { "type": "string", "minLength": 1 }
+      },
+      "answer": { "type": "array", "minItems": 1, "items": { "type": "string", "pattern": "^[A-F]$" } },
+      "explain": { "type": "string", "minLength": 10, "description": "Why the correct answer is correct (1–3 sentences)." },
+      "trap": { "type": "string", "description": "Why the most tempting wrong option fails (optional)." },
+      "clues": { "type": "array", "maxItems": 4, "items": { "type": "string" }, "description": "Exact substrings of the stem that point to the answer. They get highlighted after answering." },
+      "learn": { "type": "string", "pattern": "^https://(docs\\.)?aws\\.amazon\\.com/", "description": "Optional link to official AWS documentation." },
+      "origin": { "enum": ["community", "original"], "description": "community = collected and paraphrased by learners; original = written from scratch for this project." },
+      "tags": { "type": "array", "items": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" } }
+    }
+  }
+}

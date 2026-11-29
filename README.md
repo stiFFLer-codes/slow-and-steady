@@ -1,37 +1,100 @@
-# AWS Certified AI Practitioner (AIF-C01) Study Resources
+# Slow & Steady · AWS certification prep, one calm step at a time
 
-I recently cleared the AWS Certified AI Practitioner (AIF-C01) exam, and I built this repository to organize my study materials. This toolkit is designed to help you quickly memorize key concepts, differentiate between similar services, and practice with exam-style questions.
+**Free, open-source prep for three AWS certifications, with a patient tortoise sensei called Master Gui.**
+No sign-up, no ads, nothing to install. Your progress stays in your browser.
 
-## What is Included
+**Live site:** _deploying to Vercel. The link goes here._
 
-**1. Master Exam Guide (`aif_c01_master_guide.html`)**
-A comprehensive, single-page reference sheet containing:
-* **Keyword Triggers:** A mapping of exam keywords directly to the expected AWS services or concepts.
-* **Confusable Pairs:** Side-by-side comparisons of services that are easy to mix up (for example, Ground Truth vs. A2I).
-* **Topic Deep Dives:** Quick summaries covering Bedrock, SageMaker, Security, ML Concepts, and Responsible AI.
+![Slow & Steady home page with Master Gui on a hill at dawn](assets/img/preview-home.jpg)
 
-**2. Interactive Practice Quiz (`exam_prep_q2.html`)**
-A web-based testing application to drill concepts into memory.
-* **Features:** Progress tracking, score calculation, bookmarking, and immediate feedback on your answers.
-* **Filters:** Focus your studying by filtering questions by topic, reviewing your incorrect answers, or tackling only unanswered questions.
+| Exam | Code | Level | Notes |
+| --- | --- | --- | --- |
+| AWS Certified Cloud Practitioner | CLF-C02 | Foundational | 4 domains, 19 pages |
+| AWS Certified AI Practitioner | AIF-C01 | Foundational | 5 domains, 14 pages |
+| AWS Certified Machine Learning Engineer – Associate | **MLA-C02** | Associate | 4 domains, 12 pages |
 
-**3. Question Bank (`questions2.json`)**
-The underlying data file for the practice quiz. It contains a categorized set of multiple-choice questions. You can add your own questions to this file to expand your practice set.
+> **MLA-C02:** MLA-C01 was retired in English in September 2026. The ML Engineer path targets the new MLA-C02 guide, which adds generative AI: Amazon Bedrock, RAG, vector stores, agents, Guardrails and foundation model evaluation.
 
-## How to Prepare Effectively
+## What you get
 
-**Step 1: Review the Master Guide**
-Open `aif_c01_master_guide.html` in your web browser. The exam heavily tests your ability to pick the right AWS service based on specific business requirements. Start by memorizing the keyword triggers and the differences in the confusable pairs section. 
+- **A path, not a wall of content.** Each exam is a winding trail: one stepping stone per domain, the mock exam at the summit, and a single “next step” so you never wonder what to do.
+- **Master Gui, your guide.** An original tortoise sensei who welcomes you to each exam with a short, skippable tour, offers a tip when you ask, and keeps the pace gentle.
+- **Notes that follow the official exam guide**, task by task. Each page takes about five minutes, written as “if you see this, think that” clue cards, comparison tables, this-or-that pairs and traps.
+- **300 practice questions per exam**, spread across domains by the official weights. Every answer explains why, names the trap, and lights up the clue words that gave it away.
+- **Short practice sessions** (10 questions by default), filtered by domain, page, new questions, mistakes or saved questions.
+- **Mock exams** at full length or half size, with a timer that survives a refresh, flags, a question grid and a per-domain breakdown.
+- **Spaced review** that brings missed questions back after 1, 3 and 7 days, plus **clue flashcards** and a **this-or-that** drill.
+- **Study plans** (2 or 4 weeks), exam-day tactics and a **printable cheat sheet** per exam.
+- Search (<kbd>/</kbd> or <kbd>Ctrl</kbd>/<kbd>⌘</kbd> + <kbd>K</kbd>), light and night-sky themes, full keyboard support, progress backup and restore. No accounts, cookies or analytics.
 
-**Step 2: Practice with the Quiz App**
-Open `exam_prep_q2.html` in your web browser. Work through the questions topic by topic. If a concept is unclear, use the bookmark feature to save the question for later review.
+![A notes page with clue cards](assets/img/preview-notes.jpg)
 
-**Step 3: Targeted Revision**
-After completing a study session, use the filter options in the quiz app to review the questions you answered incorrectly. Cross-reference your weak areas with the master guide to reinforce your knowledge.
+## Question bank
 
-## Exam Tips
-* **Bedrock and SageMaker:** These two services make up a significant portion of the exam. Know exactly when to use each specific SageMaker tool and Bedrock capability.
-* **Responsible AI:** Be prepared for scenario-based questions about AI fairness, bias types, and explainability.
-* **Security:** Understand the shared responsibility model in the context of generative AI and know the specific use cases for services like Macie, GuardDuty, and CloudTrail.
+<!-- stats:start -->
+| Exam | Questions | By domain | Note pages | Original questions |
+| --- | ---: | --- | ---: | ---: |
+| CLF-C02 Cloud Practitioner | 300 | D1 72 · D2 90 · D3 102 · D4 36 | 19 | 0 |
+| AIF-C01 AI Practitioner | 300 | D1 60 · D2 72 · D3 84 · D4 42 · D5 42 | 14 | 38 |
+| MLA-C02 Machine Learning Engineer | 300 | D1 84 · D2 72 · D3 72 · D4 72 | 12 | 39 |
+<!-- stats:end -->
 
-Good luck with your preparation!
+Most questions were collected by learners while preparing and then paraphrased for this project, with explanations written from scratch. Duplicates, broken items and questions that depend on retired services (Cloud9, CodeCommit, Snowcone, QLDB, SageMaker Neo edge and others) were removed, and current service names are used (for example **Amazon SageMaker AI** and **Amazon Data Firehose**). Where a domain was thin, especially the new generative AI tasks in MLA-C02, original questions were written and marked `"origin": "original"` in the data.
+
+They are study material, not official exam content. If something looks wrong, every question has a **Report a problem** link.
+
+## Run it locally
+
+It is a static site: plain HTML, CSS and JavaScript modules, plus JSON data. No build step.
+
+```bash
+python3 -m http.server 8000
+```
+
+Then open http://localhost:8000. Opening `index.html` straight from disk will not work, because browsers block `fetch` on `file://` pages.
+
+## Deploy your own
+
+The site is plain static files, so any static host works. On **Vercel**: Add New → Project → import this repository, set Framework to **Other**, leave the build command empty and the output directory as the project root, then deploy. `vercel.json` adds security headers (a strict Content-Security-Policy) and caching. Every push to `main` redeploys, and pull requests get preview links.
+
+## Project layout
+
+```
+index.html              the single page shell
+assets/css/             design tokens, base, components, views, sensei, print
+assets/js/              app shell, router, store (localStorage), search
+assets/js/ui/           question card, path scene, Master Gui (art, lines, tour)
+assets/js/views/        home, exam path, notes, practice, mock, review, progress, cheat sheet
+data/exams.json         exam registry: domains, weights, task statements, format
+data/<exam>/            questions.json and notes.json for clf, aif, mla
+schema/                 JSON Schemas for questions and notes (editor hints)
+scripts/validate.mjs    checks all data (runs in CI on every pull request)
+scripts/stats.mjs       recounts questions and refreshes the table above
+vercel.json             headers for the Vercel deployment
+```
+
+## Contributing
+
+Corrections, better explanations and new notes are very welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md). The short version:
+
+1. Edit the JSON in `data/<exam>/`.
+2. Run `node scripts/validate.mjs`.
+3. Open a pull request that explains what changed and why, with an AWS documentation link if you can.
+
+Ideas on the roadmap, all good first contributions:
+
+- [ ] Offline support (installable PWA)
+- [ ] A cross-exam “service atlas” (one page per AWS service, linking notes from every exam)
+- [ ] Hindi and other translations
+- [ ] More paths: Solutions Architect – Associate (SAA-C03) is next
+
+## Licence
+
+- Code: [MIT](LICENSE)
+- Notes and questions: [CC BY-NC-SA 4.0](LICENSE-CONTENT.md), so you can share and adapt them for non-commercial use with credit.
+- Fonts: Gabarito and Lexend, SIL Open Font License (see `assets/fonts/OFL.md`).
+- Master Gui is an original character created for this project.
+
+Slow & Steady is independent and is not affiliated with, endorsed by or sponsored by Amazon Web Services. AWS and related marks are trademarks of Amazon.com, Inc. or its affiliates.
+
+Started by [@stiFFLer-codes](https://github.com/stiFFLer-codes) after passing CLF, AIF and MLA. Slow and steady. You've got this.

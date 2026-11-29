@@ -1,0 +1,22 @@
+name: Problem with the notes
+description: Something in a notes page is wrong, outdated or confusing.
+title: "[notes] "
+labels: ["notes-fix"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Exam and task
+      placeholder: AIF-C01 task 3.1
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What should change?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: AWS documentation link (optional)

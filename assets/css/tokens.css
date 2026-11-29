@@ -1,0 +1,162 @@
+/* Slow & Steady — design tokens ("Sky Path")
+   Light: daybreak sky, white rounded cards, night-blue ink.
+   Dark: a calm night sky with a few stars.
+   Each exam has a trail colour: a bright fill for shapes and a darker, text-safe ink. */
+
+@font-face {
+  font-family: "Gabarito";
+  src: url("../fonts/gabarito.woff2") format("woff2-variations"), url("../fonts/gabarito.woff2") format("woff2");
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lexend";
+  src: url("../fonts/lexend.woff2") format("woff2-variations"), url("../fonts/lexend.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --font-display: "Gabarito", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Lexend", "Segoe UI", system-ui, sans-serif;
+
+  --fs-xs: 0.78rem;
+  --fs-sm: 0.875rem;
+  --fs-md: 1rem;
+  --fs-lg: 1.125rem;
+  --fs-xl: 1.4rem;
+  --fs-2xl: clamp(1.65rem, 1.25rem + 1.5vw, 2.2rem);
+  --fs-3xl: clamp(2.1rem, 1.4rem + 2.9vw, 3.3rem);
+  --fs-4xl: clamp(2.6rem, 1.5rem + 4.8vw, 4.8rem);
+
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 24px; --s-6: 32px; --s-7: 48px; --s-8: 72px;
+  --gutter: 16px;
+  --w-page: 1160px;
+
+  --r-sm: 12px;
+  --r: 20px;
+  --r-lg: 28px;
+  --r-pill: 999px;
+  --header-h: 66px;
+  --tabbar-h: 68px;
+
+  --ease: cubic-bezier(0.22, 0.8, 0.28, 1);
+  --spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --t-fast: 150ms;
+  --t-med: 280ms;
+
+  /* daybreak (light) */
+  --bg: #eaf2fb;
+  --bg-top: #d6e7f9;
+  --surface: #ffffff;
+  --surface-2: #f4f8fd;
+  --surface-3: #e5eef9;
+  --ink: #0f1d33;
+  --ink-2: #3a4c66;
+  --ink-3: #566985;
+  --line: #d3e0ee;
+  --line-2: #b6c8dd;
+  --hill-1: #d3e3f4;
+  --hill-2: #bdd3ec;
+  --hill-3: #a6c3e4;
+  --sun: #ffc46b;
+  --ok: #0a7d57;
+  --ok-fill: #12b886;
+  --ok-soft: #dbf5ea;
+  --bad: #c42a2a;
+  --bad-fill: #f25555;
+  --bad-soft: #fde6e6;
+  --on-accent: #ffffff;
+  --stars: none;
+  --shadow-1: 0 1px 2px rgba(15, 29, 51, 0.06), 0 6px 18px -8px rgba(15, 29, 51, 0.14);
+  --shadow-2: 0 2px 6px rgba(15, 29, 51, 0.06), 0 22px 48px -18px rgba(15, 29, 51, 0.3);
+
+  --ember: #f76707; --ember-ink: #c2410c; --ember-soft: #ffe9da;
+  --jade: #12b886; --jade-ink: #08765a; --jade-soft: #d8f5ea;
+  --indigo: #5c7cfa; --indigo-ink: #3b5bdb; --indigo-soft: #e3e9ff;
+
+  --accent: #2f6fdf;
+  --accent-ink: #1f4fb0;
+  --accent-soft: #e1ecfb;
+
+  color-scheme: light;
+}
+
+/* night sky (dark): follows the OS unless the reader picked light */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0a1224;
+    --bg-top: #142449;
+    --surface: #121c33;
+    --surface-2: #16223d;
+    --surface-3: #1d2a4a;
+    --ink: #eaf1fb;
+    --ink-2: #b9c7dc;
+    --ink-3: #93a3bd;
+    --line: #23314f;
+    --line-2: #34466e;
+    --hill-1: #17264a;
+    --hill-2: #13203f;
+    --hill-3: #0f1a34;
+    --sun: #f3e4b8;
+    --ok: #5ad7a6;
+    --ok-fill: #2fbf8a;
+    --ok-soft: #0f3529;
+    --bad: #ff8f8f;
+    --bad-fill: #f06464;
+    --bad-soft: #3b1a22;
+    --on-accent: #0a1224;
+    --stars: radial-gradient(1.2px 1.2px at 12% 18%, #fff9 50%, transparent), radial-gradient(1px 1px at 32% 8%, #fff7 50%, transparent), radial-gradient(1.4px 1.4px at 58% 22%, #fffa 50%, transparent), radial-gradient(1px 1px at 76% 12%, #fff8 50%, transparent), radial-gradient(1.2px 1.2px at 88% 30%, #fff9 50%, transparent), radial-gradient(1px 1px at 44% 34%, #fff6 50%, transparent), radial-gradient(1px 1px at 6% 40%, #fff6 50%, transparent), radial-gradient(1.3px 1.3px at 68% 4%, #fff8 50%, transparent);
+    --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 22px -10px rgba(0, 0, 0, 0.55);
+    --shadow-2: 0 2px 6px rgba(0, 0, 0, 0.3), 0 26px 56px -20px rgba(0, 0, 0, 0.7);
+    --ember: #ff922b; --ember-ink: #ffa94d; --ember-soft: #3a2616;
+    --jade: #38d9a9; --jade-ink: #63e6be; --jade-soft: #0e3429;
+    --indigo: #91a7ff; --indigo-ink: #a8baff; --indigo-soft: #1f2954;
+    --accent: #8fb6ff;
+    --accent-ink: #a9c6ff;
+    --accent-soft: #1b2a50;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0a1224;
+  --bg-top: #142449;
+  --surface: #121c33;
+  --surface-2: #16223d;
+  --surface-3: #1d2a4a;
+  --ink: #eaf1fb;
+  --ink-2: #b9c7dc;
+  --ink-3: #93a3bd;
+  --line: #23314f;
+  --line-2: #34466e;
+  --hill-1: #17264a;
+  --hill-2: #13203f;
+  --hill-3: #0f1a34;
+  --sun: #f3e4b8;
+  --ok: #5ad7a6;
+  --ok-fill: #2fbf8a;
+  --ok-soft: #0f3529;
+  --bad: #ff8f8f;
+  --bad-fill: #f06464;
+  --bad-soft: #3b1a22;
+  --on-accent: #0a1224;
+  --stars: radial-gradient(1.2px 1.2px at 12% 18%, #fff9 50%, transparent), radial-gradient(1px 1px at 32% 8%, #fff7 50%, transparent), radial-gradient(1.4px 1.4px at 58% 22%, #fffa 50%, transparent), radial-gradient(1px 1px at 76% 12%, #fff8 50%, transparent), radial-gradient(1.2px 1.2px at 88% 30%, #fff9 50%, transparent), radial-gradient(1px 1px at 44% 34%, #fff6 50%, transparent), radial-gradient(1px 1px at 6% 40%, #fff6 50%, transparent), radial-gradient(1.3px 1.3px at 68% 4%, #fff8 50%, transparent);
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 22px -10px rgba(0, 0, 0, 0.55);
+  --shadow-2: 0 2px 6px rgba(0, 0, 0, 0.3), 0 26px 56px -20px rgba(0, 0, 0, 0.7);
+  --ember: #ff922b; --ember-ink: #ffa94d; --ember-soft: #3a2616;
+  --jade: #38d9a9; --jade-ink: #63e6be; --jade-soft: #0e3429;
+  --indigo: #91a7ff; --indigo-ink: #a8baff; --indigo-soft: #1f2954;
+  --accent: #8fb6ff;
+  --accent-ink: #a9c6ff;
+  --accent-soft: #1b2a50;
+  color-scheme: dark;
+}
+
+/* exam trail colours */
+[data-exam="clf"] { --accent: var(--ember); --accent-ink: var(--ember-ink); --accent-soft: var(--ember-soft); --gui-scarf: var(--ember); }
+[data-exam="aif"] { --accent: var(--jade); --accent-ink: var(--jade-ink); --accent-soft: var(--jade-soft); --gui-scarf: var(--jade); }
+[data-exam="mla"] { --accent: var(--indigo); --accent-ink: var(--indigo-ink); --accent-soft: var(--indigo-soft); --gui-scarf: var(--indigo); }
+
+@media (min-width: 720px) { :root { --gutter: 28px; } }

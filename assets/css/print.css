@@ -1,0 +1,20 @@
+/* Slow & Steady — print (cheat sheets and notes print cleanly on white) */
+@media print {
+  :root, :root[data-theme="dark"] {
+    --bg: #fff; --bg-top: #fff; --surface: #fff; --surface-2: #f4f6f9; --surface-3: #eef1f5;
+    --ink: #000; --ink-2: #222; --ink-3: #555; --line: #ccc; --line-2: #999; --stars: none;
+    --shadow-1: none; --shadow-2: none;
+    color-scheme: light;
+  }
+  @page { size: A4; margin: 12mm 12mm 14mm; }
+  html { font-size: 10.5px; }
+  body { background: #fff; }
+  body::before, .topbar, .examnav, .footer, .no-print, .toc, .toc-mobile, .lesson-end, .ask-gui, .ask-pop, .tour, .skip, .toast { display: none !important; }
+  main { padding: 0 !important; max-width: none; }
+  a { text-decoration: none; }
+  .reveal, .clue.pop { animation: none !important; }
+  .sheet-cols { columns: 3; column-gap: 5mm; }
+  .sheet-cols section { break-inside: avoid; border: 1px solid #ddd; }
+  .blk, .pair, .tbl-wrap, .callout, .cluecards li { break-inside: avoid; }
+  .lesson-head { background: none; border: 1px solid #ddd; }
+}
